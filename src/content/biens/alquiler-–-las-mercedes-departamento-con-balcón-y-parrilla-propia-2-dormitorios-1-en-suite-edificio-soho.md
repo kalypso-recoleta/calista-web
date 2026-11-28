@@ -7,7 +7,7 @@ estado: alquilado
 destacado: true
 lateral: true
 portada: false
-exclusivo: false
+exclusivo: true
 desarrollo: false
 precio: 5000000
 moneda: PYG
