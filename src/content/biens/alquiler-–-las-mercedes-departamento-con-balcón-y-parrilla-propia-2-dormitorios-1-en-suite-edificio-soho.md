@@ -1,6 +1,6 @@
 ---
 titulo: Depto 2 dorm · 72 m² – Edificio SOHO Gardenia, Las Mercedes
-en_linea: false
+en_linea: true
 operacion: alquiler
 tipo: departamento
 estado: alquilado
