@@ -1,5 +1,5 @@
 ---
-titulo: "Pirí – Depto 1 dorm amoblado · 49 m², Mburucuyá"
+titulo: Pirí – Depto 1 dorm amoblado · 49 m², Mburucuyá
 en_linea: true
 operacion: temporal
 tipo: departamento
@@ -18,6 +18,7 @@ dormitorios: 1
 banos: 1
 superficie_construida: 49
 financiacion: false
+precio_unico: false
 portada_foto: /uploads/piri-01.jpg
 imagenes:
   - /uploads/piri-01.jpg
@@ -58,10 +59,10 @@ incluye:
   - de una semana hasta 1 mes incluye Ande, limpieza semanal y wifi.
   - A partir de un mes solo incluye wifi.
 reservas:
-  - desde: 2026-11-01
-    hasta: 2026-12-02
+  - desde: 2027-01-01
+    hasta: 2027-06-30
 fr:
-  titulo: "Pirí – Appartement meublé 1 ch. · 49 m², Mburucuyá"
+  titulo: Pirí – Appartement meublé 1 ch. · 49 m², Mburucuyá
   descripcion: "Appartement meublé d'une chambre à Mburucuyá, Résidence Kalypso : séjour lumineux avec vue, grand balcon, cuisine équipée et climatisation. De 7 jours à 6 mois, en direct."
   cuerpo: |-
     **Pirí, une Résidence Kalypso**
@@ -82,7 +83,7 @@ fr:
 
     Consultez les disponibilités dans le calendrier et écrivez-nous avec vos dates.
 en:
-  titulo: "Pirí – Furnished 1-bed apartment · 49 m², Mburucuyá"
+  titulo: Pirí – Furnished 1-bed apartment · 49 m², Mburucuyá
   descripcion: 'Furnished 1-bedroom apartment in Mburucuyá, a Kalypso Residence: bright living room with a view, large balcony, fitted kitchen and air conditioning. From 7 days to 6 months, booked directly with us.'
   cuerpo: |-
     **Pirí, a Kalypso Residence**
@@ -103,7 +104,7 @@ en:
 
     Check availability in the calendar and send us your dates.
 pt:
-  titulo: "Pirí – Apto mobiliado 1 quarto · 49 m², Mburucuyá"
+  titulo: Pirí – Apto mobiliado 1 quarto · 49 m², Mburucuyá
   descripcion: 'Apartamento mobiliado de 1 quarto em Mburucuyá, Residência Kalypso: sala iluminada com vista, sacada ampla, cozinha equipada e ar-condicionado. De 7 dias a 6 meses, reservado diretamente conosco.'
   cuerpo: |-
     **Pirí, uma Residência Kalypso**
@@ -123,7 +124,7 @@ pt:
     **Reserve diretamente** conosco, sem intermediários nem plataformas.
 
     Veja a disponibilidade no calendário e envie as suas datas.
-fecha: 2026-11-05T08:00:00
+fecha: 2026-11-28T16:23:00
 ---
 
 **Pirí, una Residencia Kalypso**
