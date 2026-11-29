@@ -42,6 +42,7 @@ const persona = {
   image: new URL('/equipo/helene-montourcy.jpg', Astro.site).toString(),
   worksFor: [{ '@id': ID.agencia }, { '@id': ID.calistaMq }, { '@id': ID.elSolar }],
   knowsLanguage: ['es', 'fr'],
+  sameAs: ['https://www.linkedin.com/in/helene-montourcy-39792a19/'],
 };
 ---
 
@@ -60,6 +61,7 @@ const persona = {
           <p class="rol">{fundadora.rol}</p>
           <p class="det">{fundadora.detalle}</p>
           <p class="idiomas">{fundadora.idiomas}</p>
+          <p class="idiomas"><a href="https://www.linkedin.com/in/helene-montourcy-39792a19/" target="_blank" rel="me noopener">LinkedIn ↗</a></p>
         </div>
       </div>
 
