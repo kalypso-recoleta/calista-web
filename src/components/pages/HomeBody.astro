@@ -275,7 +275,7 @@ const waProp = whatsappLink(x.wa_prop, site.whatsappTemporal);
 
       {
         hero && (
-          <a class="hero-media" href={L(`/propiedad/${slugify(hero.id)}`)} aria-label={localizar(hero.data, lang).titulo}>
+          <a class="hero-media" href={L(`/propiedad/${slugify(hero.id)}`)} data-cursor={{ es: 'Ver', fr: 'Voir', en: 'View', pt: 'Ver' }[lang] ?? 'Ver'} aria-label={localizar(hero.data, lang).titulo}>
             <img
               src={img(hero.data.portada_foto || hero.data.imagenes[0], { w: 760, h: 620 })}
               alt={localizar(hero.data, lang).titulo}

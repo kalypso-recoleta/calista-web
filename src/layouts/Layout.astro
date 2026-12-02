@@ -3,6 +3,7 @@ import { site } from '../lib/site';
 import { ID, areaServedLd, elSolarLd, calistaMqLd, bioHelene } from '../lib/entidades';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
+import Cursor from '../components/Cursor.astro';
 import BarraMovil from '../components/BarraMovil.astro';
 import { numeroPorRuta } from '../lib/whatsapp';
 import { recortar } from '../lib/seo';
@@ -208,6 +209,7 @@ const orgSchema = {
       <slot />
     </main>
     <Footer />
+    <Cursor />
     <BarraMovil />
 
     <script>

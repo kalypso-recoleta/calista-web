@@ -35,7 +35,7 @@ const inactivo = d.estado === 'vendido' || d.estado === 'alquilado';
 ---
 
 <article class:list={['card', { inactivo }]}>
-  <a href={href} target={target} rel={rel} class="media" aria-label={d.titulo}>
+  <a href={href} target={target} rel={rel} class="media" aria-label={d.titulo} data-cursor={{ es: 'Ver', fr: 'Voir', en: 'View', pt: 'Ver' }[lang] ?? 'Ver'}>
     <img
       src={img(portada, { w: 640, h: 440 })}
       alt={d.titulo}

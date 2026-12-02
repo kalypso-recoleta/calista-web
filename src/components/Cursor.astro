@@ -1,0 +1,49 @@
+---
+// Curseur personnalisé (ordinateur uniquement), inspiré de Grupo Metria (déc. 2026) :
+// un point doré suit la souris, un cercle violet le rattrape en douceur.
+// Sur un lien il grossit ; sur une photo de bien (data-cursor) il affiche « Ver ».
+---
+<div class="cur" aria-hidden="true"><span class="cur__dot"></span><span class="cur__ring"><span class="cur__lbl"></span></span></div>
+<style>
+  .cur { display: none; }
+  @media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+    .cur { display: block; position: fixed; left: 0; top: 0; z-index: 300; pointer-events: none; }
+    .cur__dot, .cur__ring { position: fixed; left: 0; top: 0; border-radius: 50%; transform: translate(-50%, -50%); opacity: 0; transition: opacity 0.3s; }
+    .cur.on .cur__dot, .cur.on .cur__ring { opacity: 1; }
+    .cur__dot { width: 6px; height: 6px; background: var(--gold); }
+    .cur__ring { width: 36px; height: 36px; border: 1px solid rgba(62, 0, 85, 0.35); display: grid; place-items: center; transition: width 0.45s var(--ease), height 0.45s var(--ease), background 0.45s, border-color 0.45s, opacity 0.3s; }
+    .cur__lbl { font-family: var(--body); font-size: 10px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #fff; opacity: 0; transition: opacity 0.3s; }
+    .cur.is-link .cur__ring { width: 54px; height: 54px; border-color: var(--violet); }
+    .cur.is-label .cur__ring { width: 68px; height: 68px; background: var(--violet); border-color: var(--violet); }
+    .cur.is-label .cur__lbl { opacity: 1; }
+    .cur.is-label .cur__dot { opacity: 0; }
+  }
+</style>
+<script>
+  if (matchMedia('(hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference)').matches) {
+    const c = document.querySelector<HTMLElement>('.cur')!;
+    const dot = c.querySelector<HTMLElement>('.cur__dot')!;
+    const ring = c.querySelector<HTMLElement>('.cur__ring')!;
+    const lbl = c.querySelector<HTMLElement>('.cur__lbl')!;
+    let x = innerWidth / 2, y = innerHeight / 2, rx = x, ry = y;
+    addEventListener('mousemove', (e) => {
+      x = e.clientX; y = e.clientY;
+      c.classList.add('on');
+      dot.style.transform = `translate(${x}px, ${y}px) translate(-50%, -50%)`;
+    }, { passive: true });
+    document.documentElement.addEventListener('mouseleave', () => c.classList.remove('on'));
+    const loop = () => {
+      rx += (x - rx) * 0.18; ry += (y - ry) * 0.18;
+      ring.style.transform = `translate(${rx}px, ${ry}px) translate(-50%, -50%)`;
+      requestAnimationFrame(loop);
+    };
+    loop();
+    addEventListener('mouseover', (e) => {
+      const t = (e.target as HTMLElement).closest<HTMLElement>('a, button, summary, label, select, [data-cursor]');
+      const label = t?.dataset.cursor;
+      c.classList.toggle('is-label', !!label);
+      c.classList.toggle('is-link', !!t && !label);
+      if (label) lbl.textContent = label;
+    });
+  }
+</script>
