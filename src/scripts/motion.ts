@@ -46,12 +46,14 @@ if (!reduce && 'IntersectionObserver' in window) {
     (entries) => entries.forEach((e) => {
       if (!e.isIntersecting) return;
       e.target.classList.add('in');
+      // La photo de l'accueil est masquée (clip-path) : on observe son conteneur
+      if (e.target.matches('.hero-grid')) e.target.querySelector('.hero-media')?.classList.add('in');
       io.unobserve(e.target);
       if (e.target.matches('.sv')) countUp(e.target as HTMLElement);
     }),
     { rootMargin: '0px 0px -8% 0px', threshold: 0.1 }
   );
-  document.querySelectorAll('[data-split], .eyebrow, .hero-media, .sv').forEach((el) => io.observe(el));
+  document.querySelectorAll('[data-split], .eyebrow, .hero-grid, .sv').forEach((el) => io.observe(el));
 
   /* ── 4. Chiffres qui défilent (ex. « 5,5 % », « 15 días ») ─ */
   function countUp(el: HTMLElement) {
