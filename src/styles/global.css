@@ -7,12 +7,12 @@
 
 :root {
   /* — Couleurs : identiques au logiciel de gestion CALISTA (estilo.css) — */
-  --paper: #fbfbfc; /* --fondo du logiciel */
+  --paper: #fbf9f4; /* ivoire très léger, fond de tout le site (déc. 2026 ; avant #fbfbfc, gris froid du logiciel) */
   --surface: #ffffff;
   --tint: #fdfbf6; /* ivoire très léger (nov. 2026, avant : #faf7fb lilas) */
   --ink: #212b35; /* --antracita */
   --muted: #555e6b; /* gris plus foncé que le --gris du logiciel (#6b7280) : meilleure lisibilité */
-  --line: #e6e6ea; /* --linea */
+  --line: #e8e3d9; /* filets beige clair, accordés à l'ivoire (avant #e6e6ea) */
 
   --brand: #212b35; /* anthracite (pied de page, fonds sombres) */
   --brand-700: #2f3a46;
@@ -151,7 +151,7 @@ img {
 
 /* Haut de l'accueil : dégradé ivoire doré très clair en diagonale, qui s'efface vers le blanc (avant : violet #efe4f4 → #f7f2f9 ; allégé deux fois à la demande d'Hélène) */
 .motivo {
-  background-image: linear-gradient(135deg, #fdf9f0 0%, #fefcf7 35%, #ffffff 75%);
+  background-image: linear-gradient(135deg, #fbf5e8 0%, #fcf8ef 35%, var(--paper) 75%);
 }
 
 .eyebrow {
