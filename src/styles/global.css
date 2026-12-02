@@ -303,3 +303,37 @@ img {
   html.anim :is(.grid-biens, .cats, .testimonios, .valores, .pasos, .incluye) > *:nth-child(6) { transition-delay: 0.25s; }
 }
 
+
+/* ============================================================
+   Animations « plaisir » (déc. 2026) — actives seulement avec
+   la classe html.fx, posée par src/scripts/motion.ts
+   ============================================================ */
+html.fx.lenis, html.fx.lenis body { height: auto; }
+html.fx .lenis.lenis-smooth { scroll-behavior: auto !important; }
+
+/* Titres : mots qui montent derrière un masque */
+html.fx [data-split] .w { display: inline-block; overflow: hidden; vertical-align: top; padding-bottom: 0.08em; margin-bottom: -0.08em; }
+html.fx [data-split] .w > span { display: inline-block; transform: translateY(105%); transition: transform 1s var(--ease); }
+html.fx [data-split].in .w > span { transform: none; }
+
+/* Filet doré des sur-titres qui se dessine */
+html.fx .eyebrow::before { width: 0; transition: width 1s var(--ease) 0.2s; }
+html.fx .eyebrow.in::before { width: 2rem; }
+
+/* Photo de l'accueil : rideau qui s'ouvre */
+html.fx .hero-media { clip-path: inset(0 0 100% 0); transition: clip-path 1.4s var(--ease) 0.25s; }
+html.fx .hero-media.in { clip-path: inset(0 0 0 0); }
+html.fx .hero-media img { scale: 1.12; transition: scale 2s var(--ease) 0.25s, transform 1.4s var(--ease); }
+html.fx .hero-media.in img { scale: 1; }
+
+/* Bandeau qui défile */
+.tira-track { display: flex; width: max-content; animation: tira 38s linear infinite; }
+.tira-track > ul { flex: none; justify-content: flex-start !important; padding-right: 2.6rem !important; flex-wrap: nowrap !important; }
+.tira-track > ul > li { white-space: nowrap; }
+.tira-track > ul > li::after { content: '✦'; margin-left: 2.6rem; color: var(--gold); opacity: 0.9; }
+.tira:hover .tira-track { animation-play-state: paused; }
+.tira { overflow: hidden; }
+@keyframes tira { to { transform: translateX(-25%); } }
+
+/* Boutons magnétiques : retour en douceur */
+.btn { transition: translate 0.35s var(--ease), transform 0.3s var(--ease), background 0.3s var(--ease), border-color 0.3s var(--ease), box-shadow 0.3s var(--ease); }
