@@ -186,6 +186,14 @@ const articulos = (await guiasPublicadas())
   .sort((a, c) => temasOp.indexOf(a.entry.data.tema!) - temasOp.indexOf(c.entry.data.tema!))
   .slice(0, 3)
   .map((g) => ({ href: hrefGuia(g.entry, lang), titulo: localizar(g.entry.data, lang).titulo }));
+// Bien déjà loué ou vendu : la page reste en ligne avec un bandeau (au lieu d'une erreur 404)
+const cerrado = d.estado === 'vendido' || d.estado === 'alquilado';
+const CERR = {
+  es: { alquilado: 'Esta propiedad ya fue alquilada', vendido: 'Esta propiedad ya fue vendida', d: 'Ya no está disponible, pero tenemos otras opciones parecidas.', sim: 'Ver propiedades similares', zona: 'Ver propiedades en', lista: d.operacion === 'venta' ? 'Ver propiedades en venta' : 'Ver propiedades en alquiler' },
+  fr: { alquilado: 'Ce bien a déjà été loué', vendido: 'Ce bien a déjà été vendu', d: 'Il n’est plus disponible, mais nous avons d’autres biens similaires.', sim: 'Voir des biens similaires', zona: 'Voir les biens à', lista: d.operacion === 'venta' ? 'Voir les biens à vendre' : 'Voir les biens à louer' },
+  en: { alquilado: 'This property has already been rented', vendido: 'This property has already been sold', d: 'It is no longer available, but we have similar options.', sim: 'See similar properties', zona: 'See properties in', lista: d.operacion === 'venta' ? 'See properties for sale' : 'See properties for rent' },
+  pt: { alquilado: 'Este imóvel já foi alugado', vendido: 'Este imóvel já foi vendido', d: 'Não está mais disponível, mas temos outras opções parecidas.', sim: 'Ver imóveis semelhantes', zona: 'Ver imóveis em', lista: d.operacion === 'venta' ? 'Ver imóveis à venda' : 'Ver imóveis para alugar' },
+}[lg];
 ---
 
 <Layout title={tituloBien(bien.data, getLangFromUrl(Astro.url))} tituloCompleto description={d.descripcion} image={ogImage}>
@@ -203,6 +211,20 @@ const articulos = (await guiasPublicadas())
       </nav>
 
       <PropertyGallery imagenes={fotos} titulo={d.titulo} />
+      {cerrado && (
+        <div class="cerrado" role="status">
+          <div>
+            <p class="cerrado-t">{CERR[d.estado as 'alquilado' | 'vendido']}</p>
+            <p class="cerrado-d">{CERR.d}</p>
+          </div>
+          <div class="cerrado-acc">
+            {otrosBienes.length > 0 && <a class="btn btn--primary" href="#similares">{CERR.sim}</a>}
+            {zona
+              ? <a class="btn btn--ghost" href={localizePath(`/barrios/${zona.slug}`, lang)}>{CERR.zona} {zona.nombre}</a>
+              : <a class="btn btn--ghost" href={d.operacion === 'venta' ? L('/comprar') : L('/alquilar')}>{CERR.lista}</a>}
+          </div>
+        </div>
+      )}
       {/* Fiche Areguá Forest : lien vers la page dédiée */}
       {slugify(bien.id).includes('aregua-forest') && <div class="banner-af"><BannerAregua /></div>}
 
@@ -251,7 +273,7 @@ const articulos = (await guiasPublicadas())
             <p>{resumen}{entregaTxt && ` ${entregaTxt}`}</p>
             {otrosBienes.length > 0 && (
               <>
-                <h2>{XB.sim}</h2>
+                <h2 id="similares">{XB.sim}</h2>
                 <ul class="enlaces">
                   {otrosBienes.map((o) => <li><a href={o.href}>{o.titulo}</a><span>{o.info}</span></li>)}
                 </ul>
@@ -320,6 +342,11 @@ const articulos = (await guiasPublicadas())
 
 <style>
   .banner-af { margin-top: 1.5rem; }
+  .cerrado { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem 1.5rem; margin-top: 1.5rem; padding: 1.1rem 1.4rem; background: #fdf3e7; border: 1px solid #f0d6b4; border-left: 5px solid #c97a1e; border-radius: var(--radius); }
+  .cerrado p { margin: 0; }
+  .cerrado-t { font-weight: 700; font-size: 1.1rem; color: #7a4510; }
+  .cerrado-d { margin-top: 0.25rem !important; color: var(--muted); }
+  .cerrado-acc { display: flex; flex-wrap: wrap; gap: 0.6rem; }
   .crumbs {
     display: flex; flex-wrap: wrap; gap: 0.5rem; font-size: 0.85rem;
     color: var(--muted); margin-bottom: 1.2rem;

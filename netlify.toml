@@ -86,6 +86,315 @@ from = "/sitemap.xml"
 to = "/sitemap-index.xml"
 status = 301
 
+# --- Search Console, 03/12/2026 : adresses en 404 ---
+# Anciennes adresses avec accents → adresse actuelle du même bien
+
+[[redirects]]
+  from = "/propiedad/el-equilibrio-perfecto-confort-precio-y-ubicación-dpto-1-dormitorio"
+  to = "/propiedad/el-equilibrio-perfecto-confort-precio-y-ubicacion-dpto-1-dormitorio/"
+  status = 301
+
+[[redirects]]
+  from = "/propiedad/depto-2-dorm--65-m--residence-roa-herrera-asunción"
+  to = "/propiedad/depto-2-dorm-65-m-residence-roa-herrera-asuncion/"
+  status = 301
+
+[[redirects]]
+  from = "/fr/propiedad/el-equilibrio-perfecto-confort-precio-y-ubicación-dpto-1-dormitorio"
+  to = "/fr/propiedad/el-equilibrio-perfecto-confort-precio-y-ubicacion-dpto-1-dormitorio/"
+  status = 301
+
+[[redirects]]
+  from = "/fr/propiedad/depto-2-dorm--65-m--residence-roa-herrera-asunción"
+  to = "/fr/propiedad/depto-2-dorm-65-m-residence-roa-herrera-asuncion/"
+  status = 301
+
+[[redirects]]
+  from = "/en/propiedad/el-equilibrio-perfecto-confort-precio-y-ubicación-dpto-1-dormitorio"
+  to = "/en/propiedad/el-equilibrio-perfecto-confort-precio-y-ubicacion-dpto-1-dormitorio/"
+  status = 301
+
+[[redirects]]
+  from = "/en/propiedad/depto-2-dorm--65-m--residence-roa-herrera-asunción"
+  to = "/en/propiedad/depto-2-dorm-65-m-residence-roa-herrera-asuncion/"
+  status = 301
+
+[[redirects]]
+  from = "/pt/propiedad/el-equilibrio-perfecto-confort-precio-y-ubicación-dpto-1-dormitorio"
+  to = "/pt/propiedad/el-equilibrio-perfecto-confort-precio-y-ubicacion-dpto-1-dormitorio/"
+  status = 301
+
+[[redirects]]
+  from = "/pt/propiedad/depto-2-dorm--65-m--residence-roa-herrera-asunción"
+  to = "/pt/propiedad/depto-2-dorm-65-m-residence-roa-herrera-asuncion/"
+  status = 301
+
+# Biens supprimés du site (plus de fiche) → page la plus proche
+
+[[redirects]]
+  from = "/propiedad/casa-en-venta-en-concordia-250-m-con-piscina-a-pasos-del-colegio-frances"
+  to = "/comprar/"
+  status = 301
+
+[[redirects]]
+  from = "/propiedad/casa-carmelitas"
+  to = "/barrios/las-carmelitas/"
+  status = 301
+
+[[redirects]]
+  from = "/alquiler-temporal/alquiler-monoambiente-amoblado-y-equipado-6o-piso-con-balcon-y-vista-abierta-edificio-pampidos"
+  to = "/alquiler-temporal/"
+  status = 301
+
+[[redirects]]
+  from = "/fr/propiedad/casa-en-venta-en-concordia-250-m-con-piscina-a-pasos-del-colegio-frances"
+  to = "/fr/comprar/"
+  status = 301
+
+[[redirects]]
+  from = "/fr/propiedad/casa-carmelitas"
+  to = "/fr/barrios/las-carmelitas/"
+  status = 301
+
+[[redirects]]
+  from = "/fr/alquiler-temporal/alquiler-monoambiente-amoblado-y-equipado-6o-piso-con-balcon-y-vista-abierta-edificio-pampidos"
+  to = "/fr/alquiler-temporal/"
+  status = 301
+
+[[redirects]]
+  from = "/en/propiedad/casa-en-venta-en-concordia-250-m-con-piscina-a-pasos-del-colegio-frances"
+  to = "/en/comprar/"
+  status = 301
+
+[[redirects]]
+  from = "/en/propiedad/casa-carmelitas"
+  to = "/en/barrios/las-carmelitas/"
+  status = 301
+
+[[redirects]]
+  from = "/en/alquiler-temporal/alquiler-monoambiente-amoblado-y-equipado-6o-piso-con-balcon-y-vista-abierta-edificio-pampidos"
+  to = "/en/alquiler-temporal/"
+  status = 301
+
+[[redirects]]
+  from = "/pt/propiedad/casa-en-venta-en-concordia-250-m-con-piscina-a-pasos-del-colegio-frances"
+  to = "/pt/comprar/"
+  status = 301
+
+[[redirects]]
+  from = "/pt/propiedad/casa-carmelitas"
+  to = "/pt/barrios/las-carmelitas/"
+  status = 301
+
+[[redirects]]
+  from = "/pt/alquiler-temporal/alquiler-monoambiente-amoblado-y-equipado-6o-piso-con-balcon-y-vista-abierta-edificio-pampidos"
+  to = "/pt/alquiler-temporal/"
+  status = 301
+
+# Ancien site WordPress : pages ayant un équivalent
+
+[[redirects]]
+  from = "/nosotros"
+  to = "/historia/"
+  status = 301
+
+[[redirects]]
+  from = "/about"
+  to = "/historia/"
+  status = 301
+
+[[redirects]]
+  from = "/agents-2"
+  to = "/historia/"
+  status = 301
+
+[[redirects]]
+  from = "/agencies"
+  to = "/historia/"
+  status = 301
+
+[[redirects]]
+  from = "/privacy"
+  to = "/politica-de-privacidad/"
+  status = 301
+
+[[redirects]]
+  from = "/terms-and-conditions"
+  to = "/aviso-legal/"
+  status = 301
+
+[[redirects]]
+  from = "/vender"
+  to = "/propietarios/"
+  status = 301
+
+[[redirects]]
+  from = "/property"
+  to = "/comprar/"
+  status = 301
+
+[[redirects]]
+  from = "/property/page/*"
+  to = "/comprar/"
+  status = 301
+
+[[redirects]]
+  from = "/1-paraguay-se-consolida-como-un-mercado-de-oportunidades-para-la-inversio"
+  to = "/blog/"
+  status = 301
+
+[[redirects]]
+  from = "/2-lanzamiento-del-mayor-fondo-inmobiliario-en-la-historia-del-pais"
+  to = "/blog/"
+  status = 301
+
+[[redirects]]
+  from = "/3-nuevo-impulso-al-financiamiento-inmobiliario-gracias-a-una-alianza-bancaria"
+  to = "/blog/"
+  status = 301
+
+[[redirects]]
+  from = "/4-profesionalizacion-del-sector-crecimiento-medible-de-las-agencias-estructuradas"
+  to = "/blog/"
+  status = 301
+
+# Ancien site WordPress : pages supprimées définitivement (410 = Google les retire plus vite)
+
+[[redirects]]
+  from = "/wp-admin/*"
+  to = "/404.html"
+  status = 410
+
+[[redirects]]
+  from = "/wp-content/*"
+  to = "/404.html"
+  status = 410
+
+[[redirects]]
+  from = "/wp-includes/*"
+  to = "/404.html"
+  status = 410
+
+[[redirects]]
+  from = "/tag/*"
+  to = "/404.html"
+  status = 410
+
+[[redirects]]
+  from = "/label/*"
+  to = "/404.html"
+  status = 410
+
+[[redirects]]
+  from = "/category/*"
+  to = "/404.html"
+  status = 410
+
+[[redirects]]
+  from = "/property-type/*"
+  to = "/404.html"
+  status = 410
+
+[[redirects]]
+  from = "/property/*"
+  to = "/404.html"
+  status = 410
+
+[[redirects]]
+  from = "/city/*"
+  to = "/404.html"
+  status = 410
+
+[[redirects]]
+  from = "/area/*"
+  to = "/404.html"
+  status = 410
+
+[[redirects]]
+  from = "/status/*"
+  to = "/404.html"
+  status = 410
+
+[[redirects]]
+  from = "/country/*"
+  to = "/404.html"
+  status = 410
+
+[[redirects]]
+  from = "/author/*"
+  to = "/404.html"
+  status = 410
+
+[[redirects]]
+  from = "/testimonials/*"
+  to = "/404.html"
+  status = 410
+
+[[redirects]]
+  from = "/2016/*"
+  to = "/404.html"
+  status = 410
+
+[[redirects]]
+  from = "/2025/*"
+  to = "/404.html"
+  status = 410
+
+[[redirects]]
+  from = "/grid-default/*"
+  to = "/404.html"
+  status = 410
+
+[[redirects]]
+  from = "/create-listing/*"
+  to = "/404.html"
+  status = 410
+
+[[redirects]]
+  from = "/favorite-properties/*"
+  to = "/404.html"
+  status = 410
+
+[[redirects]]
+  from = "/the-ultimate-cheat-sheet-on-real-estate/*"
+  to = "/404.html"
+  status = 410
+
+[[redirects]]
+  from = "/1-paraguay-se-consolida-como-un-mercado-de-oportunidades-para-la-inversio/*"
+  to = "/404.html"
+  status = 410
+
+[[redirects]]
+  from = "/2-lanzamiento-del-mayor-fondo-inmobiliario-en-la-historia-del-pais/*"
+  to = "/404.html"
+  status = 410
+
+[[redirects]]
+  from = "/3-nuevo-impulso-al-financiamiento-inmobiliario-gracias-a-una-alianza-bancaria/*"
+  to = "/404.html"
+  status = 410
+
+[[redirects]]
+  from = "/4-profesionalizacion-del-sector-crecimiento-medible-de-las-agencias-estructuradas/*"
+  to = "/404.html"
+  status = 410
+
+[[redirects]]
+  from = "/009/*"
+  to = "/404.html"
+  status = 410
+
+[[redirects]]
+  from = "/031/*"
+  to = "/404.html"
+  status = 410
+
+[[redirects]]
+  from = "/venta-casa-en-venta-en-mburucuya-barrio-mburucuya-asuncion-16.html"
+  to = "/404.html"
+  status = 410
+
 # Pages « introuvable » dans la langue visitée (à garder EN DERNIER : ne s'applique
 # que si aucune page ni aucune redirection ci-dessus ne correspond). L'espagnol utilise /404.html.
 [[redirects]]
