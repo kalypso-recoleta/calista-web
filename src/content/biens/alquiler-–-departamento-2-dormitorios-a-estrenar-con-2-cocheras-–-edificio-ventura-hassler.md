@@ -3,7 +3,7 @@ titulo: Depto 2 dorm · 87,5 m² – Edificio Ventura Hassler, Herrera
 en_linea: true
 operacion: alquiler
 tipo: departamento
-estado: disponible
+estado: alquilado
 destacado: true
 lateral: true
 portada: false

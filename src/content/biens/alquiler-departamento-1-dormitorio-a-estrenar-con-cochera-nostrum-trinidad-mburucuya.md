@@ -3,7 +3,7 @@ titulo: Alquiler departamento 1 dormitorio a estrenar con cochera – Nostrum Tr
 en_linea: true
 operacion: alquiler
 tipo: departamento
-estado: disponible
+estado: alquilado
 destacado: true
 lateral: true
 portada: false
