@@ -12,7 +12,7 @@
  *
  * Doit être déclarée APRÈS l'intégration sitemap dans astro.config.mjs.
  */
-import { readdirSync, readFileSync, writeFileSync, existsSync, statSync, appendFileSync } from 'node:fs';
+import { readdirSync, readFileSync, writeFileSync, existsSync, statSync, appendFileSync, unlinkSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -118,6 +118,21 @@ export default function seoPostbuild({ site }) {
         if (redirecciones.length) {
           appendFileSync(join(dist, '_redirects'), `\n# Articles du blog : ancienne adresse (slug espagnol) → adresse traduite (généré au build)\n${redirecciones.join('\n')}\n`);
         }
+        // ── Biens mis « hors ligne » : leur ancienne adresse redirige vers la rubrique (pas d'erreur 404)
+        const fdl = join(dist, 'bienes-fuera-de-linea.json');
+        let nFdl = 0;
+        if (existsSync(fdl)) {
+          const RUB = { venta: '/comprar/', alquiler: '/alquilar/', temporal: '/alquiler-temporal/' };
+          const lineas = [];
+          for (const { slug, operacion } of JSON.parse(readFileSync(fdl, 'utf8'))) {
+            const base = operacion === 'temporal' ? 'alquiler-temporal' : 'propiedad';
+            for (const L of ['', '/fr', '/en', '/pt']) lineas.push(`${L}/${base}/${slug}  ${L}${RUB[operacion] ?? '/'}  301`);
+            nFdl++;
+          }
+          unlinkSync(fdl);
+          if (lineas.length) appendFileSync(join(dist, '_redirects'), `\n# Biens hors ligne → rubrique (généré au build)\n${lineas.join('\n')}\n`);
+        }
+        logger.info(`${nFdl} biens hors ligne redirigés`);
         logger.info(`${cambios} liens corrigés, ${redirecciones.length} redirections d'articles, ${urls} adresses du sitemap avec hreflang`);
       },
     },
