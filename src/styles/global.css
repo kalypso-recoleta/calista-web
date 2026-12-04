@@ -31,7 +31,7 @@
      texte en Manrope — même famille typographique que Grupo Metria — */
   --display: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
   --body: 'Manrope Variable', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-  --gold: #b08938; /* accent doré discret (filets, détails) */
+  --gold: #b08d57; /* accent doré discret (filets, détails) — aligné sur l'or de Grupo Metria (déc. 2026 ; avant #b08938) */
 
   /* — Rythme : angles presque droits (4 px), comme le logiciel — */
   --radius: 4px;
