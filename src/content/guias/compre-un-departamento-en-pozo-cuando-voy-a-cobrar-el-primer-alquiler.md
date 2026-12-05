@@ -7,7 +7,7 @@ categoria: guia
 tema: alquilar
 borrador: false
 fecha: 2026-12-05T09:45:00
-portada_foto: /uploads/kalypso-07.jpg
+portada_foto: /uploads/nouvelle-cle-calista-appartement-lumineux.jpg
 fr:
   titulo: "J’ai acheté un appartement sur plan à Asunción : quand vais-je toucher mon premier loyer ?"
   slug: appartement-sur-plan-a-asuncion-quand-toucher-le-premier-loyer
