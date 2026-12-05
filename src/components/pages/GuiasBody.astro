@@ -11,6 +11,7 @@ import { img } from '../../lib/cloudinary';
 import { localizar } from '../../lib/traduccion';
 import { guiasPublicadas, CATEGORIAS, ORDEN_CATEGORIAS, TEMA_TXT, temasConArticulos, hrefGuia, type Tema } from '../../lib/guias';
 import { getLangFromUrl, localizePath } from '../../i18n/utils';
+import { ID } from '../../lib/entidades';
 
 interface Props { tema?: Tema }
 const { tema } = Astro.props;
@@ -21,6 +22,14 @@ const x = {
   fr: { eyebrow: 'Blog', h1: 'Guides et actualité immobilière au Paraguay', lead: 'Conseils pratiques, lois et démarches expliqués clairement, et les nouvelles du marché à Asunción.', leer: 'Lire', vacia: 'Nos articles arrivent bientôt.', todos: 'Tous', temas: 'Thèmes', todos_temas: 'Tous les thèmes', mas: 'Voir plus d’articles', ref: 'Articles de référence' },
   en: { eyebrow: 'Blog', h1: 'Real estate guides and news in Paraguay', lead: 'Practical advice, laws and procedures explained clearly, plus market news from Asunción.', leer: 'Read', vacia: 'Our articles are coming soon.', todos: 'All', temas: 'Topics', todos_temas: 'All topics', mas: 'See more articles', ref: 'Reference articles' },
   pt: { eyebrow: 'Blog', h1: 'Guias e notícias do mercado imobiliário no Paraguai', lead: 'Dicas práticas, leis e trâmites explicados com clareza, e as novidades do mercado em Assunção.', leer: 'Ler', vacia: 'Em breve você vai encontrar aqui os nossos artigos.', todos: 'Todos', temas: 'Temas', todos_temas: 'Todos os temas', mas: 'Ver mais artigos', ref: 'Artigos de referência' },
+}[lang as 'es' | 'fr' | 'en' | 'pt']!;
+// Présentation de l'auteure sous l'en-tête (page Blog seulement) — mêmes repères que bioHelene (2001, Paraguay 2015)
+const anos = new Date().getFullYear() - 2001;
+const intro = {
+  es: { t: `Los artículos los escribe Hélène Montourcy, fundadora de CALISTA, con ${anos} años de experiencia en el sector inmobiliario y la promoción inmobiliaria, e instalada en Paraguay desde 2015. Explicamos cómo comprar, alquilar o invertir en Asunción, qué tienen que saber los propietarios, cómo es vivir en Paraguay y cómo evoluciona el mercado. Todo se basa en nuestra experiencia diaria de compraventa, alquiler y administración de propiedades, y se publica en español, francés, inglés y portugués. Es información general: no reemplaza el asesoramiento de un escribano o un abogado.`, a: 'Conocer a Hélène' },
+  fr: { t: `Les articles sont écrits par Hélène Montourcy, fondatrice de CALISTA, forte de ${anos} ans d’expérience dans l’immobilier et la promotion immobilière, et installée au Paraguay depuis 2015. Nous expliquons comment acheter, louer ou investir à Asunción, ce que les propriétaires doivent savoir, comment on vit au Paraguay et comment évolue le marché. Tout repose sur notre pratique quotidienne de la vente, de la location et de la gestion de biens, et paraît en espagnol, français, anglais et portugais. Il s’agit d’informations générales : elles ne remplacent pas le conseil d’un notaire (escribano) ou d’un avocat.`, a: 'Découvrir Hélène' },
+  en: { t: `The articles are written by Hélène Montourcy, founder of CALISTA, with ${anos} years of experience in real estate and property development, based in Paraguay since 2015. We explain how to buy, rent or invest in Asunción, what owners need to know, what living in Paraguay is like and how the market is changing. Everything is based on our day-to-day work in sales, rentals and property management, and is published in Spanish, French, English and Portuguese. This is general information: it does not replace advice from a notary (escribano) or a lawyer.`, a: 'Meet Hélène' },
+  pt: { t: `Os artigos são escritos por Hélène Montourcy, fundadora da CALISTA, com ${anos} anos de experiência no setor imobiliário e na incorporação imobiliária, radicada no Paraguai desde 2015. Explicamos como comprar, alugar ou investir em Assunção, o que os proprietários precisam saber, como é viver no Paraguai e como o mercado evolui. Tudo se baseia na nossa experiência diária de compra e venda, locação e administração de imóveis, e é publicado em espanhol, francês, inglês e português. São informações gerais: não substituem a orientação de um tabelião (escribano) ou de um advogado.`, a: 'Conhecer a Hélène' },
 }[lang as 'es' | 'fr' | 'en' | 'pt']!;
 const locale = { es: 'es-PY', fr: 'fr-FR', en: 'en-US', pt: 'pt-BR' }[lang as 'es' | 'fr' | 'en' | 'pt'];
 const guias = (await guiasPublicadas())
@@ -34,21 +43,59 @@ const POR_PAGINA = 12;
 const h1 = tema ? TT[tema].n : x.h1;
 const lead = tema ? TT[tema].d : x.lead;
 const BLOG_SEO = { es: 'Blog inmobiliario Paraguay', fr: 'Blog immobilier Paraguay', en: 'Paraguay real estate blog', pt: 'Blog imobiliário Paraguai' }[lang] ?? 'Blog inmobiliario Paraguay';
-const titulo = tema ? `${TT[tema].n} · ${BLOG_SEO}` : x.h1;
+const TITULO_BLOG = { es: 'Blog inmobiliario en Paraguay: guías y actualidad', fr: 'Blog immobilier au Paraguay : guides et actualité', en: 'Paraguay real estate blog: guides and news', pt: 'Blog imobiliário no Paraguai: guias e notícias' }[lang] ?? 'Blog inmobiliario en Paraguay: guías y actualidad';
+const titulo = tema ? `${TT[tema].n} · ${BLOG_SEO}` : TITULO_BLOG;
 // Filtres seulement s'il y a des articles des deux catégories
 const catsPresentes = ORDEN_CATEGORIAS.filter((c) => guias.some((g) => g.d.categoria === c));
 const conFiltro = catsPresentes.length > 1;
 // Articles de référence (case « Artículo de referencia » dans l'admin) : en tête de la page Blog, quelle que soit leur date
+// Données structurées : page de collection + liste des articles + fil d'Ariane
+const abs = (p: string) => new URL(p.replace(/\/?$/, '/'), Astro.site).toString();
+const urlPagina = abs(tema ? L(`/blog/tema/${tema}`) : L('/blog'));
+const ld = {
+  '@context': 'https://schema.org',
+  '@type': 'CollectionPage',
+  '@id': `${urlPagina}#coleccion`,
+  url: urlPagina,
+  name: titulo,
+  description: lead,
+  inLanguage: lang,
+  isPartOf: { '@id': ID.web },
+  publisher: { '@id': ID.agencia },
+  author: { '@id': ID.helene },
+  mainEntity: {
+    '@type': 'ItemList',
+    numberOfItems: guias.length,
+    itemListElement: guias.map((g, i) => ({
+      '@type': 'ListItem',
+      position: i + 1,
+      url: abs(hrefGuia(g.entry, lang)),
+      name: g.d.titulo,
+    })),
+  },
+};
+const migasLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'CALISTA', item: abs(L('/')) },
+    { '@type': 'ListItem', position: 2, name: 'Blog', item: abs(L('/blog')) },
+    ...(tema ? [{ '@type': 'ListItem', position: 3, name: TT[tema].n, item: urlPagina }] : []),
+  ],
+};
 const referencias = tema ? [] : guias.filter((g) => g.entry.data.referencia);
 ---
 
 <Layout title={titulo} description={lead}>
+  <script type="application/ld+json" set:html={JSON.stringify(ld)} />
+  <script type="application/ld+json" set:html={JSON.stringify(migasLd)} />
   <section class="section">
     <div class="container">
       <header class="cab">
         <p class="eyebrow">{tema ? <a href={L('/blog')}>← {x.eyebrow}</a> : x.eyebrow}</p>
         <h1>{h1}</h1>
         <p class="lead">{lead}</p>
+        {!tema && <p class="intro">{intro.t} <a href={L('/historia')}>{intro.a} →</a></p>}
       </header>
       <SeguirCanal compacto />
       {temas.length > 1 && (
@@ -64,7 +111,7 @@ const referencias = tema ? [] : guias.filter((g) => g.entry.data.referencia);
             {referencias.map((g) => (
               <li><a href={hrefGuia(g.entry, lang)}>
                 {g.d.portada_foto && <img src={img(g.d.portada_foto, { w: 480, h: 320 })} alt="" width="480" height="320" loading="eager" />}
-                <span class="ref-txt"><strong>{g.d.titulo}</strong><span class="ref-desc">{g.d.descripcion}</span><span class="ref-mas">{x.leer} →</span></span>
+                <span class="ref-txt"><h3 class="t">{g.d.titulo}</h3><span class="ref-desc">{g.d.descripcion}</span><span class="ref-mas">{x.leer} →</span></span>
               </a></li>
             ))}
           </ul>
@@ -82,10 +129,10 @@ const referencias = tema ? [] : guias.filter((g) => g.entry.data.referencia);
           {guias.map((g) => (
             <li data-categoria={g.d.categoria}>
               <a href={hrefGuia(g.entry, lang)}>
-                {g.d.portada_foto && <img src={img(g.d.portada_foto, { w: 640, h: 360 })} alt={g.d.titulo} width="640" height="360" loading="lazy" />}
+                {g.d.portada_foto && <img src={img(g.d.portada_foto, { w: 640, h: 360 })} alt="" width="640" height="360" loading="lazy" />}
                 <span class="txt">
                   <span class="meta"><span class:list={['cat', g.d.categoria]}>{cat[g.d.categoria]}</span>{!tema && g.entry.data.tema && <span class="tema">{TT[g.entry.data.tema].n}</span>}<time datetime={g.d.fecha.toISOString()}>{g.d.fecha.toLocaleDateString(locale, { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })}</time></span>
-                  <strong>{g.d.titulo}</strong>
+                  <h2 class="t">{g.d.titulo}</h2>
                   <span class="desc">{g.d.descripcion}</span>
                   <span class="mas">{x.leer} →</span>
                 </span>
@@ -160,17 +207,19 @@ const referencias = tema ? [] : guias.filter((g) => g.entry.data.referencia);
   .refs a { display: grid; grid-template-columns: 240px 1fr; gap: 1.3rem; align-items: center; text-decoration: none; color: inherit; }
   .refs img { width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; border-radius: calc(var(--radius) * 0.7); }
   .ref-txt { display: flex; flex-direction: column; gap: 0.45rem; }
-  .refs strong { font-size: 1.45rem; line-height: 1.25; color: var(--violet); }
+  .refs .t { margin: 0; font-size: 1.45rem; line-height: 1.25; color: var(--violet); }
   .ref-desc { font-size: 0.98rem; color: var(--muted); }
   .ref-mas { font-weight: 700; color: var(--violet); }
-  .refs a:hover strong, .refs a:focus-visible strong { text-decoration: underline; }
+  .refs a:hover .t, .refs a:focus-visible .t { text-decoration: underline; }
   @media (max-width: 640px) {
     .refs { padding: 1.1rem; }
     .refs a { grid-template-columns: 1fr; gap: 0.8rem; }
-    .refs strong { font-size: 1.2rem; }
+    .refs .t { font-size: 1.2rem; }
   }
   time { font-size: 0.8rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; }
-  strong { font-size: 1.15rem; color: var(--brand); line-height: 1.3; }
+  .t { margin: 0; font-family: inherit; font-weight: 700; font-size: 1.15rem; color: var(--brand); line-height: 1.3; }
+  .intro { margin-top: 0.9rem; font-size: 0.95rem; color: var(--muted); line-height: 1.6; }
+  .intro a { color: var(--violet); font-weight: 600; white-space: nowrap; }
   .desc { color: var(--muted); font-size: 0.95rem; }
   .mas { margin-top: auto; padding-top: 0.4rem; font-weight: 600; color: var(--violet); }
 </style>
