@@ -1,6 +1,7 @@
 ---
 import Layout from '../../layouts/Layout.astro';
 import WhatsAppButton from '../WhatsAppButton.astro';
+import VideoYoutube from '../VideoYoutube.astro';
 import { whatsappLink } from '../../lib/whatsapp';
 import { site } from '../../lib/site';
 import { ID } from '../../lib/entidades';
@@ -31,6 +32,12 @@ const louis = {
   fr: { rol: 'Responsable des ventes', detalle: 'Achat et vente de biens, et programmes Kalypso', idiomas: 'Vous reçoit en français, en espagnol, en anglais et en portugais' },
   en: { rol: 'Head of sales', detalle: 'Buying and selling property, and the Kalypso developments', idiomas: 'Speaks Spanish, French, English and Portuguese' },
   pt: { rol: 'Responsável de vendas', detalle: 'Compra e venda de imóveis e empreendimentos Kalypso', idiomas: 'Atende em português, espanhol, francês e inglês' },
+}[lang as 'es' | 'fr' | 'en' | 'pt']!;
+const podcast = {
+  es: { h: 'Metria Podcast', p: 'Conocé nuestro podcast sobre el mercado inmobiliario en Paraguay.', v: 'Video de presentación de Metria Podcast', l: 'Ver la página del podcast' },
+  fr: { h: 'Metria Podcast', p: 'Découvrez notre podcast sur le marché immobilier au Paraguay.', v: 'Vidéo de présentation de Metria Podcast', l: 'Voir la page du podcast' },
+  en: { h: 'Metria Podcast', p: 'Discover our podcast about the real estate market in Paraguay.', v: 'Metria Podcast introduction video', l: 'Go to the podcast page' },
+  pt: { h: 'Metria Podcast', p: 'Conheça nosso podcast sobre o mercado imobiliário no Paraguai.', v: 'Vídeo de apresentação do Metria Podcast', l: 'Ver a página do podcast' },
 }[lang as 'es' | 'fr' | 'en' | 'pt']!;
 const persona = {
   '@context': 'https://schema.org',
@@ -104,6 +111,13 @@ const persona = {
         <p>{t('hist.p_acompanamos')}</p>
       </div>
 
+      <div class="podcast">
+        <h2>{podcast.h}</h2>
+        <p>{podcast.p}</p>
+        <VideoYoutube id={site.podcastPresentacion} titulo={podcast.v} />
+        <p><a href={localizePath('/podcast', lang)}>{podcast.l} →</a></p>
+      </div>
+
       <div class="cta">
         <a href={localizePath('/comprar', lang)} class="btn btn--primary">{t('hist.cta_ver')}</a>
         <WhatsAppButton
@@ -141,6 +155,9 @@ const persona = {
   .prose h2 {
     margin-top: 2.2rem;
   }
+  .podcast { margin-top: 2.5rem; }
+  .podcast p { font-size: 1.08rem; line-height: 1.7; }
+  .podcast p:last-child { margin-top: 1rem; }
   .cta {
     display: flex;
     flex-wrap: wrap;

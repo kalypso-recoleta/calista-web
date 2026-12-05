@@ -16,6 +16,10 @@ export const site = {
   // Alquiler temporal et Historia — voir numeroPorRuta() dans src/lib/whatsapp.ts
   whatsappTemporal: '595984333003',
   // Chaîne WhatsApp « CALISTA Inmobiliaria · Blog » : bouton « Suivre » sur le blog (vide = bouton masqué)
+  // Podcast YouTube (page /podcast). Pour ajouter un épisode : voir src/components/pages/PodcastBody.astro
+  podcastCanal: 'https://www.youtube.com/@metriapodcast',
+  podcastPresentacion: 'fVFwvaMXGpw',
+  podcastPresentacionFecha: '2026-12-04', // date de publication sur YouTube
   whatsappCanal: 'https://whatsapp.com/channel/0029Vapib3QG3R3jBiau240L',
 
   email: 'contacto@calista.com.py',
