@@ -41,7 +41,7 @@ const nav = [
     ],
   },
   {
-    href: '/blog', label: t('nav.guias'), tambien: ['/podcast'],
+    href: '/blog', label: 'Blog / Podcast', tambien: ['/podcast'],
     sub: [
       { href: '/blog', label: t('nav.guias') },
       { href: '/podcast', label: 'Podcast' },
@@ -307,7 +307,7 @@ const wa = whatsappLink(t('nav.wa_consulta'), numeroPorRuta(basePath));
 
   .header-cta { white-space: nowrap; }
   /* Menu compact sur les écrans moyens */
-  @media (max-width: 1279px) {
+  @media (max-width: 1439px) {
     .logo {
       height: 40px;
     }
@@ -320,7 +320,7 @@ const wa = whatsappLink(t('nav.wa_consulta'), numeroPorRuta(basePath));
       letter-spacing: 0.06em;
     }
   }
-  @media (max-width: 1023px) {
+  @media (max-width: 1199px) {
     .logo {
       height: 44px;
     }
