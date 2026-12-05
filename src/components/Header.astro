@@ -16,7 +16,7 @@ const t = useTranslations(lang);
 const { alternos } = Astro.props as { alternos?: Partial<Record<string, string>> };
 
 // Menu principal (ordinateur) : 6 rubriques. Terrenos et Areguá Forest sont sous « Comprar » ;
-// Reseñas, Historia et FAQ sont dans le menu mobile et le pied de page.
+// Le Podcast est sous « Blog ». Reseñas, Historia et FAQ sont dans le menu mobile et le pied de page.
 const PROPIETARIOS = { es: 'Propietarios', fr: 'Propriétaires', en: 'Owners', pt: 'Proprietários' }[lang as 'es' | 'fr' | 'en' | 'pt'];
 const CASAS = { es: 'Casas, departamentos y oficinas', fr: 'Maisons, appartements et bureaux', en: 'Houses, apartments and offices', pt: 'Casas, apartamentos e escritórios' }[lang as 'es' | 'fr' | 'en' | 'pt'];
 const nav = [
@@ -40,7 +40,13 @@ const nav = [
       { href: '/tasaciones', label: t('footer.tasaciones') },
     ],
   },
-  { href: '/blog', label: t('nav.guias') },
+  {
+    href: '/blog', label: t('nav.guias'), tambien: ['/podcast'],
+    sub: [
+      { href: '/blog', label: t('nav.guias') },
+      { href: '/podcast', label: 'Podcast' },
+    ],
+  },
 ];
 // Menu mobile : toutes les rubriques
 const navMovil = [
