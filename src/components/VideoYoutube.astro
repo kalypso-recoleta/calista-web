@@ -9,7 +9,7 @@ const { id, titulo } = Astro.props;
 ---
 <div class="yt" data-yt={id} data-titulo={titulo}>
   <button type="button" class="yt-btn" aria-label={`▶ ${titulo}`}>
-    <img src={`https://i.ytimg.com/vi/${id}/hqdefault.jpg`} alt={titulo} width="480" height="360" loading="lazy" decoding="async" />
+    <img src={`https://i.ytimg.com/vi/${id}/maxresdefault.jpg`} data-repli={`https://i.ytimg.com/vi/${id}/hqdefault.jpg`} alt={titulo} width="1280" height="720" loading="lazy" decoding="async" />
     <span class="yt-play" aria-hidden="true">
       <svg viewBox="0 0 68 48" width="68" height="48"><path d="M66.5 7.7a8.5 8.5 0 0 0-6-6C55.2.3 34 .3 34 .3s-21.2 0-26.5 1.4a8.5 8.5 0 0 0-6 6C.1 13 .1 24 .1 24s0 11 1.4 16.3a8.5 8.5 0 0 0 6 6C12.8 47.7 34 47.7 34 47.7s21.2 0 26.5-1.4a8.5 8.5 0 0 0 6-6C67.9 35 67.9 24 67.9 24s0-11-1.4-16.3z" fill="#f00"/><path d="M45 24 27 14v20z" fill="#fff"/></svg>
     </span>
@@ -18,6 +18,14 @@ const { id, titulo } = Astro.props;
 
 <script>
   document.querySelectorAll<HTMLElement>('.yt').forEach((el) => {
+    // Miniature HD (1280×720) ; si YouTube ne l'a pas (image grise de 120 px ou erreur), on reprend la version 480×360
+    const img = el.querySelector<HTMLImageElement>('img');
+    const repli = () => { if (img && img.dataset.repli && img.src !== img.dataset.repli) img.src = img.dataset.repli; };
+    if (img) {
+      img.addEventListener('error', repli);
+      const verif = () => { if (img.naturalWidth > 0 && img.naturalWidth <= 120) repli(); };
+      img.complete ? verif() : img.addEventListener('load', verif, { once: true });
+    }
     el.querySelector('button')?.addEventListener('click', () => {
       const f = document.createElement('iframe');
       f.src = `https://www.youtube-nocookie.com/embed/${el.dataset.yt}?autoplay=1&rel=0`;
