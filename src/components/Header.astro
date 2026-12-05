@@ -74,7 +74,7 @@ const wa = whatsappLink(t('nav.wa_consulta'), numeroPorRuta(basePath));
 <header class="site-header">
   <div class="container bar">
     <a href={localizePath('/', lang)} class="brand" aria-label={`${site.nombre} — inicio`}>
-      <img src="/logo-calista.png" alt={site.nombre} class="logo" width="180" height="76" />
+      <img src="/logo-calista-oscuro.png" alt={site.nombre} class="logo" width="180" height="76" />
     </a>
 
     <nav class="nav" aria-label="Principal">
@@ -362,6 +362,27 @@ const wa = whatsappLink(t('nav.wa_consulta'), numeroPorRuta(basePath));
   .nav-grupo:focus-within .nav-sub { display: flex; }
   .nav-sub a { padding: 0.55rem 0.8rem; border-radius: var(--radius-sm); color: var(--ink); font-size: 0.9rem; font-weight: 600; text-decoration: none; white-space: nowrap; }
   .nav-sub a:hover, .nav-sub a.activo { background: var(--violet-soft); color: var(--violet); }
+  /* ===== Bandeau violet nuit, accents dorés (déc. 2026) ===== */
+  .site-header {
+    background: #21122b; /* violet nuit, choisi par Hélène (le violet --violet était trop vif) */
+    border-bottom: 1px solid var(--gold);
+    box-shadow: 0 10px 28px -14px rgba(176, 141, 87, 0.65);
+  }
+  .site-header::before { background: linear-gradient(to right, transparent, var(--gold) 20%, var(--gold) 80%, transparent); height: 2px; }
+  .nav-link { color: rgba(255, 255, 255, 0.82); }
+  .nav-link:hover { background: rgba(176, 141, 87, 0.16); color: #fff; }
+  .nav-link.active { background: transparent; color: #fff; box-shadow: inset 0 -2px 0 var(--gold); border-radius: 0; }
+  .lang-switch { background: transparent; border-color: rgba(176, 141, 87, 0.7); }
+  .lang-switch .lang { color: rgba(255, 255, 255, 0.8); }
+  .lang-switch .lang:hover { color: #fff; }
+  .lang-switch .lang.on { background: var(--gold); color: var(--violet); }
+  .header-cta.btn--primary { background: var(--gold); border-color: var(--gold); color: var(--violet); box-shadow: 0 6px 18px -8px rgba(176, 141, 87, 0.8); }
+  .header-cta.btn--primary:hover { background: #c4a26c; border-color: #c4a26c; color: var(--violet); }
+  .menu-toggle { border-color: var(--gold); color: #fff; }
+  .menu-toggle span { background: #fff; }
+  .mobile-nav { border-top-color: rgba(255, 255, 255, 0.12); }
+  .mobile-nav a:not(.lang) { color: #fff; border-bottom-color: rgba(255, 255, 255, 0.12); }
+  .nav-sub { border-top-color: var(--gold); }
 </style>
 
 <script>
