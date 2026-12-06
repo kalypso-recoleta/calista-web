@@ -3,7 +3,7 @@ titulo: "Depto 1 dorm · 48 m² – Mburucuyá"
 en_linea: false
 operacion: alquiler
 tipo: departamento
-estado: disponible
+estado: alquilado
 destacado: true
 lateral: false
 portada: false

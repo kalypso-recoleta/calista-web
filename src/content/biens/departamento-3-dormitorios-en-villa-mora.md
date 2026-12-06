@@ -3,7 +3,7 @@ titulo: "Depto 3 dorm – Villa Morra"
 en_linea: false
 operacion: alquiler
 tipo: departamento
-estado: disponible
+estado: alquilado
 destacado: true
 lateral: true
 portada: false
