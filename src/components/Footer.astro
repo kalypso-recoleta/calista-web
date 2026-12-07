@@ -40,6 +40,7 @@ const year = new Date().getFullYear();
       <a href={L('/historia')}>{t('footer.nuestra_historia')}</a>
       <a href={L('/blog')}>{t('nav.guias')}</a>
       <a href={L('/podcast')}>Podcast</a>
+      <a href={site.whatsappCanal} target="_blank" rel="noopener">{({ es: 'Canal de WhatsApp', fr: 'Chaîne WhatsApp', en: 'WhatsApp channel', pt: 'Canal do WhatsApp' } as Record<string, string>)[lang] ?? 'Canal de WhatsApp'}</a>
       <a href={L('/preguntas-frecuentes')}>{t('footer.faq')}</a>
       <a href={L('/contacto')}>{t('footer.contacto')}</a>
       <a href={whatsappLink(undefined, numeroPorRuta(stripLocale(Astro.url.pathname).replace(/\/$/, '') || '/'))} target="_blank" rel="noopener">WhatsApp</a>
