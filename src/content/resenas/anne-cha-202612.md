@@ -2,7 +2,7 @@
 nombre: Anne Cha
 contexto: Renovó su departamento con Calista, que hoy administra su alquiler
 estrellas: 5
-destacada: false
+destacada: true
 texto: |-
   ¡Mi experiencia con Calista ha sido excelente! Hélène y Louis son personas sumamente profesionales, atentas, siempre disponibles y, sobre todo, de absoluta confianza y transparencia.
 
