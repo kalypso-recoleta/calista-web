@@ -51,7 +51,7 @@ export const site = {
   // Note Google affichée en haut de l'accueil (écrite dans la page pour Google et les IA).
   // ⚠️ À METTRE À JOUR à la main quand la note ou le nombre d'avis change. Vide = masqué.
   googleNota: '5,0',
-  googleCantidad: 22,
+  googleCantidad: 23,
 
   // Réseaux (laisse vide pour masquer)
   instagram: '',
