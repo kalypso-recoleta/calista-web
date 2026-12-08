@@ -258,6 +258,40 @@ status = 301
   to = "/blog/"
   status = 301
 
+# SEO (agent marketing, 08/12/2026) : anciennes adresses qui avaient de la valeur dans Google.
+# Une 301 vers la page actuelle garde leur référencement, au lieu du 410 générique ci-dessous.
+# Doivent rester AVANT les règles /property/* (Netlify applique la première règle qui correspond).
+[[redirects]]
+  from = "/property/kalypso"
+  to = "/desarrollos/kalypso-recoleta/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/property/aregua-forest-vivi-la-naturaleza-inverti-en-tu-futuro"
+  to = "/terrenos/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/favorite-properties"
+  to = "/"
+  status = 301
+  force = true
+
+# Fiche Residence ROA : ancienne adresse mal formée (double tiret + accent) encore connue de Google
+[[redirects]]
+  from = "/propiedad/depto-2-dorm--65-m--residence-roa-herrera-asunci%C3%B3n"
+  to = "/propiedad/depto-2-dorm-65-m-residence-roa-herrera-asuncion/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/propiedad/depto-2-dorm--65-m--residence-roa-herrera-asunción"
+  to = "/propiedad/depto-2-dorm-65-m-residence-roa-herrera-asuncion/"
+  status = 301
+  force = true
+
 # Ancien site WordPress : pages supprimées définitivement (410 = Google les retire plus vite)
 
 [[redirects]]
