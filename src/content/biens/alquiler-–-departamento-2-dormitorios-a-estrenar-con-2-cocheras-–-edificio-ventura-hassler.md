@@ -37,18 +37,18 @@ imagenes:
   - /uploads/ventura-hassler-602-12.jpg
   - /uploads/ventura-hassler-602-13.jpg
   - /uploads/ventura-hassler-602-14.jpg
-descripcion: 2 dormitorios y 2 baños a estrenar en el Ventura Hassler, piso 6. 87,5 m² con balcón y parrilla, 1 cochera, piscina y gimnasio. Expensas incluidas.
+descripcion: 2 dormitorios y 2 baños a estrenar en el Ventura Hassler, piso 6. 87,5 m² con balcón y parrilla, 2 cocheras, piscina y gimnasio. Expensas incluidas.
 gama: otros
 fr:
   titulo: Appartement 2 ch. · 87,5 m² – Edificio Ventura Hassler, Herrera
-  descripcion: 2 chambres, 2 salles de bain, neuf, au 6ᵉ étage du Ventura Hassler. 87,5 m², balcon avec parrilla, 1 parking, piscine et salle de sport. Charges comprises.
+  descripcion: 2 chambres, 2 salles de bain, neuf, au 6ᵉ étage du Ventura Hassler. 87,5 m², balcon avec parrilla, 2 places de parking, piscine et salle de sport. Charges comprises.
   cuerpo: |-
     Appartement **neuf, jamais habité**, de **2 chambres et 2 salles de bain** au **6ᵉ étage** de l'Edificio Ventura Hassler, immeuble récent à l'angle de la RI 6 Boquerón et de la calle Dr. Hassler, dans le quartier Herrera, à la limite de Villa Morra.
 
     **Surface**
 
     - 87,5 m² privatifs, dont un balcon de 14,30 m² avec parrilla et vue dégagée sur la ville
-    - **1 place de parking couvertes** (rez-de-chaussée)
+    - **2 places de parking couvertes** (rez-de-chaussée)
 
     **Espaces et équipements**
 
@@ -72,14 +72,14 @@ fr:
     **Loyer : 6 000 000 Gs par mois, charges (expensas) et IVA compris.** Contactez-nous pour organiser une visite.
 en:
   titulo: 2-bed apartment · 87.5 m² – Edificio Ventura Hassler, Herrera
-  descripcion: Brand-new 2-bed, 2-bath apartment on the 6th floor of Ventura Hassler. 87.5 m², balcony with grill, 1 parking space, pool and gym. Fees included.
+  descripcion: Brand-new 2-bed, 2-bath apartment on the 6th floor of Ventura Hassler. 87.5 m², balcony with grill, 2 parking spaces, pool and gym. Fees included.
   cuerpo: |-
     **Brand-new, never lived in** apartment with **2 bedrooms and 2 bathrooms** on the **6th floor** of Edificio Ventura Hassler, a new building on the corner of RI 6 Boquerón and Calle Dr. Hassler, in the Herrera neighbourhood, on the edge of Villa Morra.
 
     **Size**
 
     - 87.5 m² private area, including a 14.30 m² balcony with built-in grill (parrilla) and open city views
-    - **1 covered parking space** (ground floor)
+    - **2 covered parking spaces** (ground floor)
 
     **Spaces and equipment**
 
@@ -103,14 +103,14 @@ en:
     **Rent: 6,000,000 Gs per month, building fees (expensas) and VAT included.** Contact us to arrange a viewing.
 pt:
   titulo: Apto 2 quartos · 87,5 m² – Edificio Ventura Hassler, Herrera
-  descripcion: Apartamento novo de 2 quartos e 2 banheiros no 6º andar do Ventura Hassler. 87,5 m², sacada com churrasqueira, 1 vagas, piscina e academia. Condomínio incluído.
+  descripcion: Apartamento novo de 2 quartos e 2 banheiros no 6º andar do Ventura Hassler. 87,5 m², sacada com churrasqueira, 2 vagas, piscina e academia. Condomínio incluído.
   cuerpo: |-
     Apartamento **novo, nunca habitado**, de **2 quartos e 2 banheiros** no **6º andar** do Edificio Ventura Hassler, edifício novo na esquina da RI 6 Boquerón com a calle Dr. Hassler, no bairro Herrera, na divisa com Villa Morra.
 
     **Área**
 
     - 87,5 m² privativos, incluindo uma sacada de 14,30 m² com churrasqueira e vista aberta sobre a cidade
-    - **1 vaga de garagem cobertas** (térreo)
+    - **2 vagas de garagem cobertas** (térreo)
 
     **Ambientes e equipamentos**
 
@@ -140,7 +140,7 @@ Departamento **a estrenar** de **2 dormitorios y 2 baños** en el **piso 6** del
 **Superficie**
 
 - 87,5 m² propios, incluido un balcón de 14,30 m² con parrilla y vista abierta sobre la ciudad
-- **1 cocheras cubiertas** (planta baja)
+- **2 cocheras cubiertas** (planta baja)
 
 **Espacios y equipamiento**
 

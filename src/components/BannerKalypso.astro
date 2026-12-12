@@ -26,7 +26,7 @@ const href = localizePath('/desarrollos/kalypso-recoleta', lang);
 ---
 
 <a class="banner" href={href}>
-  {foto && <img src={img(foto, { w: 1400, h: 440 })} alt="" width="1400" height="440" loading="eager" />}
+  {foto && <img src={img(foto, { w: 1400, h: 440 })} alt={e.nombre} width="1400" height="440" loading="eager" />}
   <div class="txt">
     <span class="sello">{t('des.propio_largo')}</span>
     <strong>{e.nombre}</strong>

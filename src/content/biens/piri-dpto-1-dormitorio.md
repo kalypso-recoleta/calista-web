@@ -12,7 +12,7 @@ desarrollo: false
 moneda: USD
 periodo: total
 ciudad: Asunción
-barrio: Mburucuya
+barrio: Mburucuyá
 ubicacion: '{"type":"Point","coordinates":[-57.5648687,-25.2626762]}'
 dormitorios: 1
 banos: 1

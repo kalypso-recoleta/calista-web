@@ -31,8 +31,6 @@ imagenes:
   - /uploads/78563e2e-d292-4069-a48e-1708b33eb7d5.JPG
   - /uploads/910a9db1-0c3d-4433-bd90-735b90410e68.JPG
 descripcion: |-
-  Versión breve
-
   🏢 EN VENTA – Depto 2 dorm · 65 m² – Residence ROA, Herrera (Asunción)
   💵 USD 129.000
 
@@ -46,7 +44,7 @@ fr:
     🏢 À VENDRE – Appartement 2 chambres · 65 m² – Residence ROA, Herrera (Asunción)
     💵 USD 129 000
 
-    Appartement neuf dans un immeuble récent (2025) sur Denis Roa. 3e étage avec ascenseur. 2 chambres, 2 salles de bain, séjour avec cuisine intégrée, balcon et place de parking.
+    Appartement neuf (immeuble de 2025) sur Denis Roa. 3e étage avec ascenseur. 2 chambres, 2 salles de bain, séjour avec cuisine intégrée, balcon et place de parking.
 
     Équipements : 🏊 piscine · 🌇 terrasse avec quincho · 🧺 buanderie · 🛡️ gardiennage 24 h/24
   cuerpo: |-

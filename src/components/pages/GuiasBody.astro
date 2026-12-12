@@ -110,7 +110,7 @@ const referencias = tema ? [] : guias.filter((g) => g.entry.data.referencia);
           <ul>
             {referencias.map((g) => (
               <li><a href={hrefGuia(g.entry, lang)}>
-                {g.d.portada_foto && <img src={img(g.d.portada_foto, { w: 480, h: 320 })} alt="" width="480" height="320" loading="eager" />}
+                {g.d.portada_foto && <img src={img(g.d.portada_foto, { w: 480, h: 320 })} alt={g.d.titulo} width="480" height="320" loading="eager" />}
                 <span class="ref-txt"><h3 class="t">{g.d.titulo}</h3><span class="ref-desc">{g.d.descripcion}</span><span class="ref-mas">{x.leer} →</span></span>
               </a></li>
             ))}
@@ -129,7 +129,7 @@ const referencias = tema ? [] : guias.filter((g) => g.entry.data.referencia);
           {guias.map((g) => (
             <li data-categoria={g.d.categoria}>
               <a href={hrefGuia(g.entry, lang)}>
-                {g.d.portada_foto && <img src={img(g.d.portada_foto, { w: 640, h: 360 })} alt="" width="640" height="360" loading="lazy" />}
+                {g.d.portada_foto && <img src={img(g.d.portada_foto, { w: 640, h: 360 })} alt={g.d.titulo} width="640" height="360" loading="lazy" />}
                 <span class="txt">
                   <span class="meta"><span class:list={['cat', g.d.categoria]}>{cat[g.d.categoria]}</span>{!tema && g.entry.data.tema && <span class="tema">{TT[g.entry.data.tema].n}</span>}<time datetime={g.d.fecha.toISOString()}>{g.d.fecha.toLocaleDateString(locale, { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })}</time></span>
                   <h2 class="t">{g.d.titulo}</h2>

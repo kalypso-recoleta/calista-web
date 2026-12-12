@@ -13,7 +13,7 @@ precio: 3700000
 moneda: PYG
 periodo: mes
 ciudad: Asunción
-barrio: Mburucuya
+barrio: Mburucuyá
 ubicacion: '{"type":"Point","coordinates":[-57.5648238,-25.2626391]}'
 dormitorios: 1
 banos: 1
