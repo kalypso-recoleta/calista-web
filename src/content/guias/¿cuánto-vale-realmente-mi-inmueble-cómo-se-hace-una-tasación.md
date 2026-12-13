@@ -60,7 +60,7 @@ fr:
     - **Pour un appartement :** le règlement de copropriété et l’attestation de charges (« expensas ») à jour.
     - **S’il est loué :** le bail en cours, avec le loyer et la date d’échéance.
 
-    Ces documents ne servent pas qu’à l’estimation. Au moment de la vente, le notaire (« escribano ») vérifiera la propriété grâce au certificat de situation du bien (« certificado de condiciones de dominio ») délivré par la Direction générale des registres publics, et contrôlera que l’impôt foncier est payé. Repérer un problème à temps évite les mauvaises surprises au moment de signer.
+    Ces documents ne servent pas qu’à l’estimation. Au moment de la vente, le notaire (« escribano ») vérifiera la propriété grâce au certificat de situation du bien (« certificado de condiciones de dominio ») délivré par la Direction générale des registres publics, et contrôlera que l’impôt foncier est payé. En pratique, l’eau, l’électricité et les charges sont généralement vérifiées de façon plus légère. De plus, au Paraguay, les charges (« expensas ») sont en général appelées le mois suivant, car elles portent sur les dépenses réelles : celles d’octobre se paient en novembre, celles de novembre en décembre. Le jour de la signature, il est donc peu probable que celles du mois en cours soient réglées, et le notaire prévoit le plus souvent une clause : le vendeur reste responsable des dettes du logement (charges, eau, électricité et internet) jusqu’à la date de la signature. Repérer un problème à temps évite les mauvaises surprises au moment de signer.
 
     ## Les erreurs fréquentes
 
@@ -152,7 +152,7 @@ en:
     - **For an apartment:** the condominium regulations and proof that condominium fees (“expensas”) are up to date.
     - **If it is rented:** the current lease, with the rent and the end date.
 
-    These documents are not only useful for the valuation. When the sale takes place, the notary (“escribano”) will check ownership through the certificate of title status (“certificado de condiciones de dominio”) issued by the General Directorate of Public Registries, and will confirm that the property tax has been paid. Spotting a problem early avoids surprises at signing.
+    These documents are not only useful for the valuation. When the sale takes place, the notary (“escribano”) will check ownership through the certificate of title status (“certificado de condiciones de dominio”) issued by the General Directorate of Public Registries, and will confirm that the property tax has been paid. In practice, water, electricity and condominium fees are usually checked more lightly. In addition, condominium fees (“expensas”) in Paraguay are generally charged the following month, because they are based on actual costs: October’s are paid in November, November’s in December. On the day of signing, the current month’s fees are therefore unlikely to have been paid, so the notary usually includes a clause making the seller responsible for the property’s debts (condominium fees, water, electricity and internet) up to the signing date. Spotting a problem early avoids surprises at signing.
 
     ## Common mistakes
 
@@ -244,7 +244,7 @@ pt:
     - **Para um apartamento:** o reglamento de copropiedad (convenção de condomínio) e o comprovante de expensas em dia.
     - **Se estiver alugado:** o contrato vigente, com o valor e a data de vencimento.
 
-    Esses documentos não servem apenas para a avaliação. Na hora da venda, o tabelião («escribano») verificará a titularidade com o certificado de condições de domínio («certificado de condiciones de dominio») da Direção Geral dos Registros Públicos e confirmará que o imposto imobiliário está pago. Detectar um problema a tempo evita surpresas no momento de assinar.
+    Esses documentos não servem apenas para a avaliação. Na hora da venda, o tabelião («escribano») verificará a titularidade com o certificado de condições de domínio («certificado de condiciones de dominio») da Direção Geral dos Registros Públicos e confirmará que o imposto imobiliário está pago. Na prática, a água, a eletricidade e as expensas costumam ser verificadas de forma mais leve. Além disso, no Paraguai as expensas geralmente são cobradas no mês seguinte, porque são calculadas sobre os gastos reais: as de outubro são pagas em novembro, as de novembro em dezembro. Por isso, no dia da assinatura é pouco provável que as do mês em curso estejam pagas, e o tabelião costuma incluir uma cláusula: o vendedor responde pelas dívidas do imóvel (expensas, água, eletricidade e internet) até a data da assinatura. Detectar um problema a tempo evita surpresas no momento de assinar.
 
     ## Os erros frequentes
 
@@ -331,7 +331,7 @@ Una tasación seria se apoya en la situación real del inmueble. Antes de la vis
 - **Para un departamento:** el reglamento de copropiedad y la constancia de expensas al día.
 - **Si está alquilado:** el contrato vigente, con el monto y la fecha de vencimiento.
 
-Estos documentos no solo sirven para la tasación. Cuando llegue la venta, el escribano verificará la titularidad con el certificado de condiciones de dominio de la Dirección General de los Registros Públicos y controlará que el impuesto inmobiliario esté pagado. Detectar un problema a tiempo evita sorpresas al momento de firmar.
+Estos documentos no solo sirven para la tasación. Cuando llegue la venta, el escribano verificará la titularidad con el certificado de condiciones de dominio de la Dirección General de los Registros Públicos y controlará que el impuesto inmobiliario esté pagado. En la práctica, el agua, la electricidad y las expensas suelen verificarse de forma más liviana. Además, en Paraguay las expensas se cobran generalmente al mes siguiente, porque se calculan sobre los gastos reales: las de octubre se pagan en noviembre, las de noviembre en diciembre. Por eso, el día de la firma es poco probable que las del mes en curso estén pagadas, y el escribano suele incluir una cláusula: el vendedor responde por las deudas del inmueble (expensas, agua, electricidad e internet) hasta la fecha de la firma. Detectar un problema a tiempo evita sorpresas al momento de firmar.
 
 ## Los errores frecuentes
 
