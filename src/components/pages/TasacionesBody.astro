@@ -16,6 +16,7 @@ const tipos = [
   { t: t('tas.a_t'), d: t('tas.a_d') },
 ];
 const pasos = [1, 2, 3].map((n) => ({ n: `0${n}`, t: t(`tas.p${n}_t`), d: t(`tas.p${n}_d`) }));
+import GuiasRelacionadas from '../GuiasRelacionadas.astro';
 ---
 
 <Layout title={t('seo.tas_title')} description={t('tas.lead')}>
@@ -74,6 +75,8 @@ const pasos = [1, 2, 3].map((n) => ({ n: `0${n}`, t: t(`tas.p${n}_t`), d: t(`tas
       <p class="precio">{t('tas.precio')}</p>
     </div>
   </section>
+
+  <GuiasRelacionadas slugs={["cuanto-vale-realmente-mi-inmueble-como-se-hace-una-tasacion", "heredar-un-inmueble-en-paraguay-como-se-tasa", "cuanto-cobra-una-inmobiliaria-en-paraguay"]} />
 
   <section class="section pegada">
     <div class="container">

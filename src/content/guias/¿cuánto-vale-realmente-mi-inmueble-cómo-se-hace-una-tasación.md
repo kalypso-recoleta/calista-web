@@ -49,11 +49,29 @@ fr:
     - **La situation juridique et administrative** : titre de propriété, données cadastrales, éventuelles dettes d’impôts ou de charges, règlement de copropriété.
     - **Un bail en cours**, qui peut être un atout pour un investisseur et une contrainte pour un acquéreur souhaitant habiter rapidement le logement.
 
+    ## Les documents à réunir
+
+    Une estimation sérieuse s’appuie sur la situation réelle du bien. Avant la visite, il est utile d’avoir sous la main :
+
+    - **Le titre de propriété**, avec les références de la « finca » ou « matrícula » (numéro d’inscription au registre).
+    - **Le numéro de compte cadastral (« cuenta corriente catastral ») ou le « padrón »**, qui identifie le bien au cadastre.
+    - **Le justificatif de paiement de l’impôt foncier (« impuesto inmobiliario »).**
+    - **Les plans**, si vous les avez, surtout en cas d’agrandissement.
+    - **Pour un appartement :** le règlement de copropriété et l’attestation de charges (« expensas ») à jour.
+    - **S’il est loué :** le bail en cours, avec le loyer et la date d’échéance.
+
+    Ces documents ne servent pas qu’à l’estimation. Au moment de la vente, le notaire (« escribano ») vérifiera la propriété grâce au certificat de situation du bien (« certificado de condiciones de dominio ») délivré par la Direction générale des registres publics, et contrôlera que l’impôt foncier est payé. Repérer un problème à temps évite les mauvaises surprises au moment de signer.
+
     ## Les erreurs fréquentes
 
     - **Afficher trop cher « pour garder de la marge ».** Le bien risque de rester longtemps sur les portails, de perdre en attractivité et de nécessiter ensuite une baisse de prix.
     - **Copier le prix d’une annonce voisine** sans vérifier si les biens sont réellement comparables, ni savoir si le logement s’est vendu et à quel prix.
     - **Négliger les documents.** Une anomalie dans le titre ou les données cadastrales peut retarder ou bloquer la vente, même lorsque le prix est cohérent avec le marché.
+
+    ## En cas de crédit ou de succession
+
+    - **Si l’achat est financé par un crédit**, demandez à l’établissement financier quelle estimation il accepte avant de la commander. La Surintendance des banques de la Banque centrale du Paraguay fixe des exigences pour les experts évaluateurs de biens urbains et ruraux.
+    - **Dans une succession**, l’estimation aide les héritiers à connaître la valeur du bien avant de décider de le garder, de le louer ou de le vendre. Nous l’expliquons dans [J’ai hérité d’un bien au Paraguay : comment l’estimer ?](/fr/blog/j-ai-herite-d-un-bien-au-paraguay-comment-l-estimer-et-a-quoi-sert-cette-estimation/)
 
     ## Comment nous travaillons chez CALISTA
 
@@ -73,7 +91,15 @@ fr:
 
     - [Estimations immobilières](/fr/tasaciones/)
     - [Vendre votre bien](/fr/propietarios/)
-    - [Combien coûte une agence immobilière au Paraguay ?](/fr/blog/cuanto-cobra-una-inmobiliaria-en-paraguay/)
+    - [Combien coûte une agence immobilière au Paraguay ?](/fr/blog/combien-coute-une-agence-immobiliere-au-paraguay/)
+    - [J’ai hérité d’un bien au Paraguay : comment l’estimer ?](/fr/blog/j-ai-herite-d-un-bien-au-paraguay-comment-l-estimer-et-a-quoi-sert-cette-estimation/)
+
+    ## Sources
+
+    - [Banque centrale du Paraguay, Superintendencias : questions fréquentes](https://www.bcp.gov.py/superintendencias1)
+    - [Pouvoir judiciaire, Direction générale des registres publics, Disposición Técnico Registral n° 03/2025](https://pj.gov.py/images/contenido/dgrp/DTR-03-2025.pdf)
+    - [Pouvoir judiciaire, Instructivo SIGRE – Certificado Catastro Registral Inmobiliario](https://www.pj.gov.py/images/contenido/run/Instructivo_SIGRE_Certificado_Catastro_Registral_Inmobiliario.pdf)
+    - [The Rio Times, « Buying property in Paraguay as a foreigner » (2026)](https://www.riotimesonline.com/buying-property-paraguay-foreigners-2026/)
 en:
   titulo: How much is my property really worth? How a valuation works
   slug: how-much-is-my-property-really-worth-how-a-valuation-works
@@ -115,11 +141,29 @@ en:
     - **Legal and administrative status:** title, cadastral records, any outstanding taxes or condominium fees, and condominium regulations.
     - **An existing lease**, which can benefit an investor but restrict a buyer who wants to move in soon.
 
+    ## The documents to gather
+
+    A sound valuation is based on the property’s actual situation. Before the visit, it helps to have the following to hand:
+
+    - **The title deed**, with the property’s registry details (“finca” or “matrícula” number).
+    - **The cadastral account number (“cuenta corriente catastral”) or “padrón”**, which identifies the property in the cadastre.
+    - **Proof of payment of the property tax (“impuesto inmobiliario”).**
+    - **The floor plans**, if you have them, especially if the property has been extended.
+    - **For an apartment:** the condominium regulations and proof that condominium fees (“expensas”) are up to date.
+    - **If it is rented:** the current lease, with the rent and the end date.
+
+    These documents are not only useful for the valuation. When the sale takes place, the notary (“escribano”) will check ownership through the certificate of title status (“certificado de condiciones de dominio”) issued by the General Directorate of Public Registries, and will confirm that the property tax has been paid. Spotting a problem early avoids surprises at signing.
+
     ## Common mistakes
 
     - **Setting the price too high “to leave room for negotiation.”** The property may remain on listing platforms for a long time, lose appeal, and eventually require a price reduction.
     - **Copying the price of a nearby listing** without checking whether the properties are genuinely comparable or knowing whether it sold and at what price.
     - **Neglecting the documents.** Problems with the title or cadastral records can delay or prevent a sale, even when the price is consistent with the market.
+
+    ## If there is a mortgage or an inheritance
+
+    - **If the purchase is financed with a loan**, ask the lender which valuation it accepts before commissioning one. The Superintendency of Banks of the Central Bank of Paraguay sets requirements for appraisers of urban and rural property.
+    - **In an inheritance**, the valuation helps the heirs know what the property is worth before deciding whether to keep, rent or sell it. We explain this in [I inherited a property in Paraguay: how do I value it?](/en/blog/i-inherited-a-property-in-paraguay-how-do-i-value-it-and-what-is-the-valuation-for/)
 
     ## How we work at CALISTA
 
@@ -139,7 +183,15 @@ en:
 
     - [Property valuations](/en/tasaciones/)
     - [Sell your property](/en/propietarios/)
-    - [How much does a real estate agency charge in Paraguay?](/en/blog/cuanto-cobra-una-inmobiliaria-en-paraguay/)
+    - [How much does a real estate agency charge in Paraguay?](/en/blog/how-much-does-a-real-estate-agency-charge-in-paraguay/)
+    - [I inherited a property in Paraguay: how do I value it?](/en/blog/i-inherited-a-property-in-paraguay-how-do-i-value-it-and-what-is-the-valuation-for/)
+
+    ## Sources
+
+    - [Central Bank of Paraguay, Superintendencias: FAQ](https://www.bcp.gov.py/superintendencias1)
+    - [Judiciary, General Directorate of Public Registries, Disposición Técnico Registral No. 03/2025](https://pj.gov.py/images/contenido/dgrp/DTR-03-2025.pdf)
+    - [Judiciary, SIGRE instructions – Certificado Catastro Registral Inmobiliario](https://www.pj.gov.py/images/contenido/run/Instructivo_SIGRE_Certificado_Catastro_Registral_Inmobiliario.pdf)
+    - [The Rio Times, “Buying property in Paraguay as a foreigner” (2026)](https://www.riotimesonline.com/buying-property-paraguay-foreigners-2026/)
 pt:
   titulo: 'Quanto vale realmente o meu imóvel? Como é feita uma avaliação'
   slug: quanto-vale-realmente-o-meu-imovel-como-e-feita-uma-avaliacao
@@ -181,11 +233,29 @@ pt:
     - **A situação jurídica e administrativa:** título de propriedade, dados cadastrais, possíveis dívidas de impostos ou de expensas e reglamento de copropiedad (convenção de condomínio).
     - **Um contrato de aluguel vigente**, que pode ser uma vantagem para um investidor e uma limitação para quem quer se mudar em breve.
 
+    ## Os documentos que convém reunir
+
+    Uma avaliação séria se apoia na situação real do imóvel. Antes da visita, convém ter à mão:
+
+    - **O título de propriedade**, com os dados da «finca» ou «matrícula» (número de inscrição no registro).
+    - **A conta corrente catastral («cuenta corriente catastral») ou o «padrón»**, que identifica o imóvel no cadastro.
+    - **O comprovante de pagamento do imposto imobiliário («impuesto inmobiliario»).**
+    - **As plantas**, se você as tiver, sobretudo quando houve ampliações.
+    - **Para um apartamento:** o reglamento de copropiedad (convenção de condomínio) e o comprovante de expensas em dia.
+    - **Se estiver alugado:** o contrato vigente, com o valor e a data de vencimento.
+
+    Esses documentos não servem apenas para a avaliação. Na hora da venda, o tabelião («escribano») verificará a titularidade com o certificado de condições de domínio («certificado de condiciones de dominio») da Direção Geral dos Registros Públicos e confirmará que o imposto imobiliário está pago. Detectar um problema a tempo evita surpresas no momento de assinar.
+
     ## Os erros frequentes
 
     - **Anunciar caro demais «para deixar margem».** O imóvel pode passar muito tempo nos portais, perder atratividade e exigir depois uma redução de preço.
     - **Copiar o preço de um anúncio próximo** sem verificar se os imóveis são realmente comparáveis nem saber se foi vendido e por qual preço.
     - **Descuidar dos documentos.** Um problema no título ou nos dados cadastrais pode atrasar ou impedir a venda, mesmo quando o preço é coerente com o mercado.
+
+    ## Se houver um financiamento ou uma sucessão
+
+    - **Se a compra for financiada**, pergunte à instituição financeira qual avaliação ela aceita antes de encomendá-la. A Superintendência de Bancos do Banco Central do Paraguai estabelece requisitos para os peritos avaliadores de imóveis urbanos e rurais.
+    - **Em uma sucessão**, a avaliação ajuda os herdeiros a conhecer o valor do imóvel antes de decidir se o mantêm, alugam ou vendem. Explicamos isso em [Herdei um imóvel no Paraguai: como avaliá-lo?](/pt/blog/herdei-um-imovel-no-paraguai-como-avalia-lo-e-para-que-serve-a-avaliacao/)
 
     ## Como trabalhamos na CALISTA
 
@@ -205,7 +275,15 @@ pt:
 
     - [Avaliações de imóveis](/pt/tasaciones/)
     - [Vender seu imóvel](/pt/propietarios/)
-    - [Quanto cobra uma imobiliária no Paraguai?](/pt/blog/cuanto-cobra-una-inmobiliaria-en-paraguay/)
+    - [Quanto cobra uma imobiliária no Paraguai?](/pt/blog/quanto-cobra-uma-imobiliaria-no-paraguai/)
+    - [Herdei um imóvel no Paraguai: como avaliá-lo?](/pt/blog/herdei-um-imovel-no-paraguai-como-avalia-lo-e-para-que-serve-a-avaliacao/)
+
+    ## Fontes
+
+    - [Banco Central do Paraguai, Superintendencias: perguntas frequentes](https://www.bcp.gov.py/superintendencias1)
+    - [Poder Judiciário, Direção Geral dos Registros Públicos, Disposición Técnico Registral n.º 03/2025](https://pj.gov.py/images/contenido/dgrp/DTR-03-2025.pdf)
+    - [Poder Judiciário, Instructivo SIGRE – Certificado Catastro Registral Inmobiliario](https://www.pj.gov.py/images/contenido/run/Instructivo_SIGRE_Certificado_Catastro_Registral_Inmobiliario.pdf)
+    - [The Rio Times, «Buying property in Paraguay as a foreigner» (2026)](https://www.riotimesonline.com/buying-property-paraguay-foreigners-2026/)
 ---
 
 Una tasación sirve para determinar **un rango de valor coherente con el mercado y con tu proyecto**.
@@ -242,11 +320,29 @@ Una buena tasación utiliza los métodos adecuados al inmueble y explica las hip
 - **La situación jurídica y administrativa:** título de propiedad, datos catastrales, posibles deudas de impuestos o expensas y reglamento de copropiedad.
 - **Un contrato de alquiler vigente**, que puede ser una ventaja para un inversor y una limitación para quien quiere mudarse pronto.
 
+## Los documentos que conviene reunir
+
+Una tasación seria se apoya en la situación real del inmueble. Antes de la visita, conviene tener a mano:
+
+- **El título de propiedad**, con los datos de la finca o matrícula.
+- **La cuenta corriente catastral o el padrón**, que identifica el inmueble ante el catastro.
+- **El comprobante de pago del impuesto inmobiliario.**
+- **Los planos**, si los tenés, sobre todo cuando hubo ampliaciones.
+- **Para un departamento:** el reglamento de copropiedad y la constancia de expensas al día.
+- **Si está alquilado:** el contrato vigente, con el monto y la fecha de vencimiento.
+
+Estos documentos no solo sirven para la tasación. Cuando llegue la venta, el escribano verificará la titularidad con el certificado de condiciones de dominio de la Dirección General de los Registros Públicos y controlará que el impuesto inmobiliario esté pagado. Detectar un problema a tiempo evita sorpresas al momento de firmar.
+
 ## Los errores frecuentes
 
 - **Publicar demasiado caro «para dejar margen».** El inmueble puede pasar mucho tiempo en los portales, perder atractivo y requerir después una reducción de precio.
 - **Copiar el precio de un anuncio cercano** sin verificar si los inmuebles son realmente comparables ni saber si se vendió y a qué precio.
 - **Descuidar los documentos.** Un problema en el título o en los datos catastrales puede demorar o impedir la venta, incluso cuando el precio es coherente con el mercado.
+
+## Si hay un crédito o una sucesión
+
+- **Si la compra se financia con un crédito**, consultá a la entidad financiera qué tasación acepta antes de encargarla. La Superintendencia de Bancos del Banco Central del Paraguay establece requisitos para los peritos valuadores de inmuebles urbanos y rurales.
+- **En una sucesión**, la tasación ayuda a los herederos a conocer el valor del inmueble antes de decidir si lo conservan, lo alquilan o lo venden. Lo explicamos en [Heredé un inmueble en Paraguay: ¿cómo tasarlo?](/blog/heredar-un-inmueble-en-paraguay-como-se-tasa/)
 
 ## Cómo trabajamos en CALISTA
 
@@ -267,3 +363,11 @@ _Este artículo es informativo. El ejemplo de cálculo utiliza cifras ilustrativ
 - [Tasaciones](/tasaciones/)
 - [Vender tu propiedad](/propietarios/)
 - [¿Cuánto cobra una inmobiliaria en Paraguay?](/blog/cuanto-cobra-una-inmobiliaria-en-paraguay/)
+- [Heredé un inmueble en Paraguay: ¿cómo tasarlo?](/blog/heredar-un-inmueble-en-paraguay-como-se-tasa/)
+
+## Fuentes
+
+- [Banco Central del Paraguay, Superintendencias: preguntas frecuentes](https://www.bcp.gov.py/superintendencias1)
+- [Poder Judicial, Dirección General de los Registros Públicos, Disposición Técnico Registral N.º 03/2025](https://pj.gov.py/images/contenido/dgrp/DTR-03-2025.pdf)
+- [Poder Judicial, Instructivo SIGRE – Certificado Catastro Registral Inmobiliario](https://www.pj.gov.py/images/contenido/run/Instructivo_SIGRE_Certificado_Catastro_Registral_Inmobiliario.pdf)
+- [The Rio Times, «Buying property in Paraguay as a foreigner» (2026)](https://www.riotimesonline.com/buying-property-paraguay-foreigners-2026/)

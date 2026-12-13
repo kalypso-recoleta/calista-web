@@ -1,0 +1,55 @@
+---
+/**
+ * « Para profundizar » : liens vers des articles du blog depuis une page de service
+ * (maillage interne pour Google). On passe les adresses espagnoles des articles ;
+ * titre, résumé et adresse sont pris dans la langue de la page.
+ */
+import { getCollection } from 'astro:content';
+import { slugify } from '../lib/slug';
+import { hrefGuia } from '../lib/guias';
+import { localizar } from '../lib/traduccion';
+import { getLangFromUrl, type Lang } from '../i18n/utils';
+
+interface Props {
+  slugs: string[];
+}
+const { slugs } = Astro.props;
+const lang = getLangFromUrl(Astro.url) as Lang;
+const TITULO: Record<string, string> = { es: 'Para profundizar', fr: 'Pour aller plus loin', en: 'Learn more', pt: 'Para saber mais' };
+const LEER: Record<string, string> = { es: 'Leer el artículo', fr: 'Lire l’article', en: 'Read the article', pt: 'Ler o artigo' };
+
+const todas = await getCollection('guias', (x) => !x.data.borrador);
+const guias = slugs
+  .map((s) => todas.find((g) => slugify(g.id) === s))
+  .filter((g): g is NonNullable<typeof g> => Boolean(g))
+  .map((g) => ({ href: hrefGuia(g, lang), d: localizar(g.data, lang) }));
+---
+
+{guias.length > 0 && (
+  <section class="section guias-rel">
+    <div class="container">
+      <h2>{TITULO[lang] ?? TITULO.es}</h2>
+      <ul>
+        {guias.map((g) => (
+          <li>
+            <a href={g.href}>
+              <span class="t">{g.d.titulo}</span>
+              <span class="d">{g.d.descripcion_seo || g.d.descripcion}</span>
+              <span class="mas">{LEER[lang] ?? LEER.es} →</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+)}
+
+<style>
+  .guias-rel h2 { margin-bottom: 1.25rem; }
+  .guias-rel ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); }
+  .guias-rel a { display: flex; flex-direction: column; gap: .5rem; height: 100%; padding: 1.25rem; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); color: var(--ink); text-decoration: none; }
+  .guias-rel a:hover { border-color: var(--gold); }
+  .guias-rel .t { font-family: var(--display); font-size: 1.3rem; line-height: 1.2; color: var(--violet); }
+  .guias-rel .d { color: var(--muted); font-size: .95rem; }
+  .guias-rel .mas { margin-top: auto; font-weight: 600; color: var(--violet); font-size: .9rem; }
+</style>

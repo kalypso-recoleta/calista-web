@@ -36,7 +36,7 @@ fr:
 
     **Exemple :** pour une vente de **150 000 USD**, avec une commission convenue de **5 %**, les honoraires s’élèvent à **7 500 USD**, hors TVA si celle-ci est facturée en supplément.
 
-    La commission est soumise à la TVA. Avant de comparer les propositions, demandez donc si le pourcentage annoncé **l’inclut déjà ou si elle s’ajoute**.
+    La commission est soumise à la TVA (« IVA »), dont le taux général au Paraguay est de **10 %**. Dans l’exemple ci-dessus, si la TVA s’ajoute, le total à payer est de 7 500 USD + 750 USD = **8 250 USD**. Avant de comparer les propositions, demandez donc si le pourcentage annoncé **l’inclut déjà ou si elle s’ajoute**.
 
     Il faut également préciser quand les honoraires sont payables : ne supposez pas qu’ils seront nécessairement réglés à la signature de l’acte authentique. L’accord doit définir ce qui déclenche le droit à commission et sa date de paiement.
 
@@ -76,6 +76,8 @@ fr:
     - Le suivi des obligations du bail.
 
     Ces prestations ont leurs propres honoraires. Si vous souhaitez déléguer la gestion du bien, demandez une proposition distinguant clairement **le coût de la recherche d’un locataire du coût de la gestion locative**.
+
+    **Un exemple concret : les tarifs de CALISTA.** La gestion coûte **5,5 % des loyers encaissés**, chaque mois, TVA comprise. La mise en location correspond à **un mois de loyer**, réparti à 50 % pour le propriétaire et 50 % pour le locataire, et comprend l’état des lieux d’entrée. Si vous avez acheté votre bien avec CALISTA, la mise en location de votre premier locataire est offerte. Le détail figure sur notre page [gestion locative](/fr/administracion/).
 
     ### Que prévoit le Code civil ?
 
@@ -131,6 +133,7 @@ fr:
     - [Gestion locative](/fr/administracion/)
     - [Vendre votre bien](/fr/propietarios/)
     - [Estimations immobilières](/fr/tasaciones/)
+    - [Combien vaut vraiment mon bien ? Comment se fait une estimation](/fr/blog/combien-vaut-vraiment-mon-bien-comment-se-fait-une-estimation/)
 
     ## Sources
 
@@ -138,6 +141,8 @@ fr:
     - [paraguayinmo.com](https://paraguayinmo.com/aprende/como-trabajar-con-un-agente-inmobiliario)
     - Alsina Inmuebles, [Marilú Alsina & Asociados](https://alsina-inmuebles.com.py/index.php?pagina=tarifas)
     - Corte Suprema de Justicia del Paraguay, [Code civil](https://www.csj.gov.py/cache/lederes/EDICI%C3%93N%20OFICIAL%20C%C3%B3digo%20Civil%20Paraguayo.pdf)
+    - DNIT, [Impuesto al Valor Agregado (IVA)](https://www.dnit.gov.py/web/portal-institucional/iva)
+    - La Nación, [IVA en Paraguay: el impuesto que está presente en casi todas las compras](https://www.lanacion.com.py/negocios/2026/07/17/iva-en-paraguay-el-impuesto-que-esta-presente-en-casi-todas-las-compras/) (17/07/2026)
 en:
   titulo: How much does a real estate agency charge in Paraguay?
   slug: how-much-does-a-real-estate-agency-charge-in-paraguay
@@ -166,7 +171,7 @@ en:
 
     **For example:** on a sale of **USD 150,000**, an agreed commission of **5%** amounts to **USD 7,500**, before VAT if this is charged separately.
 
-    The commission is subject to VAT. Before comparing proposals, ask whether the quoted percentage **already includes VAT or whether it will be added**.
+    The commission is subject to VAT (“IVA”), whose general rate in Paraguay is **10%**. In the example above, if VAT is added, the total payable is USD 7,500 + USD 750 = **USD 8,250**. Before comparing proposals, ask whether the quoted percentage **already includes VAT or whether it will be added**.
 
     You should also clarify when the fee becomes payable. Do not assume it will necessarily be paid when the title deed is signed. The agreement should specify what triggers entitlement to the commission and when payment is due.
 
@@ -206,6 +211,8 @@ en:
     - Monitoring obligations under the lease.
 
     These services carry their own fees. If you want to delegate management of the property, ask for a proposal that clearly separates **the cost of finding a tenant from the cost of managing the rental**.
+
+    **A concrete example: CALISTA’s fees.** Management costs **5.5% of the rent collected**, each month, VAT included. Letting costs **one month’s rent**, split 50% landlord and 50% tenant, and includes the move-in inventory. If you bought your property through CALISTA, letting to your first tenant is free of charge. Full details are on our [rental management](/en/administracion/) page.
 
     ### What does the Civil Code provide?
 
@@ -261,6 +268,7 @@ en:
     - [Rental management](/en/administracion/)
     - [Sell your property](/en/propietarios/)
     - [Property valuations](/en/tasaciones/)
+    - [How much is my property really worth? How a valuation works](/en/blog/how-much-is-my-property-really-worth-how-a-valuation-works/)
 
     ## Sources
 
@@ -268,6 +276,8 @@ en:
     - [paraguayinmo.com](https://paraguayinmo.com/aprende/como-trabajar-con-un-agente-inmobiliario)
     - Alsina Inmuebles, [Marilú Alsina & Asociados](https://alsina-inmuebles.com.py/index.php?pagina=tarifas)
     - Corte Suprema de Justicia del Paraguay, [Civil Code](https://www.csj.gov.py/cache/lederes/EDICI%C3%93N%20OFICIAL%20C%C3%B3digo%20Civil%20Paraguayo.pdf)
+    - DNIT, [Impuesto al Valor Agregado (IVA)](https://www.dnit.gov.py/web/portal-institucional/iva)
+    - La Nación, [IVA en Paraguay: el impuesto que está presente en casi todas las compras](https://www.lanacion.com.py/negocios/2026/07/17/iva-en-paraguay-el-impuesto-que-esta-presente-en-casi-todas-las-compras/) (17/07/2026)
 pt:
   titulo: 'Quanto cobra uma imobiliária no Paraguai?'
   slug: quanto-cobra-uma-imobiliaria-no-paraguai
@@ -298,7 +308,7 @@ pt:
 
     **Por exemplo:** para uma venda de **USD 150.000**, com uma comissão acordada de **5 %**, os honorários são de **USD 7.500**, antes do IVA (imposto sobre o valor agregado) se este tiver sido orçado à parte.
 
-    A comissão está sujeita ao IVA. Por isso, antes de comparar propostas, pergunte se a porcentagem anunciada **já o inclui ou se ele é acrescentado**.
+    A comissão está sujeita ao IVA, cuja alíquota geral no Paraguai é de **10 %**. No exemplo acima, se o IVA for acrescentado, o total a pagar é de USD 7.500 + USD 750 = **USD 8.250**. Por isso, antes de comparar propostas, pergunte se a porcentagem anunciada **já o inclui ou se ele é acrescentado**.
 
     Também convém esclarecer quando deve ser paga: não presuma que será necessariamente na assinatura da escritura (escritura pública). O acordo deve especificar qual fato gera a cobrança e qual é a data de pagamento.
 
@@ -338,6 +348,8 @@ pt:
     - Acompanhamento das obrigações do contrato.
 
     Esses serviços têm honorários próprios. Se você quiser delegar a gestão do imóvel, peça uma proposta que distinga claramente **o custo de conseguir o inquilino do custo de administrar o aluguel**.
+
+    **Um exemplo concreto: as tarifas da CALISTA.** A administração custa **5,5 % dos aluguéis recebidos**, todo mês, IVA incluído. A locação equivale a **um mês de aluguel**, dividido 50 % proprietário e 50 % inquilino, e inclui a vistoria de entrada. Se você comprou seu imóvel com a CALISTA, a locação para o seu primeiro inquilino não tem custo. Os detalhes estão na nossa página de [administração de aluguéis](/pt/administracion/).
 
     ## O que estabelece o Código Civil?
 
@@ -393,6 +405,7 @@ pt:
     - [Administração de aluguéis](/pt/administracion/)
     - [Vender seu imóvel](/pt/propietarios/)
     - [Avaliações de imóveis](/pt/tasaciones/)
+    - [Quanto vale realmente o meu imóvel? Como é feita uma avaliação](/pt/blog/quanto-vale-realmente-o-meu-imovel-como-e-feita-uma-avaliacao/)
 
     ## Fontes
 
@@ -400,6 +413,8 @@ pt:
     - [paraguayinmo.com](https://paraguayinmo.com/aprende/como-trabajar-con-un-agente-inmobiliario)
     - Alsina Inmuebles, [Marilú Alsina & Asociados](https://alsina-inmuebles.com.py/index.php?pagina=tarifas)
     - Corte Suprema de Justicia del Paraguay, [Código Civil](https://www.csj.gov.py/cache/lederes/EDICI%C3%93N%20OFICIAL%20C%C3%B3digo%20Civil%20Paraguayo.pdf)
+    - DNIT, [Impuesto al Valor Agregado (IVA)](https://www.dnit.gov.py/web/portal-institucional/iva)
+    - La Nación, [IVA en Paraguay: el impuesto que está presente en casi todas las compras](https://www.lanacion.com.py/negocios/2026/07/17/iva-en-paraguay-el-impuesto-que-esta-presente-en-casi-todas-las-compras/) (17/07/2026)
 ---
 
 _Comisiones de venta y alquiler, reparto de los honorarios y servicios incluidos: lo que conviene saber antes de contratar._
@@ -425,7 +440,7 @@ La comisión suele calcularse como un porcentaje del precio de venta. El importe
 
 **Por ejemplo:** para una venta de **USD 150.000**, con una comisión acordada del **5 %**, los honorarios son de **USD 7.500**, antes del IVA si se presupuestó por separado.
 
-La comisión está sujeta a IVA. Por eso, antes de comparar propuestas, preguntá si el porcentaje anunciado **ya lo incluye o si se añade**.
+La comisión está sujeta al IVA, cuya tasa general en Paraguay es del **10 %**. En el ejemplo anterior, si el IVA se suma, el total a pagar es de USD 7.500 + USD 750 = **USD 8.250**. Por eso, antes de comparar propuestas, preguntá si el porcentaje anunciado **ya lo incluye o si se añade**.
 
 También conviene aclarar cuándo debe pagarse: no des por supuesto que será necesariamente al firmar la escritura. El acuerdo debe precisar qué hecho genera el cobro y cuál es la fecha de pago.
 
@@ -465,6 +480,8 @@ La **administración del alquiler** continúa después y puede incluir:
 - Seguimiento de las obligaciones del contrato.
 
 Estos servicios tienen honorarios propios. Si querés delegar la gestión del inmueble, pedí una propuesta que distinga claramente **el costo de conseguir al inquilino del costo de administrar el alquiler**.
+
+**Un ejemplo concreto: las tarifas de CALISTA.** La administración cuesta el **5,5 % de los alquileres cobrados**, cada mes, IVA incluido. La puesta en alquiler equivale a **un mes de alquiler**, repartido 50 % propietario y 50 % inquilino, e incluye el inventario de entrada. Si compraste tu inmueble con CALISTA, la puesta en alquiler de tu primer inquilino es sin cargo. El detalle está en nuestra página de [administración de alquileres](/administracion/).
 
 ## ¿Qué establece el Código Civil?
 
@@ -520,6 +537,7 @@ Elegir una inmobiliaria también implica entender cómo trabaja y qué compromis
 - [Administración de alquileres](/administracion/)
 - [Vender tu propiedad](/propietarios/)
 - [Tasaciones](/tasaciones/)
+- [¿Cuánto vale realmente mi inmueble? Cómo se hace una tasación](/blog/cuanto-vale-realmente-mi-inmueble-como-se-hace-una-tasacion/)
 
 ## Fuentes
 
@@ -527,3 +545,5 @@ Elegir una inmobiliaria también implica entender cómo trabaja y qué compromis
 - [paraguayinmo.com](https://paraguayinmo.com/aprende/como-trabajar-con-un-agente-inmobiliario)
 - Alsina Inmuebles, [Marilú Alsina & Asociados](https://alsina-inmuebles.com.py/index.php?pagina=tarifas)
 - Corte Suprema de Justicia del Paraguay, [Código Civil](https://www.csj.gov.py/cache/lederes/EDICI%C3%93N%20OFICIAL%20C%C3%B3digo%20Civil%20Paraguayo.pdf)
+- DNIT, [Impuesto al Valor Agregado (IVA)](https://www.dnit.gov.py/web/portal-institucional/iva)
+- La Nación, [IVA en Paraguay: el impuesto que está presente en casi todas las compras](https://www.lanacion.com.py/negocios/2026/07/17/iva-en-paraguay-el-impuesto-que-esta-presente-en-casi-todas-las-compras/) (17/07/2026)

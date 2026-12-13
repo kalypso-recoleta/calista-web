@@ -18,6 +18,7 @@ const pasosVender = [
   { n: '04', t: t('prop.paso4_t'), d: t('prop.paso4_d') },
 ];
 
+import GuiasRelacionadas from '../GuiasRelacionadas.astro';
 ---
 
 <Layout title={t('seo.prop_title')} description={t('prop.hero_lead')}>
@@ -60,6 +61,8 @@ const pasosVender = [
       </div>
     </div>
   </section>
+
+  <GuiasRelacionadas slugs={["cuanto-vale-realmente-mi-inmueble-como-se-hace-una-tasacion", "cuanto-cobra-una-inmobiliaria-en-paraguay"]} />
 
   <section class="section pegada">
     <div class="container">
