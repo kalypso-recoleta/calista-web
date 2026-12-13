@@ -6,6 +6,7 @@ tema: alquilar
 borrador: false
 fecha: 2026-10-26T10:00:00
 portada_foto: /uploads/departamento-amoblado-silla.jpg
+portada_ia: true
 fr:
   titulo: Préparer un appartement meublé pour la location
   slug: preparer-un-appartement-meuble-pour-la-location

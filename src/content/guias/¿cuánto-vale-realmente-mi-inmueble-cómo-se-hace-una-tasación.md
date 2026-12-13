@@ -8,6 +8,7 @@ tema: propietarios
 borrador: false
 fecha: 2026-10-08T07:47:00
 portada_foto: /uploads/La valeur immobilière à la loupe.jpg
+portada_ia: true
 fr:
   titulo: Combien vaut vraiment mon bien ? Comment se fait une estimation
   slug: combien-vaut-vraiment-mon-bien-comment-se-fait-une-estimation

@@ -6,6 +6,7 @@ tema: comprar
 borrador: false
 fecha: 2026-10-08T09:25:00
 portada_foto: /uploads/La clé dorée vers la propriété.jpg
+portada_ia: true
 fr:
   titulo: Comment financer l’achat de votre logement au Paraguay
   slug: comment-financer-l-achat-de-votre-logement-au-paraguay

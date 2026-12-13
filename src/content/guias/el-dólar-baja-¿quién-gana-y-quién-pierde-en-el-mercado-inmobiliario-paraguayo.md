@@ -8,6 +8,7 @@ tema: mercado
 borrador: false
 fecha: 2026-10-08T06:27:00
 portada_foto: /uploads/Dollar en chute, construction en essor.jpg
+portada_ia: true
 fr:
   titulo: 'Le dollar baisse : qui gagne et qui perd sur le marché immobilier paraguayen ?'
   slug: le-dollar-baisse-qui-gagne-et-qui-perd-sur-le-marche-immobilier-paraguayen

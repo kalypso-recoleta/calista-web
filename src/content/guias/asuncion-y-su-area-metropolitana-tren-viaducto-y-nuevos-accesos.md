@@ -7,6 +7,7 @@ tema: mercado
 borrador: false
 fecha: 2026-11-21T12:00:00
 portada_foto: /uploads/asuncion-en-movimiento.jpg
+portada_ia: true
 fr:
   titulo: "Asunción et son agglomération se transforment : train électrique, viaduc et nouveaux accès"
   slug: asuncion-et-son-agglomeration-se-transforment-train-electrique-viaduc-et-nouveaux-acces

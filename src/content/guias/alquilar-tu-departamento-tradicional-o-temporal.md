@@ -7,6 +7,7 @@ tema: alquilar
 borrador: false
 fecha: 2026-10-07
 portada_foto: /uploads/Fresque florale Kalypso au-dessus du canapé.jpg
+portada_ia: true
 fr:
   titulo: 'Location classique ou temporaire à Asunción : quelle option choisir ?'
   slug: location-classique-ou-temporaire-a-asuncion-quelle-option-choisir

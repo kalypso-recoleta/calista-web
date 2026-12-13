@@ -7,6 +7,7 @@ tema: vivir
 borrador: false
 fecha: 2026-10-13T18:30:00
 portada_foto: /uploads/Clé et loupe sur l’immobilier paraguayen.jpg
+portada_ia: true
 fr:
   titulo: 'Plus d’étrangers au Paraguay : une chance pour le marché, à condition d’acheter avec lucidité'
   slug: plus-d-etrangers-au-paraguay-une-chance-pour-le-marche-a-condition-d-acheter-avec-lucidite

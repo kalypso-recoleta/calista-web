@@ -7,6 +7,7 @@ tema: comprar
 borrador: false
 fecha: 2026-10-09T18:56:00
 portada_foto: /uploads/Du plan à l’appartement d’Asunción.jpg
+portada_ia: true
 fr:
   titulo: 'Acheter sur plan ou déjà livré à Asunción : quel choix pour vous ?'
   slug: acheter-sur-plan-ou-deja-livre-a-asuncion-quel-choix-pour-vous

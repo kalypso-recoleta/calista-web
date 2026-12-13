@@ -7,6 +7,7 @@ tema: invertir
 borrador: false
 fecha: 2026-10-08T06:38:00
 portada_foto: /uploads/Le panier des loyers face aux charges.jpg
+portada_ia: true
 fr:
   titulo: 'Acheter pour louer : du rendement brut à ce qu’il vous reste réellement'
   slug: acheter-pour-louer-du-rendement-brut-a-ce-qu-il-vous-reste-reellement

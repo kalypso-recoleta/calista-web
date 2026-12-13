@@ -7,6 +7,7 @@ tema: invertir
 borrador: false
 fecha: 2026-10-31T08:00:00
 portada_foto: /uploads/precios-en-alza-capital-brasileno.jpg
+portada_ia: true
 fr:
   titulo: 'Prix en hausse et capitaux brésiliens : qui achète aujourd’hui au Paraguay ?'
   slug: prix-en-hausse-et-capitaux-bresiliens-qui-achete-aujourd-hui-au-paraguay

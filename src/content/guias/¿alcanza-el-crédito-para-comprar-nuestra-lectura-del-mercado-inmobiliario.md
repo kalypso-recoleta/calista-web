@@ -7,6 +7,7 @@ tema: comprar
 borrador: false
 fecha: 2026-10-10T06:59:00
 portada_foto: /uploads/Crédit approuvé, épargne à compléter.jpg
+portada_ia: true
 fr:
   titulo: Le crédit suffit-il pour acheter ? Notre regard sur le marché immobilier
   slug: le-credit-suffit-il-pour-acheter-notre-regard-sur-le-marche-immobilier

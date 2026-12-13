@@ -8,6 +8,7 @@ tema: propietarios
 borrador: false
 fecha: 2026-10-19T13:21:00
 portada_foto: /uploads/La clé d’une transaction réussie.jpg
+portada_ia: true
 fr:
   titulo: Combien coûte une agence immobilière au Paraguay ?
   slug: combien-coute-une-agence-immobiliere-au-paraguay

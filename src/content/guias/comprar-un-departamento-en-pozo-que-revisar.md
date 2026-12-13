@@ -6,6 +6,7 @@ tema: comprar
 borrador: false
 fecha: 2026-10-07
 portada_foto: /uploads/Maquette Kalypso sur plans architecturaux.jpg
+portada_ia: true
 fr:
   titulo: "Acheter un appartement sur plan : ce qu'il faut vérifier avant de signer"
   slug: acheter-un-appartement-sur-plan-ce-qu-il-faut-verifier-avant-de-signer

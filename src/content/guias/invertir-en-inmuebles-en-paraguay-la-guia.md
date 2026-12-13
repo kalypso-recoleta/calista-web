@@ -14,6 +14,7 @@ esencial:
 borrador: false
 fecha: 2026-11-22T18:20:00
 portada_foto: /uploads/invertir-en-paraguay-guia.jpg
+portada_ia: true
 fr:
   titulo: 'Investir dans l’immobilier au Paraguay : le guide pour bien démarrer'
   titulo_seo: 'Investir au Paraguay dans l’immobilier : le guide complet'

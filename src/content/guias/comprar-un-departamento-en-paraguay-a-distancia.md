@@ -7,6 +7,7 @@ tema: comprar
 borrador: false
 fecha: 2026-11-21T08:00:00
 portada_foto: /uploads/comprar-un-departamento-a-distancia.jpg
+portada_ia: true
 fr:
   titulo: "Acheter un appartement au Paraguay sans être sur place"
   slug: acheter-un-appartement-au-paraguay-sans-etre-sur-place

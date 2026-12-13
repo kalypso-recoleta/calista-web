@@ -7,6 +7,7 @@ tema: propietarios
 borrador: false
 fecha: 2026-11-08T08:00:00
 portada_foto: /uploads/heredar-un-inmueble-en-paraguay.jpg
+portada_ia: true
 fr:
   titulo: "J’ai hérité d’un bien au Paraguay. Comment l’estimer et à quoi sert cette estimation ?"
   slug: j-ai-herite-d-un-bien-au-paraguay-comment-l-estimer-et-a-quoi-sert-cette-estimation

@@ -7,6 +7,7 @@ tema: comprar
 borrador: false
 fecha: 2026-10-29T20:20:00
 portada_foto: /uploads/Lot résidentiel au cœur d’Areguá.jpg
+portada_ia: true
 fr:
   titulo: "Acheter un terrain dans une résidence fermée : les atouts et les points de vigilance"
   slug: acheter-un-terrain-dans-une-residence-fermee-les-atouts-et-les-points-de-vigilance

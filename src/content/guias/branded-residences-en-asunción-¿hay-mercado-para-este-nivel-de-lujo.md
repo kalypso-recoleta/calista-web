@@ -8,6 +8,7 @@ tema: mercado
 borrador: false
 fecha: 2026-10-19T14:13:00
 portada_foto: /uploads/Le joyau résidentiel sous verre.jpg
+portada_ia: true
 fr:
   titulo: 'Résidences de marque à Asunción : existe-t-il un marché pour ce niveau de luxe ?'
   slug: residences-de-marque-a-asuncion-existe-t-il-un-marche-pour-ce-niveau-de-luxe

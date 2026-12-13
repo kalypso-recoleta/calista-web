@@ -7,6 +7,7 @@ tema: mercado
 borrador: false
 fecha: 2026-11-17T08:00:00
 portada_foto: /uploads/ueno-bank-mercado-inmobiliario.jpg
+portada_ia: true
 fr:
   titulo: "Ueno Bank et le marché immobilier : ce qui change pour acheteurs et investisseurs au Paraguay"
   slug: ueno-bank-et-le-marche-immobilier-ce-qui-change-pour-acheteurs-et-investisseurs-au-paraguay

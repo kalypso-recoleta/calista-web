@@ -7,6 +7,7 @@ tema: invertir
 borrador: false
 fecha: 2026-10-25T18:00:00
 portada_foto: /uploads/asuncion-crece-en-altura.jpg
+portada_ia: true
 fr:
   titulo: 'Asunción grandit en hauteur : construit-on ce dont les gens ont besoin ?'
   slug: asuncion-grandit-en-hauteur-construit-on-ce-dont-les-gens-ont-besoin

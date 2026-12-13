@@ -9,6 +9,7 @@ referencia: false
 borrador: false
 fecha: 2026-11-27T12:00:00
 portada_foto: /uploads/asuncion-barrios-verdes-skyline.jpg
+portada_ia: true
 esencial:
   - El precio de venta mediano va de 1.200 USD/m² en el Centro a 2.371 USD/m² en Las Lomas.
   - 'Rentabilidad bruta publicada: del 6,2 % (Mburucuyá) al 8,9 % (Las Mercedes) con los alquileres en guaraníes; del 6,3 % al 9,5 % (Recoleta) con todos los avisos.'

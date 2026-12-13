@@ -7,6 +7,7 @@ tema: mercado
 borrador: false
 fecha: 2026-11-05T08:00:00
 portada_foto: /uploads/caso-ueno-bank.jpg
+portada_ia: true
 fr:
   titulo: "Affaire Ueno Bank : ce qui change pour propriétaires, locataires et acheteurs"
   slug: affaire-ueno-bank-ce-qui-change-pour-proprietaires-locataires-et-acheteurs

@@ -7,6 +7,7 @@ tema: comprar
 borrador: false
 fecha: 2026-10-07T06:07:00
 portada_foto: /uploads/Signature notariale et remise des clés.jpg
+portada_ia: true
 fr:
   titulo: 'Acheter un bien immobilier au Paraguay : du contrat préliminaire à l’acte notarié'
   slug: acheter-un-bien-immobilier-au-paraguay-du-contrat-preliminaire-a-l-acte-notarie
