@@ -8,11 +8,21 @@ borrador: false
 fecha: 2026-10-25T18:00:00
 portada_foto: /uploads/asuncion-crece-en-altura.jpg
 portada_ia: true
+esencial:
+  - "Que un departamento se venda no garantiza que se alquile al precio previsto."
+  - "El salario mínimo es de Gs. 3.044.000 desde julio de 2026: necesitar vivienda no significa poder pagar cualquier alquiler."
+  - "Con un alquiler con expensas incluidas, si las expensas suben y el alquiler no puede subir, el propietario cobra menos."
+  - "Antes de comprar para alquilar, compará alquileres efectivamente acordados, expensas previstas y la oferta que va a competir con la unidad."
 fr:
   titulo: 'Asunción grandit en hauteur : construit-on ce dont les gens ont besoin ?'
   slug: asuncion-grandit-en-hauteur-construit-on-ce-dont-les-gens-ont-besoin
   titulo_seo: "Asunción grandit en hauteur : pour quels besoins ?"
   descripcion: 'Nouveaux immeubles, loyers et charges comprises : pourquoi vendre un appartement ne garantit pas de le louer au prix attendu par l’investisseur.'
+  esencial:
+    - "Qu'un appartement se vende ne garantit pas qu'il se loue au prix prévu."
+    - "Le salaire minimum est de 3 044 000 Gs depuis juillet 2026 : avoir besoin d'un logement ne veut pas dire pouvoir payer n'importe quel loyer."
+    - "Avec un loyer charges comprises, si les charges augmentent sans que le loyer puisse suivre, le propriétaire touche moins."
+    - "Avant d'acheter pour louer, comparez les loyers réellement signés, les charges prévues et l'offre qui fera concurrence au logement."
   cuerpo: |-
     **Les immeubles se vendent à des acheteurs et à des investisseurs. Mais leur fonctionnement à long terme dépend aussi de ceux qui vont y vivre : leurs besoins, leurs revenus et le budget qu’ils sont prêts à consacrer au logement.**
 
@@ -126,6 +136,11 @@ en:
   slug: asuncion-is-growing-upwards-are-we-building-what-people-need
   titulo_seo: "Asunción is growing upwards: is it what people need?"
   descripcion: 'New buildings, rents and included condominium fees: why selling an apartment does not guarantee renting it at the price the investor expects.'
+  esencial:
+    - "An apartment that sells is not guaranteed to rent at the expected price."
+    - "The minimum wage has been 3,044,000 Gs since July 2026: needing a home does not mean being able to pay any rent."
+    - "With rent that includes building fees, if the fees rise and the rent cannot follow, the owner earns less."
+    - "Before buying to let, compare rents actually agreed, expected building fees and the supply that will compete with the unit."
   cuerpo: |-
     **Buildings are sold to buyers and investors. But how they perform in the long run also depends on the people who will live in them: their needs, their incomes and the budget they are willing to spend on housing.**
 
@@ -239,6 +254,11 @@ pt:
   slug: assuncao-cresce-na-vertical-estamos-construindo-o-que-as-pessoas-precisam
   titulo_seo: "Assunção cresce na vertical: é o que as pessoas precisam?"
   descripcion: 'Novos edifícios, aluguéis e condomínio incluído: por que vender um apartamento não garante alugá-lo pelo preço que o investidor espera.'
+  esencial:
+    - "Um apartamento que se vende não tem garantia de ser alugado pelo preço previsto."
+    - "O salário mínimo é de Gs. 3.044.000 desde julho de 2026: precisar de moradia não significa poder pagar qualquer aluguel."
+    - "Com um aluguel com condomínio incluído, se o condomínio sobe e o aluguel não pode acompanhar, o proprietário recebe menos."
+    - "Antes de comprar para alugar, compare os aluguéis efetivamente fechados, o condomínio previsto e a oferta que vai concorrer com a unidade."
   cuerpo: |-
     **Os edifícios são vendidos a compradores e investidores. Mas seu funcionamento a longo prazo depende também de quem vai morar neles: suas necessidades, sua renda e o orçamento que estão dispostos a destinar à moradia.**
 

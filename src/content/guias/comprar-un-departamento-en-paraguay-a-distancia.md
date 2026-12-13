@@ -8,11 +8,21 @@ borrador: false
 fecha: 2026-11-21T08:00:00
 portada_foto: /uploads/comprar-un-departamento-a-distancia.jpg
 portada_ia: true
+esencial:
+  - "Un extranjero puede comprar un departamento urbano en Asunción; la restricción se aplica en la zona de seguridad fronteriza de 50 km."
+  - "Una visita por video en vivo, la última liquidación de expensas y la comparación con departamentos similares ayudan a elegir sin viajar."
+  - "Para firmar a distancia hace falta un poder especial por escritura pública, otorgado en el consulado o ante un notario con apostilla."
+  - "Confirmá los datos bancarios por un número ya verificado y coordiná cada pago con el escribano."
 fr:
   titulo: "Acheter un appartement au Paraguay sans être sur place"
   slug: acheter-un-appartement-au-paraguay-sans-etre-sur-place
   titulo_seo: "Acheter un appartement au Paraguay à distance"
   descripcion: "Visite vidéo, vérifications, procuration, paiement depuis l’étranger et remise des clés : comment acheter un appartement à Asunción en vivant à l’étranger."
+  esencial:
+    - "Un étranger peut acheter un appartement en ville à Asunción ; la restriction concerne la zone de sécurité frontalière de 50 km."
+    - "Une visite vidéo en direct, le dernier relevé de charges et la comparaison avec des appartements semblables aident à choisir sans se déplacer."
+    - "Pour signer à distance, il faut une procuration spéciale par acte authentique, établie au consulat ou devant un notaire avec apostille."
+    - "Confirmez les coordonnées bancaires par un numéro déjà vérifié et coordonnez chaque paiement avec le notaire (escribano)."
   cuerpo: |-
     Vous vivez à l’étranger et vous envisagez d’acheter un appartement à Asunción ? Vous pouvez visiter le bien en vidéo, faire effectuer les vérifications sur place et donner procuration à une personne de confiance pour signer l’acte. Le calendrier se prépare en amont, surtout si le prix est payé par virement international.
 
@@ -100,6 +110,11 @@ en:
   slug: buying-an-apartment-in-paraguay-without-being-there
   titulo_seo: "Buying an apartment in Paraguay from abroad"
   descripcion: "Video viewings, checks, power of attorney, paying from abroad and key handover: how to buy an apartment in Asunción while living in another country."
+  esencial:
+    - "A foreigner can buy an urban apartment in Asunción; the restriction applies to the 50 km border security zone."
+    - "A live video tour, the latest building-fee statement and a comparison with similar apartments help you choose without traveling."
+    - "To sign remotely you need a special power of attorney by public deed, granted at the consulate or before a notary with an apostille."
+    - "Confirm bank details through an already verified phone number and coordinate every payment with the notary (escribano)."
   cuerpo: |-
     Do you live abroad and are you thinking of buying an apartment in Asunción? You can view the property by video, have the checks done locally and give a trusted person power of attorney to sign the deed. Plan the timetable ahead, especially if you pay by international transfer.
 
@@ -187,6 +202,11 @@ pt:
   slug: comprar-um-apartamento-no-paraguai-sem-estar-no-pais
   titulo_seo: "Comprar apartamento no Paraguai a distância"
   descripcion: "Visita por vídeo, verificações, procuração, pagamento do exterior e entrega das chaves: como comprar um apartamento em Assunção morando fora do país."
+  esencial:
+    - "Um estrangeiro pode comprar um apartamento urbano em Assunção; a restrição se aplica à zona de segurança de fronteira de 50 km."
+    - "Uma visita por vídeo ao vivo, o último demonstrativo de condomínio e a comparação com apartamentos semelhantes ajudam a escolher sem viajar."
+    - "Para assinar a distância é preciso uma procuração especial por escritura pública, outorgada no consulado ou perante um notário com apostila."
+    - "Confirme os dados bancários por um número já verificado e coordene cada pagamento com o tabelião (escribano)."
   cuerpo: |-
     Você mora no exterior e pensa em comprar um apartamento em Assunção? É possível visitar o imóvel por vídeo, mandar fazer as verificações no local e dar procuração a uma pessoa de confiança para assinar a escritura. O cronograma deve ser preparado com antecedência, principalmente se o pagamento for feito por transferência internacional.
 

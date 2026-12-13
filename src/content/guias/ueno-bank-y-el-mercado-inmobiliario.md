@@ -8,11 +8,21 @@ borrador: false
 fecha: 2026-11-17T08:00:00
 portada_foto: /uploads/ueno-bank-mercado-inmobiliario.jpg
 portada_ia: true
+esencial:
+  - "El efecto más visible está en Che Róga Porã: según la AFD, las familias que ya tienen el crédito mantienen tasas, plazos y cuotas."
+  - "S&P y Moody's mantuvieron la calificación de Paraguay; Fitch la puso en observación negativa, sin prever riesgos más amplios para la estabilidad financiera."
+  - "Los economistas no coinciden sobre un contagio al resto del mercado inmobiliario; los compradores con fondos propios podrían tener más margen para negociar."
+  - "Conviene repartir la liquidez entre varias entidades y, si comprás en pozo, revisar la trayectoria y el financiamiento de la desarrolladora."
 fr:
   titulo: "Ueno Bank et le marché immobilier : ce qui change pour acheteurs et investisseurs au Paraguay"
   slug: ueno-bank-et-le-marche-immobilier-ce-qui-change-pour-acheteurs-et-investisseurs-au-paraguay
   titulo_seo: "Ueno Bank et le marché immobilier au Paraguay"
   descripcion: "Che Róga Porã, agences de notation, économistes et ce que nous voyons chez CALISTA : ce que change la crise Ueno pour acheter ou investir au Paraguay."
+  esencial:
+    - "L'effet le plus visible concerne Che Róga Porã : selon l'AFD, les familles qui ont déjà leur crédit gardent leurs taux, durées et mensualités."
+    - "S&P et Moody's ont maintenu la note du Paraguay ; Fitch l'a placée sous surveillance négative, sans prévoir de risque plus large pour la stabilité financière."
+    - "Les économistes divergent sur une contagion au reste du marché immobilier ; les acheteurs qui disposent de fonds propres pourraient avoir plus de marge pour négocier."
+    - "Mieux vaut répartir sa trésorerie entre plusieurs établissements et, pour un achat sur plan, examiner les réalisations et le financement du promoteur."
   cuerpo: |-
     Depuis la mise en résolution d’Ueno Bank, plusieurs clients me demandent si cette crise peut affecter leur projet immobilier au Paraguay. Certains envisagent de s’installer dans le pays. D’autres cherchent un appartement à louer ou se demandent s’il vaut mieux attendre avant d’acheter. Pour leur répondre, il est utile de regarder où l’impact se fait déjà sentir, ce qui inquiète les économistes et ce que nous observons dans les opérations que nous accompagnons chez CALISTA.
 
@@ -82,6 +92,11 @@ en:
   slug: ueno-bank-and-the-property-market-what-changes-for-buyers-and-investors-in-paraguay
   titulo_seo: "Ueno Bank and the property market in Paraguay"
   descripcion: "Che Róga Porã, rating agencies, economists and what we see at CALISTA: what the Ueno Bank crisis changes for buying or investing in Paraguay."
+  esencial:
+    - "The most visible effect is on Che Róga Porã: according to the AFD, families who already have their loan keep their rates, terms and payments."
+    - "S&P and Moody's kept Paraguay's rating; Fitch placed it on negative watch, without expecting wider risks to financial stability."
+    - "Economists disagree on contagion to the rest of the property market; buyers with their own funds may have more room to negotiate."
+    - "It makes sense to spread cash across several institutions and, when buying off-plan, to check the developer's track record and financing."
   cuerpo: |-
     Since Ueno Bank was taken over, several clients have asked me whether this crisis could affect their property plans in Paraguay. Some are thinking of moving to the country. Others are looking for an apartment to rent out, or want to know whether they should wait before buying. To answer them, it helps to look at where the impact is already being felt, what worries economists, and what we are seeing in the transactions we handle at CALISTA.
 
@@ -151,6 +166,11 @@ pt:
   slug: ueno-bank-e-o-mercado-imobiliario-o-que-muda-para-compradores-e-investidores-no-paraguai
   titulo_seo: "Ueno Bank e o mercado imobiliário no Paraguai"
   descripcion: "Che Róga Porã, agências de classificação, economistas e o que vemos na CALISTA: o que a crise do Ueno Bank muda para comprar ou investir no Paraguai."
+  esencial:
+    - "O efeito mais visível está no Che Róga Porã: segundo a AFD, as famílias que já têm o crédito mantêm taxas, prazos e parcelas."
+    - "A S&P e a Moody's mantiveram a nota do Paraguai; a Fitch a colocou em observação negativa, sem prever riscos mais amplos para a estabilidade financeira."
+    - "Os economistas divergem sobre um contágio ao resto do mercado imobiliário; compradores com recursos próprios podem ter mais margem para negociar."
+    - "Convém distribuir a liquidez entre várias instituições e, ao comprar na planta, verificar o histórico e o financiamento da incorporadora."
   cuerpo: |-
     Desde a intervenção do Ueno Bank, vários clientes me perguntam se esta crise pode afetar seu projeto imobiliário no Paraguai. Alguns pensam em se mudar para o país. Outros procuram um apartamento para alugar ou querem saber se é melhor esperar antes de comprar. Para responder, vale a pena olhar onde o impacto já se faz sentir, o que preocupa os economistas e o que estamos vendo nas operações que acompanhamos na CALISTA.
 

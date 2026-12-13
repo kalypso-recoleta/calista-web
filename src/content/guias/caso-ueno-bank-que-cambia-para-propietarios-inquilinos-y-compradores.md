@@ -8,11 +8,21 @@ borrador: false
 fecha: 2026-11-05T08:00:00
 portada_foto: /uploads/caso-ueno-bank.jpg
 portada_ia: true
+esencial:
+  - "Los depósitos en Ueno Bank están garantizados hasta 75 salarios mínimos (G. 228.300.000) por depositante y por entidad, no por cuenta."
+  - "El Senado sancionó una ley que crea un anticipo de hasta 40 salarios mínimos, que forma parte de esa garantía."
+  - "Propietarios e inquilinos que cobraban o pagaban por Ueno deben acordar por escrito otro medio de pago."
+  - "Antes de transferir una seña o un alquiler, verificá el titular de la cuenta y conservá los comprobantes."
 fr:
   titulo: "Affaire Ueno Bank : ce qui change pour propriétaires, locataires et acheteurs"
   slug: affaire-ueno-bank-ce-qui-change-pour-proprietaires-locataires-et-acheteurs
   titulo_seo: "Affaire Ueno Bank : ce qui change pour les bailleurs"
   descripcion: "Garantie des dépôts, avance de 40 salaires minimums, loyers, señas, alias : que faire après la résolution d’Ueno Bank, et les questions posées."
+  esencial:
+    - "Les dépôts chez Ueno Bank sont garantis jusqu'à 75 salaires minimums (228 300 000 Gs) par déposant et par établissement, pas par compte."
+    - "Le Sénat a adopté une loi qui crée une avance de 40 salaires minimums au plus, comprise dans cette garantie."
+    - "Les propriétaires et les locataires qui encaissaient ou payaient via Ueno doivent convenir par écrit d'un autre moyen de paiement."
+    - "Avant de virer une seña ou un loyer, vérifiez le titulaire du compte et gardez les justificatifs."
   cuerpo: |-
     La mise en résolution d’Ueno Bank soulève des questions sur la sécurité des dépôts bancaires et a des conséquences concrètes pour les opérations immobilières. Voici ce que propriétaires, locataires et acheteurs doivent savoir.
 
@@ -147,6 +157,11 @@ en:
   slug: the-ueno-bank-case-what-changes-for-landlords-tenants-and-buyers
   titulo_seo: "Ueno Bank case: what changes for landlords and tenants"
   descripcion: "Deposit guarantee, 40-minimum-wage advance, rent, deposits and aliases: what to do after the resolution of Ueno Bank, and the questions it raises."
+  esencial:
+    - "Deposits at Ueno Bank are guaranteed up to 75 minimum wages (228,300,000 Gs) per depositor and per institution, not per account."
+    - "The Senate passed a law creating an advance of up to 40 minimum wages, which is part of that guarantee."
+    - "Landlords and tenants who received or paid through Ueno should agree in writing on another payment method."
+    - "Before transferring a deposit (seña) or rent, check the account holder and keep the receipts."
   cuerpo: |-
     The resolution of Ueno Bank raises questions about the safety of bank deposits and has concrete consequences for property transactions. Here is what owners, tenants and buyers need to know.
 
@@ -281,6 +296,11 @@ pt:
   slug: caso-ueno-bank-o-que-muda-para-proprietarios-inquilinos-e-compradores
   titulo_seo: "Caso Ueno Bank: o que muda para proprietários e inquilinos"
   descripcion: "Garantia de depósitos, adiantamento de 40 salários mínimos, aluguéis, sinais e aliases: o que fazer após a resolução do Ueno Bank e as perguntas que ficam."
+  esencial:
+    - "Os depósitos no Ueno Bank são garantidos até 75 salários mínimos (G. 228.300.000) por depositante e por instituição, não por conta."
+    - "O Senado aprovou uma lei que cria um adiantamento de até 40 salários mínimos, que faz parte dessa garantia."
+    - "Proprietários e inquilinos que recebiam ou pagavam pelo Ueno devem combinar por escrito outro meio de pagamento."
+    - "Antes de transferir um sinal (seña) ou um aluguel, verifique o titular da conta e guarde os comprovantes."
   cuerpo: |-
     A resolução do Ueno Bank levanta dúvidas sobre a segurança dos depósitos bancários e tem consequências concretas para as operações imobiliárias. Veja o que proprietários, inquilinos e compradores precisam saber.
 

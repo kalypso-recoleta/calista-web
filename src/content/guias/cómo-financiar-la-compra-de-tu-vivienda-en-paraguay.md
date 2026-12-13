@@ -7,10 +7,20 @@ borrador: false
 fecha: 2026-10-08T09:25:00
 portada_foto: /uploads/La clé dorée vers la propriété.jpg
 portada_ia: true
+esencial:
+  - "Para la primera vivienda, Che Róga Porã financia hasta Gs. 837.100.000 en Asunción y Central, para inmuebles de hasta Gs. 1.156.720.000."
+  - "Mi Casa AFD puede financiar hasta el 100 %, con una cuota de hasta el 40 % del ingreso familiar y un plazo de hasta 20 o 30 años según la garantía."
+  - "Para comparar bancos, pedí simulaciones por escrito con el mismo monto, plazo y moneda, y mirá el costo total del crédito."
+  - "En algunos casos, un departamento en construcción puede financiarse mediante un contrato entre el banco, la desarrolladora y el comprador."
 fr:
   titulo: Comment financer l’achat de votre logement au Paraguay
   slug: comment-financer-l-achat-de-votre-logement-au-paraguay
   descripcion: 'Il n’existe pas de « meilleure banque » pour un crédit immobilier au Paraguay : la meilleure offre dépend de vos revenus, de la monnaie dans laquelle vous êtes payé, du bien et du fait qu’il s’agisse ou non de votre premier logement.'
+  esencial:
+    - "Pour une première résidence, Che Róga Porã finance jusqu'à 837 100 000 Gs à Asunción et dans le Central, pour un bien de 1 156 720 000 Gs au plus."
+    - "Mi Casa AFD peut financer jusqu'à 100 %, avec une mensualité de 40 % au plus des revenus du foyer et une durée de 20 ou 30 ans selon la garantie."
+    - "Pour comparer les banques, demandez des simulations écrites avec le même montant, la même durée et la même monnaie, et regardez le coût total du crédit."
+    - "Dans certains cas, un appartement en construction peut être financé grâce à un contrat entre la banque, le promoteur et l'acheteur."
   cuerpo: |-
     Plutôt qu’un classement, nous vous présentons les principales possibilités de financement, les points à comparer entre établissements et les documents à préparer.
 
@@ -158,6 +168,11 @@ en:
   titulo: How to finance your home purchase in Paraguay
   slug: how-to-finance-your-home-purchase-in-paraguay
   descripcion: 'There is no single “best bank” for a home loan in Paraguay: the best offer depends on your income, the currency you earn in, the property, and whether it is your first home.'
+  esencial:
+    - "For a first home, Che Róga Porã finances up to 837,100,000 Gs in Asunción and Central, for properties worth up to 1,156,720,000 Gs."
+    - "Mi Casa AFD can finance up to 100%, with a monthly payment of up to 40% of household income and a term of up to 20 or 30 years depending on the guarantee."
+    - "To compare banks, ask for written simulations with the same amount, term and currency, and look at the total cost of the loan."
+    - "In some cases, an apartment under construction can be financed through a contract between the bank, the developer and the buyer."
   cuerpo: |-
     Rather than a ranking, we explain the main financing options, what to compare between lenders, and which documents to prepare.
 
@@ -305,6 +320,11 @@ pt:
   titulo: 'Como financiar a compra da sua moradia no Paraguai'
   slug: como-financiar-a-compra-da-sua-moradia-no-paraguai
   descripcion: 'Não existe «o melhor banco» para um financiamento habitacional no Paraguai: a melhor oferta depende da sua renda, da moeda em que você recebe, do imóvel e de se é a sua primeira moradia.'
+  esencial:
+    - "Para a primeira moradia, o Che Róga Porã financia até Gs. 837.100.000 em Assunção e no Central, para imóveis de até Gs. 1.156.720.000."
+    - "O Mi Casa AFD pode financiar até 100 %, com parcela de até 40 % da renda familiar e prazo de até 20 ou 30 anos conforme a garantia."
+    - "Para comparar bancos, peça simulações por escrito com o mesmo valor, prazo e moeda, e observe o custo total do crédito."
+    - "Em alguns casos, um apartamento em construção pode ser financiado por meio de um contrato entre o banco, a incorporadora e o comprador."
   cuerpo: |-
     Por isso, em vez de um ranking, explicamos as principais opções de financiamento, o que comparar entre as instituições e quais documentos preparar.
 
