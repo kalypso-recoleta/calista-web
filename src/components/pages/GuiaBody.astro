@@ -160,6 +160,8 @@ const fmt = (f: Date) => f.toLocaleDateString(locale, { day: 'numeric', month: '
   .portada-fig .portada { margin-bottom: 0.3rem; display: block; }
   .credito { font-size: 0.72rem; color: var(--muted); text-align: right; margin: 0; }
   .prose { font-size: 1.06rem; line-height: 1.75; }
+  /* Texte justifié, avec coupure des mots pour éviter les grands espaces */
+  .prose :global(p), .prose :global(li), .lead, .esencial li { text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
   .prose :global(h2) { margin-top: 2.2rem; padding-left: 0.8rem; border-left: 4px solid var(--violet); font-size: 1.4rem; }
   .prose :global(table) { width: 100%; border-collapse: collapse; margin: 1.2rem 0 1.4rem; font-size: 0.95rem; }
   .prose :global(th) { background: var(--violet); color: #fff; font-weight: 600; text-align: left; padding: 0.6rem 0.8rem; }
