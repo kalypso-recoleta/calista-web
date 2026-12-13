@@ -33,9 +33,7 @@ fr:
 
     ## Le même appartement de deux chambres selon le quartier
 
-    Pour comparer les quartiers, nous partons de [notre relevé d'annonces InfoCasas du 27 novembre 2026](/fr/blog/quel-quartier-choisir-pour-investir-a-asuncion/). Nous utilisons le loyer médian affiché pour un appartement de deux chambres, puis nous ajoutons le même budget de courses (3,0 M Gs, voir plus bas) et le coût du collège Marcel-Pagnol réparti sur douze mois (2,5 M Gs). Seul le loyer change d'une ligne à l'autre : le graphique et le tableau montrent donc l'effet du quartier sur le budget.
-
-    [![Budget mensuel d'une famille de trois selon le quartier d'Asunción : loyer médian, courses et collège Marcel-Pagnol](/uploads/budget-famille-quartier-asuncion-2026-12-fr.png)](/uploads/budget-famille-quartier-asuncion-2026-12-fr.png)
+    Pour comparer les quartiers, nous partons de [notre relevé d'annonces InfoCasas du 27 novembre 2026](/fr/blog/quel-quartier-choisir-pour-investir-a-asuncion/). Nous utilisons le loyer médian affiché pour un appartement de deux chambres, puis nous ajoutons le même budget de courses (3,0 M Gs, voir plus bas) et le coût du collège Marcel-Pagnol réparti sur douze mois (2,5 M Gs). Seul le loyer change d'une ligne à l'autre : le tableau montre donc l'effet du quartier sur le budget.
 
     | Quartier | Loyer médian affiché, 2 chambres (nombre d'annonces) | Loyer + courses | Avec un enfant au collège Marcel-Pagnol |
     | --- | --: | --: | --: |
@@ -142,9 +140,7 @@ en:
 
     ## The same two-bedroom apartment, neighborhood by neighborhood
 
-    To compare neighborhoods, we start from [our survey of InfoCasas listings on 27 November 2026](/en/blog/which-neighborhood-to-invest-in-asuncion/). We take the median advertised rent for a two-bedroom apartment, then add the same grocery budget (3.0 M Gs, see below) and the cost of the Marcel Pagnol collège spread over twelve months (2.5 M Gs). Only the rent changes from one row to the next, so the chart and the table show the effect of the neighborhood on the budget.
-
-    [![Monthly budget for a family of three by Asunción neighborhood: median rent, groceries and the Marcel Pagnol collège](/uploads/budget-famille-quartier-asuncion-2026-12-en.png)](/uploads/budget-famille-quartier-asuncion-2026-12-en.png)
+    To compare neighborhoods, we start from [our survey of InfoCasas listings on 27 November 2026](/en/blog/which-neighborhood-to-invest-in-asuncion/). We take the median advertised rent for a two-bedroom apartment, then add the same grocery budget (3.0 M Gs, see below) and the cost of the Marcel Pagnol collège spread over twelve months (2.5 M Gs). Only the rent changes from one row to the next, so the table shows the effect of the neighborhood on the budget.
 
     | Neighborhood | Median advertised rent, 2 bedrooms (number of listings) | Rent + groceries | With one child at the Marcel Pagnol collège |
     | --- | --: | --: | --: |
@@ -251,9 +247,7 @@ pt:
 
     ## O mesmo apartamento de dois quartos, bairro por bairro
 
-    Para comparar os bairros, partimos do [nosso levantamento de anúncios do InfoCasas de 27 de novembro de 2026](/pt/blog/qual-bairro-escolher-para-investir-em-assuncao/). Usamos o aluguel mediano anunciado para um apartamento de dois quartos e somamos o mesmo orçamento de supermercado (3,0 M Gs, ver abaixo) e o custo do collège Marcel Pagnol dividido em doze meses (2,5 M Gs). Só o aluguel muda de uma linha para outra: o gráfico e a tabela mostram, portanto, o efeito do bairro no orçamento.
-
-    [![Orçamento mensal de uma família de três por bairro de Assunção: aluguel mediano, supermercado e collège Marcel Pagnol](/uploads/budget-famille-quartier-asuncion-2026-12-pt.png)](/uploads/budget-famille-quartier-asuncion-2026-12-pt.png)
+    Para comparar os bairros, partimos do [nosso levantamento de anúncios do InfoCasas de 27 de novembro de 2026](/pt/blog/qual-bairro-escolher-para-investir-em-assuncao/). Usamos o aluguel mediano anunciado para um apartamento de dois quartos e somamos o mesmo orçamento de supermercado (3,0 M Gs, ver abaixo) e o custo do collège Marcel Pagnol dividido em doze meses (2,5 M Gs). Só o aluguel muda de uma linha para outra: a tabela mostra, portanto, o efeito do bairro no orçamento.
 
     | Bairro | Aluguel mediano anunciado, 2 quartos (número de anúncios) | Aluguel + supermercado | Com um filho no collège Marcel Pagnol |
     | --- | --: | --: | --: |
@@ -350,9 +344,7 @@ Tomemos el caso de **dos adultos y un hijo** que alquilan un departamento de dos
 
 ## El mismo departamento de dos dormitorios según el barrio
 
-Para comparar los barrios partimos de [nuestro relevamiento de avisos de InfoCasas del 27 de noviembre de 2026](/blog/que-barrio-elegir-para-invertir-en-asuncion/). Tomamos el alquiler mediano publicado para un departamento de dos dormitorios y le sumamos el mismo presupuesto de supermercado (3,0 M Gs, ver más abajo) y el costo del colegio Marcel Pagnol repartido en doce meses (2,5 M Gs). Solo el alquiler cambia de una fila a otra: el gráfico y la tabla muestran entonces el efecto del barrio en el presupuesto.
-
-[![Presupuesto mensual de una familia de tres según el barrio de Asunción: alquiler mediano, supermercado y colegio Marcel Pagnol](/uploads/budget-famille-quartier-asuncion-2026-12-es.png)](/uploads/budget-famille-quartier-asuncion-2026-12-es.png)
+Para comparar los barrios partimos de [nuestro relevamiento de avisos de InfoCasas del 27 de noviembre de 2026](/blog/que-barrio-elegir-para-invertir-en-asuncion/). Tomamos el alquiler mediano publicado para un departamento de dos dormitorios y le sumamos el mismo presupuesto de supermercado (3,0 M Gs, ver más abajo) y el costo del colegio Marcel Pagnol repartido en doce meses (2,5 M Gs). Solo el alquiler cambia de una fila a otra: la tabla muestra entonces el efecto del barrio en el presupuesto.
 
 | Barrio | Alquiler mediano publicado, 2 dormitorios (cantidad de avisos) | Alquiler + supermercado | Con un hijo en el ciclo básico del Marcel Pagnol |
 | --- | --: | --: | --: |
