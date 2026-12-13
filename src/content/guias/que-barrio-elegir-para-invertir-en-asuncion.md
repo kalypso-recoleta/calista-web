@@ -1,31 +1,32 @@
 ---
-titulo: "¿Qué barrio elegir para invertir en Asunción? Precios, alquileres y rentabilidad por barrio"
-titulo_seo: "Invertir en Asunción: precios y rentabilidad por barrio"
-descripcion: "Precio de venta, alquileres y rentabilidad bruta en 12 barrios de Asunción, según 1.489 avisos de InfoCasas del 27/11/2026, con nuestra mirada de terreno."
-descripcion_seo: "Precios por m², alquileres y rentabilidad bruta en 12 barrios de Asunción: estudio de 1.489 avisos (noviembre de 2026) y consejos de CALISTA."
+titulo: ¿Qué barrio elegir para invertir en Asunción? Precios, alquileres y rentabilidad por barrio
+titulo_seo: 'Invertir en Asunción: precios y rentabilidad por barrio'
+descripcion: Precio de venta, alquileres y rentabilidad bruta en 12 barrios de Asunción, según 1.489 avisos de InfoCasas del 27/11/2026, con nuestra mirada de terreno.
+descripcion_seo: 'Precios por m², alquileres y rentabilidad bruta en 12 barrios de Asunción: estudio de 1.489 avisos (noviembre de 2026) y consejos de CALISTA.'
 categoria: guia
 tema: invertir
-esencial:
-  - "El precio de venta mediano va de 1.200 USD/m² en el Centro a 2.371 USD/m² en Las Lomas."
-  - "Rentabilidad bruta publicada: del 6,2 % (Mburucuyá) al 8,9 % (Las Mercedes) con los alquileres en guaraníes; del 6,3 % al 9,5 % (Recoleta) con todos los avisos."
-  - "Barrio Jara, Las Mercedes y Herrera tienen precios un 10 a 20 % por debajo de Villa Morra."
-  - "Son cifras calculadas sobre avisos: los alquileres firmados y la rentabilidad neta suelen ser más bajos."
-  - "Nuestro consejo en todos los barrios: comprar con cochera."
+referencia: false
 borrador: false
 fecha: 2026-11-27T12:00:00
 portada_foto: /uploads/asuncion-barrios-verdes-skyline.jpg
+esencial:
+  - El precio de venta mediano va de 1.200 USD/m² en el Centro a 2.371 USD/m² en Las Lomas.
+  - 'Rentabilidad bruta publicada: del 6,2 % (Mburucuyá) al 8,9 % (Las Mercedes) con los alquileres en guaraníes; del 6,3 % al 9,5 % (Recoleta) con todos los avisos.'
+  - Barrio Jara, Las Mercedes y Herrera tienen precios un 10 a 20 % por debajo de Villa Morra.
+  - 'Son cifras calculadas sobre avisos: los alquileres firmados y la rentabilidad neta suelen ser más bajos.'
+  - 'Nuestro consejo en todos los barrios: comprar con cochera.'
 fr:
-  titulo: "Quel quartier choisir pour investir à Asunción ? Prix, loyers et rendements par quartier"
+  titulo: Quel quartier choisir pour investir à Asunción ? Prix, loyers et rendements par quartier
+  titulo_seo: 'Investir à Asunción : prix et rendement par quartier'
   slug: quel-quartier-choisir-pour-investir-a-asuncion
-  titulo_seo: "Investir à Asunción : prix et rendement par quartier"
-  descripcion: "Prix de vente, loyers et rendement brut dans 12 quartiers d'Asunción, d'après 1 489 annonces InfoCasas du 27/11/2026, avec notre regard de terrain."
+  descripcion: Prix de vente, loyers et rendement brut dans 12 quartiers d'Asunción, d'après 1 489 annonces InfoCasas du 27/11/2026, avec notre regard de terrain.
   descripcion_seo: "Prix au m², loyers et rendement brut dans 12 quartiers d'Asunción : étude de 1 489 annonces (novembre 2026) et conseils de CALISTA."
   esencial:
-    - "Le prix de vente médian va de 1 200 USD/m² dans le Centro à 2 371 USD/m² à Las Lomas."
-    - "Rendement brut affiché : de 6,2 % (Mburucuyá) à 8,9 % (Las Mercedes) sur les locations en guaraníes ; de 6,3 % à 9,5 % (Recoleta) sur toutes les annonces."
-    - "Barrio Jara, Las Mercedes et Herrera affichent des prix 10 à 20 % sous Villa Morra."
-    - "Ces chiffres sont calculés sur des annonces : les loyers signés et le rendement net sont généralement plus bas."
-    - "Notre conseil, partout : acheter avec une place de stationnement."
+    - Le prix de vente médian va de 1 200 USD/m² dans le Centro à 2 371 USD/m² à Las Lomas.
+    - 'Rendement brut affiché : de 6,2 % (Mburucuyá) à 8,9 % (Las Mercedes) sur les locations en guaraníes ; de 6,3 % à 9,5 % (Recoleta) sur toutes les annonces.'
+    - Barrio Jara, Las Mercedes et Herrera affichent des prix 10 à 20 % sous Villa Morra.
+    - 'Ces chiffres sont calculés sur des annonces : les loyers signés et le rendement net sont généralement plus bas.'
+    - 'Notre conseil, partout : acheter avec une place de stationnement.'
   cuerpo: |-
     Il n'y a pas un « meilleur quartier » à Asunción, mais des quartiers adaptés à chaque stratégie. Dans les annonces relevées sur InfoCasas le 27 novembre 2026, le prix de vente médian va de 1 200 USD/m² dans le Centro à 2 371 USD/m² à Las Lomas. Le rendement brut affiché, calculé sur ces mêmes annonces, va de 6,2 % (Mburucuyá) à 8,9 % (Las Mercedes) si l'on ne retient que les locations affichées en guaraníes, et de 6,3 % (Mburucuyá) à 9,5 % (Recoleta) si l'on prend toutes les annonces de location. Nous avons retenu 1 489 annonces d'appartements dans 12 quartiers ([annonces de vente](https://www.infocasas.com.py/venta/departamentos/asuncion) et [annonces de location](https://www.infocasas.com.py/alquiler/departamentos/asuncion) sur InfoCasas), et ajouté notre regard de terrain, quartier par quartier. Pour les bases (ce qu'un étranger peut acheter, étapes, frais, taux de change), voir notre [guide pour investir dans l'immobilier au Paraguay](/fr/blog/investir-au-paraguay-dans-l-immobilier-le-guide/).
 
@@ -38,7 +39,7 @@ fr:
     ## Prix, annonces et rendements par quartier
 
     | Quartier | Prix de vente médian (USD/m²) | Annonces de vente | Annonces de location (dont en guaraníes) | Rendement brut — locations affichées en guaraníes | Rendement brut — toutes les annonces de location |
-    |---|---|---|---|---|---|
+    | --- | --- | --- | --- | --- | --- |
     | Las Lomas | 2 371 | 71 | 55 (20) | 7,6 % | 8,0 % |
     | Manorá | 2 296 | 52 | 43 (19) | 8,2 % | 8,5 % |
     | Mburucuyá | 2 185 | 81 | 51 (28) | 6,2 % | 6,3 % |
@@ -51,7 +52,7 @@ fr:
     | Herrera | 1 757 | 61 | 51 (31) | 7,4 % | 8,2 % |
     | Barrio Jara | 1 612 | 60 | 55 (48) | 8,0 % | 8,2 % |
     | Centro (San Roque, La Encarnación et Catedral) | 1 200 | 68 | 76 (67) | 7,4 % | 7,5 % |
-    | Total | | 839 | 650 (403) | | |
+    | Total |  | 839 | 650 (403) |  |  |
 
     **Comment lire ces chiffres.** Ce sont des prix demandés dans les annonces, pas des prix signés : la négociation reste possible. Le rendement brut se calcule ainsi : loyer médian au m² × 12 ÷ prix de vente médian au m², avant charges, impôts et périodes sans locataire. Exemple à Recoleta : avec toutes les annonces de location, 16,22 USD/m² × 12 ÷ 2 058 USD/m² = 9,5 % ; avec les seules locations en guaraníes, 14,61 USD/m² × 12 ÷ 2 058 USD/m² = 8,5 %. Pour passer du brut au net, voir notre guide [Acheter pour louer : du rendement brut à ce qu'il vous reste réellement](/fr/blog/acheter-pour-louer-du-rendement-brut-a-ce-qu-il-vous-reste-reellement/).
 
@@ -64,7 +65,7 @@ fr:
     Loyers médians demandés, en millions de guaraníes par mois. Entre parenthèses, le nombre d'annonces sur lequel repose chaque valeur.
 
     | Quartier | Studio ou 1 chambre — locations en guaraníes | Studio ou 1 chambre — toutes les annonces | 2 chambres — locations en guaraníes | 2 chambres — toutes les annonces |
-    |---|---|---|---|---|
+    | --- | --- | --- | --- | --- |
     | Las Lomas | 4,5 (13) | 5,4 (29) | 5,3 (7) | 7,7 (24) |
     | Manorá | 4,8 (14) | 5,3 (24) | — (4 annonces) | 7,7 (10) |
     | Mburucuyá | 4,7 (12) | 4,8 (20) | 6,0 (14) | 6,5 (26) |
@@ -120,7 +121,7 @@ fr:
 
     **1 612 USD/m² · rendement brut affiché : 8,0 % (locations en guaraníes), 8,2 % (toutes les annonces)**
 
-    Un quartier semi-populaire en plein développement, environ 20 % moins cher au m² que Villa Morra (1 612 contre 2 005 USD/m²). Le nouveau centre commercial Distrito Perseverancia, à environ 830 m, est en train de lui donner un vrai coup d'accélérateur. Autre atout : la proximité des écoles et universités, dont l'école française Marcel Pagnol (environ 840 m) et l'Universidad Americana (environ 940 m), ce qui alimente la demande locative des familles et des étudiants. L'hôpital La Costa, sur l'avenue Artigas, est à environ 400 m.
+    Un quartier semi-populaire en plein développement, environ 20 % moins cher au m² que Villa Morra (1 612 contre 2 005 USD/m²). Le nouveau centre commercial Distrito Perseverancia, à environ 830 m, est en train de lui donner un vrai coup d'accélérateur. Autre atout : la proximité des écoles et universités, dont l'école française Marcel Pagnol, dans le quartier même, et l'Universidad Americana (environ 940 m), ce qui alimente la demande locative des familles et des étudiants. L'hôpital La Costa, sur l'avenue Artigas, est à environ 400 m.
 
     #### Las Mercedes
 
@@ -150,7 +151,7 @@ fr:
 
     Le quartier a le vent en poupe. C'est le meilleur rendement de notre échantillon sur toutes les annonces, et le deuxième sur les locations en guaraníes, porté par des loyers au m² parmi les plus élevés, alors que ses prix restent raisonnables : 2 058 USD/m², soit environ 13 % de moins qu'à Las Lomas. Le Shopping Mariscal, avec sa grande variété de restaurants, est à environ 450 m, tout comme La Cuadrita, une rue piétonne bordée de cafés et de restaurants. Le quartier accueille aussi de nombreux événements culturels.
 
-    *Transparence : El Solar, société du même groupe que CALISTA, y construit le programme Kalypso Recoleta.*
+    _Transparence : El Solar, société du même groupe que CALISTA, y construit le programme Kalypso Recoleta._
 
     #### Las Carmelitas
 
@@ -181,7 +182,7 @@ fr:
     ## Quel quartier pour quel investisseur ?
 
     | Votre objectif | Quartiers à regarder en priorité | Pourquoi |
-    |---|---|---|
+    | --- | --- | --- |
     | Privilégier les adresses les plus demandées | Villa Morra, Ycuá Satí, Las Lomas | D'après notre expérience, la demande y reste soutenue à la location comme à la revente ; prix de 2 005 à 2 371 USD/m² |
     | Viser le rendement brut affiché le plus élevé | Las Mercedes et Recoleta, puis Manorá ou Trinidad | Las Mercedes et Recoleta sont dans les deux premiers des deux classements (8,5 à 9,5 %) |
     | Miser sur un rattrapage des prix | Barrio Jara, Herrera, Las Mercedes | Prix 10 à 20 % sous Villa Morra, quartiers en développement selon notre observation ; c'est un pari, pas une certitude |
@@ -234,17 +235,17 @@ fr:
     - Distances : points de référence Google Maps, calcul à vol d'oiseau.
     - Observations de terrain de CALISTA Inmobiliaria.
 en:
-  titulo: "Which neighborhood should you invest in in Asunción? Prices, rents and yields by neighborhood"
+  titulo: Which neighborhood should you invest in in Asunción? Prices, rents and yields by neighborhood
+  titulo_seo: 'Investing in Asunción: prices and yields by neighborhood'
   slug: which-neighborhood-to-invest-in-asuncion
-  titulo_seo: "Investing in Asunción: prices and yields by neighborhood"
-  descripcion: "Sale prices, rents and gross yields in 12 Asunción neighborhoods, based on 1,489 InfoCasas listings from Nov 27, 2026, with our on-the-ground view."
-  descripcion_seo: "Price per m², rents and gross yields in 12 Asunción neighborhoods: a study of 1,489 listings (November 2026) and advice from CALISTA."
+  descripcion: Sale prices, rents and gross yields in 12 Asunción neighborhoods, based on 1,489 InfoCasas listings from Nov 27, 2026, with our on-the-ground view.
+  descripcion_seo: 'Price per m², rents and gross yields in 12 Asunción neighborhoods: a study of 1,489 listings (November 2026) and advice from CALISTA.'
   esencial:
-    - "The median asking price ranges from 1,200 USD/m² in the Centro to 2,371 USD/m² in Las Lomas."
-    - "Advertised gross yield: from 6.2% (Mburucuyá) to 8.9% (Las Mercedes) on rentals in guaraníes; from 6.3% to 9.5% (Recoleta) on all listings."
-    - "Barrio Jara, Las Mercedes and Herrera have prices 10 to 20% below Villa Morra."
-    - "These figures are based on listings: signed rents and net yields are usually lower."
-    - "Our advice everywhere: buy with a parking space."
+    - The median asking price ranges from 1,200 USD/m² in the Centro to 2,371 USD/m² in Las Lomas.
+    - 'Advertised gross yield: from 6.2% (Mburucuyá) to 8.9% (Las Mercedes) on rentals in guaraníes; from 6.3% to 9.5% (Recoleta) on all listings.'
+    - Barrio Jara, Las Mercedes and Herrera have prices 10 to 20% below Villa Morra.
+    - 'These figures are based on listings: signed rents and net yields are usually lower.'
+    - 'Our advice everywhere: buy with a parking space.'
   cuerpo: |-
     There is no single "best neighborhood" in Asunción, only neighborhoods that suit different strategies. In the listings collected on InfoCasas on November 27, 2026, the median asking price ranges from 1,200 USD/m² in the Centro to 2,371 USD/m² in Las Lomas. The advertised gross yield, calculated from those same listings, ranges from 6.2% (Mburucuyá) to 8.9% (Las Mercedes) when only rentals advertised in guaraníes are used, and from 6.3% (Mburucuyá) to 9.5% (Recoleta) when all rental listings are used. We kept 1,489 apartment listings in 12 neighborhoods ([sale listings](https://www.infocasas.com.py/venta/departamentos/asuncion) and [rental listings](https://www.infocasas.com.py/alquiler/departamentos/asuncion) on InfoCasas) and added our on-the-ground view, neighborhood by neighborhood. For the basics (what a foreigner can buy, steps, costs, exchange rate), see our [guide to investing in real estate in Paraguay](/en/blog/investing-in-paraguay-real-estate-guide/).
 
@@ -257,7 +258,7 @@ en:
     ## Prices, listings and yields by neighborhood
 
     | Neighborhood | Median asking price (USD/m²) | Sale listings | Rental listings (in guaraníes) | Gross yield — rentals advertised in guaraníes | Gross yield — all rental listings |
-    |---|---|---|---|---|---|
+    | --- | --- | --- | --- | --- | --- |
     | Las Lomas | 2,371 | 71 | 55 (20) | 7.6% | 8.0% |
     | Manorá | 2,296 | 52 | 43 (19) | 8.2% | 8.5% |
     | Mburucuyá | 2,185 | 81 | 51 (28) | 6.2% | 6.3% |
@@ -270,7 +271,7 @@ en:
     | Herrera | 1,757 | 61 | 51 (31) | 7.4% | 8.2% |
     | Barrio Jara | 1,612 | 60 | 55 (48) | 8.0% | 8.2% |
     | Centro (San Roque, La Encarnación and Catedral) | 1,200 | 68 | 76 (67) | 7.4% | 7.5% |
-    | Total | | 839 | 650 (403) | | |
+    | Total |  | 839 | 650 (403) |  |  |
 
     **How to read these figures.** These are asking prices in listings, not signed prices: there is room to negotiate. Gross yield is calculated as median rent per m² × 12 ÷ median asking price per m², before building fees, taxes and vacant periods. Example in Recoleta: with all rental listings, 16.22 USD/m² × 12 ÷ 2,058 USD/m² = 9.5%; with rentals in guaraníes only, 14.61 USD/m² × 12 ÷ 2,058 USD/m² = 8.5%. To go from gross to net, see our guide [Buying to rent: from gross rental yield to what you actually keep](/en/blog/buying-to-rent-from-gross-rental-yield-to-what-you-actually-keep/).
 
@@ -283,7 +284,7 @@ en:
     Median asking rents, in millions of guaraníes per month. In parentheses, the number of listings behind each value.
 
     | Neighborhood | Studio or 1 bedroom — rentals in guaraníes | Studio or 1 bedroom — all listings | 2 bedrooms — rentals in guaraníes | 2 bedrooms — all listings |
-    |---|---|---|---|---|
+    | --- | --- | --- | --- | --- |
     | Las Lomas | 4.5 (13) | 5.4 (29) | 5.3 (7) | 7.7 (24) |
     | Manorá | 4.8 (14) | 5.3 (24) | — (4 listings) | 7.7 (10) |
     | Mburucuyá | 4.7 (12) | 4.8 (20) | 6.0 (14) | 6.5 (26) |
@@ -339,7 +340,7 @@ en:
 
     **1,612 USD/m² · advertised gross yield: 8.0% (rentals in guaraníes), 8.2% (all listings)**
 
-    A working-to-middle-class neighborhood in full development, about 20% cheaper per m² than Villa Morra (1,612 versus 2,005 USD/m²). The new Distrito Perseverancia shopping center, about 830 m away, is giving it a real boost. Another advantage: the nearby schools and universities, including the Marcel Pagnol French school (about 840 m) and Universidad Americana (about 940 m), which feed rental demand from families and students. La Costa hospital, on Avenida Artigas, is about 400 m away.
+    A working-to-middle-class neighborhood in full development, about 20% cheaper per m² than Villa Morra (1,612 versus 2,005 USD/m²). The new Distrito Perseverancia shopping center, about 830 m away, is giving it a real boost. Another advantage: the nearby schools and universities, including the Marcel Pagnol French school, right in the neighbourhood, and Universidad Americana (about 940 m), which feed rental demand from families and students. La Costa hospital, on Avenida Artigas, is about 400 m away.
 
     #### Las Mercedes
 
@@ -369,7 +370,7 @@ en:
 
     The neighborhood has momentum. It has the highest yield in our sample on all listings, and the second highest on rentals in guaraníes, driven by rents per m² among the highest, while its prices remain reasonable: 2,058 USD/m², about 13% less than in Las Lomas. Shopping Mariscal, with its wide range of restaurants, is about 450 m away, as is La Cuadrita, a pedestrian street lined with cafés and restaurants. The neighborhood also hosts many cultural events.
 
-    *Disclosure: El Solar, a company in the same group as CALISTA, is building the Kalypso Recoleta project there.*
+    _Disclosure: El Solar, a company in the same group as CALISTA, is building the Kalypso Recoleta project there._
 
     #### Las Carmelitas
 
@@ -400,7 +401,7 @@ en:
     ## Which neighborhood for which investor?
 
     | Your goal | Neighborhoods to look at first | Why |
-    |---|---|---|
+    | --- | --- | --- |
     | Favor the most sought-after addresses | Villa Morra, Ycuá Satí, Las Lomas | In our experience, demand remains firm for both rentals and resales; prices from 2,005 to 2,371 USD/m² |
     | Aim for the highest advertised gross yield | Las Mercedes and Recoleta, then Manorá or Trinidad | Las Mercedes and Recoleta are in the top two of both rankings (8.5% to 9.5%) |
     | Bet on prices catching up | Barrio Jara, Herrera, Las Mercedes | Prices 10 to 20% below Villa Morra, neighborhoods developing according to our observation; it is a bet, not a certainty |
@@ -453,17 +454,17 @@ en:
     - Distances: Google Maps reference points, straight-line calculation.
     - CALISTA Inmobiliaria field observations.
 pt:
-  titulo: "Qual bairro escolher para investir em Assunção? Preços, aluguéis e rentabilidade por bairro"
+  titulo: Qual bairro escolher para investir em Assunção? Preços, aluguéis e rentabilidade por bairro
+  titulo_seo: 'Investir em Assunção: preços e rentabilidade por bairro'
   slug: qual-bairro-escolher-para-investir-em-assuncao
-  titulo_seo: "Investir em Assunção: preços e rentabilidade por bairro"
-  descripcion: "Preço de venda, aluguéis e rentabilidade bruta em 12 bairros de Assunção, com base em 1.489 anúncios do InfoCasas de 27/11/2026, com nossa visão de campo."
-  descripcion_seo: "Preço por m², aluguéis e rentabilidade bruta em 12 bairros de Assunção: estudo de 1.489 anúncios (novembro de 2026) e conselhos da CALISTA."
+  descripcion: Preço de venda, aluguéis e rentabilidade bruta em 12 bairros de Assunção, com base em 1.489 anúncios do InfoCasas de 27/11/2026, com nossa visão de campo.
+  descripcion_seo: 'Preço por m², aluguéis e rentabilidade bruta em 12 bairros de Assunção: estudo de 1.489 anúncios (novembro de 2026) e conselhos da CALISTA.'
   esencial:
-    - "O preço de venda mediano vai de 1.200 USD/m² no Centro a 2.371 USD/m² em Las Lomas."
-    - "Rentabilidade bruta anunciada: de 6,2% (Mburucuyá) a 8,9% (Las Mercedes) nos aluguéis em guaranis; de 6,3% a 9,5% (Recoleta) em todos os anúncios."
-    - "Barrio Jara, Las Mercedes e Herrera têm preços 10 a 20% abaixo de Villa Morra."
-    - "Esses números são calculados sobre anúncios: os aluguéis fechados e a rentabilidade líquida costumam ser mais baixos."
-    - "Nosso conselho em todos os bairros: comprar com vaga de garagem."
+    - O preço de venda mediano vai de 1.200 USD/m² no Centro a 2.371 USD/m² em Las Lomas.
+    - 'Rentabilidade bruta anunciada: de 6,2% (Mburucuyá) a 8,9% (Las Mercedes) nos aluguéis em guaranis; de 6,3% a 9,5% (Recoleta) em todos os anúncios.'
+    - Barrio Jara, Las Mercedes e Herrera têm preços 10 a 20% abaixo de Villa Morra.
+    - 'Esses números são calculados sobre anúncios: os aluguéis fechados e a rentabilidade líquida costumam ser mais baixos.'
+    - 'Nosso conselho em todos os bairros: comprar com vaga de garagem.'
   cuerpo: |-
     Não existe um «melhor bairro» em Assunção, e sim bairros adequados a cada estratégia. Nos anúncios coletados no InfoCasas em 27 de novembro de 2026, o preço de venda mediano vai de 1.200 USD/m² no Centro a 2.371 USD/m² em Las Lomas. A rentabilidade bruta anunciada, calculada sobre esses mesmos anúncios, vai de 6,2% (Mburucuyá) a 8,9% (Las Mercedes) considerando apenas os aluguéis anunciados em guaranis, e de 6,3% (Mburucuyá) a 9,5% (Recoleta) considerando todos os anúncios de aluguel. Selecionamos 1.489 anúncios de apartamentos em 12 bairros ([anúncios de venda](https://www.infocasas.com.py/venta/departamentos/asuncion) e [anúncios de aluguel](https://www.infocasas.com.py/alquiler/departamentos/asuncion) no InfoCasas) e acrescentamos nossa visão de campo, bairro por bairro. Para o básico (o que um estrangeiro pode comprar, etapas, custos, câmbio), veja nosso [guia para investir em imóveis no Paraguai](/pt/blog/investir-no-paraguai-em-imoveis-o-guia/).
 
@@ -684,7 +685,7 @@ Cada barrio tiene dos puntos. El punto lleno muestra la rentabilidad calculada s
 ## Precios, avisos y rentabilidad por barrio
 
 | Barrio | Precio de venta mediano (USD/m²) | Avisos de venta | Avisos de alquiler (en guaraníes) | Rentabilidad bruta — alquileres publicados en guaraníes | Rentabilidad bruta — todos los avisos de alquiler |
-|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- |
 | Las Lomas | 2.371 | 71 | 55 (20) | 7,6 % | 8,0 % |
 | Manorá | 2.296 | 52 | 43 (19) | 8,2 % | 8,5 % |
 | Mburucuyá | 2.185 | 81 | 51 (28) | 6,2 % | 6,3 % |
@@ -697,7 +698,7 @@ Cada barrio tiene dos puntos. El punto lleno muestra la rentabilidad calculada s
 | Herrera | 1.757 | 61 | 51 (31) | 7,4 % | 8,2 % |
 | Barrio Jara | 1.612 | 60 | 55 (48) | 8,0 % | 8,2 % |
 | Centro (San Roque, La Encarnación y Catedral) | 1.200 | 68 | 76 (67) | 7,4 % | 7,5 % |
-| Total | | 839 | 650 (403) | | |
+| Total |  | 839 | 650 (403) |  |  |
 
 **Cómo leer estas cifras.** Son precios pedidos en los avisos, no precios firmados: se puede negociar. La rentabilidad bruta se calcula así: alquiler mediano por m² × 12 ÷ precio de venta mediano por m², antes de expensas, impuestos y períodos sin inquilino. Ejemplo en Recoleta: con todos los avisos de alquiler, 16,22 USD/m² × 12 ÷ 2.058 USD/m² = 9,5 %; solo con los alquileres en guaraníes, 14,61 USD/m² × 12 ÷ 2.058 USD/m² = 8,5 %. Para pasar de la rentabilidad bruta a la neta, mirá nuestra guía [Comprar para alquilar: de la rentabilidad bruta a lo que realmente te queda](/blog/comprar-para-alquilar-de-la-rentabilidad-bruta-a-lo-que-realmente-te-queda/).
 
@@ -710,7 +711,7 @@ Cada barrio tiene dos puntos. El punto lleno muestra la rentabilidad calculada s
 Alquileres medianos pedidos, en millones de guaraníes por mes. Entre paréntesis, la cantidad de avisos en que se basa cada valor.
 
 | Barrio | Monoambiente o 1 dormitorio — alquileres en guaraníes | Monoambiente o 1 dormitorio — todos los avisos | 2 dormitorios — alquileres en guaraníes | 2 dormitorios — todos los avisos |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | Las Lomas | 4,5 (13) | 5,4 (29) | 5,3 (7) | 7,7 (24) |
 | Manorá | 4,8 (14) | 5,3 (24) | — (4 avisos) | 7,7 (10) |
 | Mburucuyá | 4,7 (12) | 4,8 (20) | 6,0 (14) | 6,5 (26) |
@@ -766,7 +767,7 @@ Barrio residencial compuesto sobre todo por casas muy lindas: los edificios de d
 
 **1.612 USD/m² · rentabilidad bruta publicada: 8,0 % (alquileres en guaraníes), 8,2 % (todos los avisos)**
 
-Un barrio semipopular en pleno desarrollo, alrededor de un 20 % más barato por m² que Villa Morra (1.612 contra 2.005 USD/m²). El nuevo centro comercial Distrito Perseverancia, a unos 830 m, le está dando un verdadero impulso. Otra ventaja: la cercanía de colegios y universidades, entre ellos la escuela francesa Marcel Pagnol (a unos 840 m) y la Universidad Americana (a unos 940 m), que alimentan la demanda de alquiler de familias y estudiantes. El hospital La Costa, sobre la avenida Artigas, está a unos 400 m.
+Un barrio semipopular en pleno desarrollo, alrededor de un 20 % más barato por m² que Villa Morra (1.612 contra 2.005 USD/m²). El nuevo centro comercial Distrito Perseverancia, a unos 830 m, le está dando un verdadero impulso. Otra ventaja: la cercanía de colegios y universidades, entre ellos la escuela francesa Marcel Pagnol, en el mismo barrio, y la Universidad Americana (a unos 940 m), que alimentan la demanda de alquiler de familias y estudiantes. El hospital La Costa, sobre la avenida Artigas, está a unos 400 m.
 
 #### Las Mercedes
 
@@ -796,7 +797,7 @@ Probablemente el barrio más verde de Asunción, con muchas plazas. Su rentabili
 
 El barrio tiene viento a favor. Es la mejor rentabilidad de nuestra muestra con todos los avisos, y la segunda con los alquileres en guaraníes, gracias a alquileres por m² entre los más altos, mientras sus precios siguen siendo razonables: 2.058 USD/m², alrededor de un 13 % menos que en Las Lomas. El Shopping Mariscal, con su gran variedad de restaurantes, está a unos 450 m, igual que La Cuadrita, una calle peatonal con cafés y restaurantes. El barrio también recibe muchos eventos culturales.
 
-*Transparencia: El Solar, empresa del mismo grupo que CALISTA, construye allí el proyecto Kalypso Recoleta.*
+_Transparencia: El Solar, empresa del mismo grupo que CALISTA, construye allí el proyecto Kalypso Recoleta._
 
 #### Las Carmelitas
 
@@ -827,7 +828,7 @@ Su arquitectura es muy linda y algunas zonas se prestan bien a la renovación. A
 ## ¿Qué barrio para qué inversor?
 
 | Tu objetivo | Barrios a mirar primero | Por qué |
-|---|---|---|
+| --- | --- | --- |
 | Priorizar las direcciones más buscadas | Villa Morra, Ycuá Satí, Las Lomas | Según nuestra experiencia, la demanda se mantiene firme en alquiler y en reventa; precios de 2.005 a 2.371 USD/m² |
 | Buscar la rentabilidad bruta publicada más alta | Las Mercedes y Recoleta, luego Manorá o Trinidad | Las Mercedes y Recoleta están entre los dos primeros de ambos rankings (8,5 a 9,5 %) |
 | Apostar a que los precios se recuperen | Barrio Jara, Herrera, Las Mercedes | Precios 10 a 20 % por debajo de Villa Morra, barrios en desarrollo según nuestra observación; es una apuesta, no una certeza |
