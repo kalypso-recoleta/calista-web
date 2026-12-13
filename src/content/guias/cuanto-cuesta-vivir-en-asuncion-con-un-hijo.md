@@ -9,6 +9,7 @@ referencia: false
 borrador: false
 fecha: 2026-12-13T12:00:00
 portada_foto: /uploads/familia-asuncion-colegio-y-vivienda.jpg
+portada_ia: true
 esencial:
   - "Con un hijo en el ciclo básico del Lycée Français Marcel Pagnol, el presupuesto va de 9,9 M Gs por mes (Centro) a 13,2 M Gs (Las Lomas, Manorá, Ycuá Satí), sin contar luz, agua ni traslados."
   - "En Barrio Jara, donde está el Marcel Pagnol, hay que contar unos 11,9 M Gs por mes."
@@ -26,8 +27,6 @@ fr:
     - "À l'arrivée, prévoyez environ 22 M Gs + 2 500 USD pour le logement et l'école."
     - "Un virement international est rarement accepté à la signature du bail : arrivez avec des espèces, et déclarez-les au-delà de 10 000 USD."
   cuerpo: |-
-    *Illustration générée par IA.*
-
     Quand on prépare un déménagement à Asunción, on commence souvent par regarder les appartements. On repère une annonce, on convertit le loyer dans sa monnaie et on se fait une première idée du budget. Puis viennent les autres questions. À combien de temps se trouve l'école le matin ? Les charges sont-elles comprises ? Combien coûtent l'inscription, les courses, l'électricité quand les climatiseurs tournent ? C'est en réunissant ces dépenses qu'on voit ce que coûtera vraiment la vie sur place.
 
     Prenons le cas de **deux adultes et un enfant**, qui louent un appartement de deux chambres et font l'essentiel de leurs repas à la maison. **À Barrio Jara, avec un enfant au collège du Lycée français Marcel-Pagnol, il faut compter environ 11,9 millions de guaranís par mois (environ 1 860 USD au taux de 6 400 Gs/USD)** pour le loyer, les courses et la scolarité. L'électricité, l'eau, internet, les déplacements, la santé et les loisirs s'ajoutent à ce montant. Nous expliquons plus bas comment les estimer.
@@ -137,8 +136,6 @@ en:
     - "On arrival, have about 22 M Gs + USD 2,500 ready for the apartment and the school."
     - "An international transfer is rarely accepted when the lease is signed: arrive with cash, and declare it above USD 10,000."
   cuerpo: |-
-    *AI-generated illustration.*
-
     When you plan a move to Asunción, you usually start by looking at apartments. You find a listing, convert the rent into your own currency and get a first idea of the budget. Then come the other questions. How long is the drive to school in the morning? Are the building fees included? How much will enrollment, groceries and electricity cost once the air conditioning runs all day? Only when you add these costs together do you see what living here will really cost.
 
     Take **two adults and one child** renting a two-bedroom apartment and eating most meals at home. **In Barrio Jara, with a child at the collège (middle school) of the Lycée Français Marcel Pagnol, expect about 11.9 million guaraníes a month (about USD 1,860 at 6,400 Gs/USD)** for rent, groceries and school. Electricity, water, internet, transport, health care and leisure come on top. We explain below how to estimate them.
@@ -248,8 +245,6 @@ pt:
     - "Na chegada, preveja cerca de 22 M Gs + 2.500 USD para o imóvel e a escola."
     - "Uma transferência internacional raramente é aceita na assinatura do contrato: chegue com dinheiro em espécie e declare-o acima de 10.000 USD."
   cuerpo: |-
-    *Ilustração gerada por IA.*
-
     Quando se prepara uma mudança para Assunção, costuma-se começar olhando apartamentos. A gente encontra um anúncio, converte o aluguel para a própria moeda e tem uma primeira ideia do orçamento. Depois vêm as outras perguntas. Quanto tempo leva até a escola de manhã? O condomínio está incluído? Quanto custam a matrícula, o supermercado, a energia quando o ar-condicionado fica ligado o dia todo? É somando essas despesas que se vê quanto realmente vai custar viver aqui.
 
     Vejamos o caso de **dois adultos e um filho** que alugam um apartamento de dois quartos e fazem a maior parte das refeições em casa. **No Barrio Jara, com um filho no collège (ensino fundamental II) do Lycée Français Marcel Pagnol, é preciso contar cerca de 11,9 milhões de guaranis por mês (cerca de 1.860 USD a 6.400 Gs/USD)** para o aluguel, o supermercado e a escola. Energia, água, internet, deslocamentos, saúde e lazer se somam a esse valor. Explicamos mais abaixo como estimá-los.
@@ -348,8 +343,6 @@ pt:
 
     **Fontes:** levantamento InfoCasas da CALISTA de 27/11/2026; [tabela 2026-2027 do Lycée Français Marcel Pagnol](https://lfasu.com/wp-content/uploads/2026/06/Tarifs-2026-2027_LFASU.pdf); El Nacional, 1.º de março de 2026; Preciosmundi, julho de 2026; AsuGuide, setembro de 2026; Banco Central do Paraguai (SPI); DNIT (declaração de dinheiro em espécie).
 ---
-
-*Imagen ilustrativa generada por IA.*
 
 Cuando uno prepara una mudanza a Asunción, suele empezar por mirar departamentos. Encuentra un aviso, convierte el alquiler a su moneda y se hace una primera idea del presupuesto. Después llegan las otras preguntas. ¿A cuánto queda el colegio a la mañana? ¿Están incluidas las expensas? ¿Cuánto cuestan la matrícula, el supermercado, la luz cuando el aire acondicionado funciona todo el día? Al sumar esos gastos se ve lo que realmente va a costar vivir acá.
 

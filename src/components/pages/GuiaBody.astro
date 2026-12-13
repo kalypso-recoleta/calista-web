@@ -75,7 +75,12 @@ const fmt = (f: Date) => f.toLocaleDateString(locale, { day: 'numeric', month: '
       <p class="lead">{d.descripcion}</p>
       <p class="firma">{por} <a href={L('/historia')}>{AUTORA}</a>, {rol} · <time datetime={d.fecha.toISOString()}>{fmt(d.fecha)}</time>{d.actualizado && <> · {actTxt} <time datetime={d.actualizado.toISOString()}>{fmt(d.actualizado)}</time></>}</p>
       <Compartir titulo={d.titulo} url={url} />
-      {d.portada_foto && <img class="portada" src={img(d.portada_foto, { w: 1200, h: 630 })} alt={d.titulo} width="1200" height="630" />}
+      {d.portada_foto && (d.portada_ia ? (
+        <figure class="portada-fig">
+          <img class="portada" src={img(d.portada_foto, { w: 1200, h: 630 })} alt={d.titulo} width="1200" height="630" />
+          <figcaption class="credito">{({ es: 'Imagen ilustrativa generada por IA', fr: 'Illustration générée par IA', en: 'AI-generated illustration', pt: 'Ilustração gerada por IA' } as Record<string, string>)[lang] ?? 'Imagen ilustrativa generada por IA'}</figcaption>
+        </figure>
+      ) : <img class="portada" src={img(d.portada_foto, { w: 1200, h: 630 })} alt={d.titulo} width="1200" height="630" />)}
       {esencial.length > 0 && (
         <aside class="esencial" aria-label={esencialTxt}>
           <h2>{esencialTxt}</h2>
@@ -151,6 +156,9 @@ const fmt = (f: Date) => f.toLocaleDateString(locale, { day: 'numeric', month: '
   .firma { font-size: 0.85rem; color: var(--muted); margin: 0.6rem 0 1.6rem; }
   .firma a { color: var(--violet); font-weight: 600; text-decoration: none; }
   .portada { width: 100%; height: auto; border-radius: var(--radius); margin-bottom: 1.8rem; }
+  .portada-fig { margin: 0 0 1.8rem; }
+  .portada-fig .portada { margin-bottom: 0.3rem; display: block; }
+  .credito { font-size: 0.72rem; color: var(--muted); text-align: right; margin: 0; }
   .prose { font-size: 1.06rem; line-height: 1.75; }
   .prose :global(h2) { margin-top: 2.2rem; padding-left: 0.8rem; border-left: 4px solid var(--violet); font-size: 1.4rem; }
   .prose :global(table) { width: 100%; border-collapse: collapse; margin: 1.2rem 0 1.4rem; font-size: 0.95rem; }

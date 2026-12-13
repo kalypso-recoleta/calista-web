@@ -434,6 +434,7 @@ collections:
       - { label: Fecha, name: fecha, widget: datetime, required: false, picker_utc: false }
       - { label: Fecha de actualización, name: actualizado, widget: datetime, required: false, picker_utc: false, hint: 'Solo si el contenido cambió de verdad (cifras, ley, fuentes). Vacío = no se muestra.' }
       - { label: 'Foto de portada', name: portada_foto, widget: image, required: false }
+      - { label: '¿Foto de portada generada por IA?', name: portada_ia, widget: boolean, required: false, default: false, hint: 'Marcado = aparece una pequeña mención « Imagen ilustrativa generada por IA » debajo de la foto.' }
       - { label: 'Lo esencial (3 a 5 puntos)', name: esencial, widget: list, required: false, hint: 'Opcional, para artículos largos. Cada punto en una línea: aparece en un recuadro arriba del texto.' }
       - { label: Texto, name: body, widget: markdown }
       - label: '🇫🇷 Traducción al francés'
