@@ -20,6 +20,11 @@ export const site = {
   podcastCanal: 'https://www.youtube.com/@metriapodcast',
   podcastPresentacion: 'fVFwvaMXGpw',
   podcastPresentacionFecha: '2026-12-04', // date de publication sur YouTube
+  // Épisodes, du plus récent au plus ancien. Pour en ajouter un : copier un bloc en haut de la liste.
+  // id = code de la vidéo YouTube (après youtu.be/), fecha = date de publication, duracion = durée ISO (PT41M18S = 41 min 18 s)
+  podcastEpisodios: [
+    { numero: 1, id: 'XUqMDQiVGGQ', fecha: '2026-12-14', duracion: 'PT41M18S', invitado: 'Carlos Espínola', invitadoWeb: 'https://espinolabogarinasociados.com.py' },
+  ],
   whatsappCanal: 'https://whatsapp.com/channel/0029Vapib3QG3R3jBiau240L',
 
   email: 'contacto@calista.com.py',
