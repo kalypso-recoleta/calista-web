@@ -117,7 +117,7 @@ status = 301
 
 [[redirects]]
   from = "/propiedad/depto-2-dorm--65-m--residence-roa-herrera-asunción"
-  to = "/propiedad/depto-2-dorm-65-m-residence-roa-herrera-asuncion/"
+  to = "/propiedad/depto-2-dorm-65-m2-residence-roa-herrera-asuncion/"
   status = 301
 
 [[redirects]]
@@ -127,7 +127,7 @@ status = 301
 
 [[redirects]]
   from = "/fr/propiedad/depto-2-dorm--65-m--residence-roa-herrera-asunción"
-  to = "/fr/propiedad/depto-2-dorm-65-m-residence-roa-herrera-asuncion/"
+  to = "/fr/propiedad/depto-2-dorm-65-m2-residence-roa-herrera-asuncion/"
   status = 301
 
 [[redirects]]
@@ -137,7 +137,7 @@ status = 301
 
 [[redirects]]
   from = "/en/propiedad/depto-2-dorm--65-m--residence-roa-herrera-asunción"
-  to = "/en/propiedad/depto-2-dorm-65-m-residence-roa-herrera-asuncion/"
+  to = "/en/propiedad/depto-2-dorm-65-m2-residence-roa-herrera-asuncion/"
   status = 301
 
 [[redirects]]
@@ -147,7 +147,7 @@ status = 301
 
 [[redirects]]
   from = "/pt/propiedad/depto-2-dorm--65-m--residence-roa-herrera-asunción"
-  to = "/pt/propiedad/depto-2-dorm-65-m-residence-roa-herrera-asuncion/"
+  to = "/pt/propiedad/depto-2-dorm-65-m2-residence-roa-herrera-asuncion/"
   status = 301
 
 # Biens supprimés du site (plus de fiche) → page la plus proche
@@ -211,6 +211,49 @@ status = 301
   from = "/pt/alquiler-temporal/alquiler-monoambiente-amoblado-y-equipado-6o-piso-con-balcon-y-vista-abierta-edificio-pampidos"
   to = "/pt/alquiler-temporal/"
   status = 301
+
+# Mêmes anciennes adresses, écrites en version encodée (%C3%B3 = ó), au cas où Netlify ne reconnaît pas l'accent (16/12/2026)
+
+[[redirects]]
+  from = "/propiedad/el-equilibrio-perfecto-confort-precio-y-ubicaci%C3%B3n-dpto-1-dormitorio"
+  to = "/propiedad/el-equilibrio-perfecto-confort-precio-y-ubicacion-dpto-1-dormitorio/"
+  status = 301
+
+[[redirects]]
+  from = "/propiedad/depto-2-dorm--65-m--residence-roa-herrera-asunci%C3%B3n"
+  to = "/propiedad/depto-2-dorm-65-m2-residence-roa-herrera-asuncion/"
+  status = 301
+
+[[redirects]]
+  from = "/fr/propiedad/el-equilibrio-perfecto-confort-precio-y-ubicaci%C3%B3n-dpto-1-dormitorio"
+  to = "/fr/propiedad/el-equilibrio-perfecto-confort-precio-y-ubicacion-dpto-1-dormitorio/"
+  status = 301
+
+[[redirects]]
+  from = "/fr/propiedad/depto-2-dorm--65-m--residence-roa-herrera-asunci%C3%B3n"
+  to = "/fr/propiedad/depto-2-dorm-65-m2-residence-roa-herrera-asuncion/"
+  status = 301
+
+[[redirects]]
+  from = "/en/propiedad/el-equilibrio-perfecto-confort-precio-y-ubicaci%C3%B3n-dpto-1-dormitorio"
+  to = "/en/propiedad/el-equilibrio-perfecto-confort-precio-y-ubicacion-dpto-1-dormitorio/"
+  status = 301
+
+[[redirects]]
+  from = "/en/propiedad/depto-2-dorm--65-m--residence-roa-herrera-asunci%C3%B3n"
+  to = "/en/propiedad/depto-2-dorm-65-m2-residence-roa-herrera-asuncion/"
+  status = 301
+
+[[redirects]]
+  from = "/pt/propiedad/el-equilibrio-perfecto-confort-precio-y-ubicaci%C3%B3n-dpto-1-dormitorio"
+  to = "/pt/propiedad/el-equilibrio-perfecto-confort-precio-y-ubicacion-dpto-1-dormitorio/"
+  status = 301
+
+[[redirects]]
+  from = "/pt/propiedad/depto-2-dorm--65-m--residence-roa-herrera-asunci%C3%B3n"
+  to = "/pt/propiedad/depto-2-dorm-65-m2-residence-roa-herrera-asuncion/"
+  status = 301
+
 
 # Ancien site WordPress : pages ayant un équivalent
 
@@ -413,6 +456,12 @@ status = 301
 
 [[redirects]]
   from = "/venta-casa-en-venta-en-mburucuya-barrio-mburucuya-asuncion-16.html"
+  to = "/404.html"
+  status = 410
+
+# Ancienne page .html (Search Console, 16/12/2026) : supprimée définitivement
+[[redirects]]
+  from = "/programa-kalypso-barrio-mariscal-lopez-ascuncion-9.html"
   to = "/404.html"
   status = 410
 
