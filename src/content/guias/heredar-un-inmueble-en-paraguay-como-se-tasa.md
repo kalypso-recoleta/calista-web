@@ -1,7 +1,7 @@
 ---
 titulo: "Heredé un inmueble en Paraguay. ¿Cómo tasarlo y para qué sirve la tasación?"
-titulo_seo: "Inmueble heredado en Paraguay: cómo se tasa"
-descripcion: "Etapas del juicio sucesorio, avalúo judicial y valor de mercado, impuestos y documentos: lo que conviene saber al heredar un inmueble en Paraguay."
+titulo_seo: "Inmueble heredado en Paraguay: tasación para la sucesión"
+descripcion: "¿Heredaste un inmueble en Paraguay? Etapas de la sucesión, valor fiscal, judicial y de mercado, impuestos y documentos. Pedí tu tasación a CALISTA."
 categoria: guia
 tema: propietarios
 borrador: false
