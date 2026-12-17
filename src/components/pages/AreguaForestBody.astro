@@ -91,6 +91,24 @@ const unescoUrl = 'https://www.unesco.org/en/creative-cities/aregua';
     </div>
   </section>
 
+  <!-- Vidéo -->
+  <section class="section">
+    <div class="container dos video-bloc">
+      <div>
+        <p class="eyebrow">{c.video_eyebrow}</p>
+        <h2>{c.video_t}</h2>
+        <p>{c.video_d}</p>
+        <a class="btn btn--wa" href={wa} target="_blank" rel="noopener">{c.wa_btn}</a>
+      </div>
+      <figure class="video">
+        <video controls playsinline preload="none" poster="/uploads/aregua-forest-video-poster.jpg" width="576" height="1024" aria-label={c.video_t}>
+          <source src="/uploads/aregua-forest-video.mp4" type="video/mp4" />
+        </video>
+        <figcaption>{c.video_nota}</figcaption>
+      </figure>
+    </div>
+  </section>
+
   <!-- Équipements -->
   <section class="section fondo">
     <div class="container">
@@ -336,6 +354,11 @@ const unescoUrl = 'https://www.unesco.org/en/creative-cities/aregua';
   figure { margin: 0; position: relative; border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); background: #fff; }
   figure img { width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; }
   .fotos-reales figcaption { position: absolute; left: 0.6rem; bottom: 0.6rem; font-size: 0.78rem; background: rgba(255, 255, 255, 0.92); padding: 0.15rem 0.5rem; border-radius: var(--radius); }
+
+  .video-bloc { align-items: center; }
+  .video { max-width: 340px; width: 100%; justify-self: center; background: #000; }
+  .video video { display: block; width: 100%; height: auto; aspect-ratio: 9 / 16; background: #000; }
+  .video figcaption { padding: 0.5rem 0.7rem; font-size: 0.75rem; color: var(--muted); background: #fff; }
 
   .galeria { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin: 1.5rem 0; }
   .galeria img { aspect-ratio: 7 / 5; }
