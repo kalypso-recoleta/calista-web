@@ -465,6 +465,39 @@ status = 301
   to = "/404.html"
   status = 410
 
+# Anciennes adresses WordPress restantes (Search Console « noindex », 17/12/2026)
+# /feed et /feed/ exactement : NE PAS mettre /feed/* (les flux actuels /feed/blog.xml, /feed/propiedades.xml… doivent rester)
+[[redirects]]
+  from = "/feed"
+  to = "/404.html"
+  status = 410
+
+[[redirects]]
+  from = "/feed/"
+  to = "/404.html"
+  status = 410
+
+[[redirects]]
+  from = "/comments/*"
+  to = "/404.html"
+  status = 410
+
+[[redirects]]
+  from = "/wp-login.php"
+  to = "/404.html"
+  status = 410
+
+[[redirects]]
+  from = "/14-common-misconceptions-about-business-development/*"
+  to = "/404.html"
+  status = 410
+
+# Ancienne pagination du blog → page Blog
+[[redirects]]
+  from = "/blog/page/*"
+  to = "/blog/"
+  status = 301
+
 # Pages « introuvable » dans la langue visitée (à garder EN DERNIER : ne s'applique
 # que si aucune page ni aucune redirection ci-dessus ne correspond). L'espagnol utilise /404.html.
 [[redirects]]
