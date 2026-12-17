@@ -52,12 +52,12 @@ fr:
 
     **Les appartements**
 
-    | Type | Surface | À partir de (comptant) |
-    |---|---|---|
-    | Studio | 27 à 30 m² | USD 49 334 |
-    | 1 chambre | 37 à 41 m² | USD 62 764 |
-    | 1 chambre Plus | 45 m² | USD 72 589 |
-    | 2 chambres (un seul lot) | 70,67 m² | USD 123 587 |
+    | Type | Surface |
+    |---|---|
+    | Studio | 27 à 30 m² |
+    | 1 chambre | 37 à 41 m² |
+    | 1 chambre Plus | 45 m² |
+    | 2 chambres | 70,67 m² |
 
     **Équipements inclus**
 
@@ -160,12 +160,12 @@ fecha: 2026-12-17T06:00:00
 
 **Los departamentos**
 
-| Tipo | Superficie | Desde (contado) |
-|---|---|---|
-| Monoambiente | 27 a 30 m² | USD 49.334 |
-| 1 dormitorio | 37 a 41 m² | USD 62.764 |
-| 1 dormitorio Plus | 45 m² | USD 72.589 |
-| 2 dormitorios (una sola unidad) | 70,67 m² | USD 123.587 |
+| Tipo | Superficie |
+|---|---|
+| Monoambiente | 27 a 30 m² |
+| 1 dormitorio | 37 a 41 m² |
+| 1 dormitorio Plus | 45 m² |
+| 2 dormitorios | 70,67 m² |
 
 **Equipamiento incluido**
 
