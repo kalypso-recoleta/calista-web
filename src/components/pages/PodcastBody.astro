@@ -69,9 +69,12 @@ const textos: Record<number, Record<'es' | 'fr' | 'en' | 'pt', { titulo: string;
 const episodios = site.podcastEpisodios.map((e) => ({ ...e, t: textos[e.numero][lang] }));
 
 // Données structurées des vidéos (pour qu'elles puissent apparaître dans les résultats vidéo de Google)
+// Google exige pour uploadDate une date + heure + fuseau (ISO 8601). Si on a mis seulement 'AAAA-MM-JJ'
+// dans site.ts, on complète avec minuit heure du Paraguay (UTC-3).
+const avecFuseau = (d: string) => (/^\d{4}-\d{2}-\d{2}$/.test(d) ? `${d}T00:00:00-03:00` : d);
 const videoLd = (id: string, name: string, description: string, uploadDate: string, duration?: string) => ({
   '@type': 'VideoObject',
-  name, description, uploadDate,
+  name, description, uploadDate: avecFuseau(uploadDate),
   ...(duration ? { duration } : {}),
   thumbnailUrl: [`https://i.ytimg.com/vi/${id}/hqdefault.jpg`],
   embedUrl: `https://www.youtube.com/embed/${id}`,
