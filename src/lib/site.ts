@@ -66,8 +66,6 @@ export const site = {
   // Aident Google et les IA à reconnaître la même agence sur les portails.
   perfiles: [
     'https://www.infocasas.com.py/inmobiliarias/perfil/173611404',
-    'https://asuncion.estate/en/agencies/a/calista',
-    'https://publicapy.com/calista',
   ],
 
   // Centre de carte par défaut (Asunción) si un bien n'a pas de pin.
