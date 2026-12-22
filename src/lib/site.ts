@@ -33,9 +33,10 @@ export const site = {
   // Position exacte de l'agence = celle de la fiche Google (lien googleResenas), relevée le 21/11/2026.
   // Sert aux données structurées (RealEstateAgent → geo). À changer si l'agence déménage.
   geo: { lat: -25.2627085, lng: -57.5649317 },
-  // Horaires d'ouverture (données structurées) : lundi au vendredi 8 h – 17 h, fermé samedi et dimanche.
+  // Horaires d'ouverture (données structurées) : lundi au vendredi 8 h – 18 h, fermé samedi et dimanche.
+  // Référence = la fiche Google (fermeture à 18 h, confirmée le 22/12/2026). À garder identique à la fiche.
   horarios: [
-    { dias: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'], abre: '08:00', cierra: '17:00' },
+    { dias: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'], abre: '08:00', cierra: '18:00' },
   ],
   // Société qui exploite la marque CALISTA (depuis nov. 2026 ; avant : CALISTA Inmobiliaria EIRL, RUC 80109137-3)
   razonSocial: 'GRUPO METRIA E.A.S.',
@@ -58,9 +59,16 @@ export const site = {
   googleNota: '5,0',
   googleCantidad: 25,
 
-  // Réseaux (laisse vide pour masquer)
-  instagram: '',
-  facebook: '',
+  // Réseaux (servent uniquement aux données structurées sameAs ; laisse vide pour retirer)
+  instagram: 'https://www.instagram.com/calistainmobiliaria/',
+  facebook: 'https://www.facebook.com/p/Calista-Inmobiliaria-61563139323511/',
+  // Autres profils officiels de l'agence (données structurées sameAs uniquement, rien d'affiché).
+  // Aident Google et les IA à reconnaître la même agence sur les portails.
+  perfiles: [
+    'https://www.infocasas.com.py/inmobiliarias/perfil/173611404',
+    'https://asuncion.estate/en/agencies/a/calista',
+    'https://publicapy.com/calista',
+  ],
 
   // Centre de carte par défaut (Asunción) si un bien n'a pas de pin.
   mapaCentro: { lat: -25.2967, lng: -57.6359 },
