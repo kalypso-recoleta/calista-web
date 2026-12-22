@@ -76,70 +76,84 @@ en:
   titulo: Innova Recoleta – Off-plan studios, 1 and 2-bed, Recoleta
   descripcion: 'Off-plan apartment building on Dr. Toribio Pacheco street, in Recoleta, a short walk from Shopping Mariscal and La Cuadrita. 98 units over 15 floors: studios from 27 to 30 m², 1-bedroom apartments from 37 to 45 m² and one 2-bedroom of 70 m². Pool, gym, coworking, quinchos and pet spa. Expected delivery: late 2029. From USD 49,334. Developed by Innova Desarrollos, marketed by CALISTA.'
   cuerpo: |-
-    **Edificio Mallorca** is a new residential building by developer **Mediterránea PY**, built by Icon Houzze, in the Jara neighbourhood of Asunción. CALISTA markets it and guides you through the purchase, in English.
+    **Innova Recoleta** is a new residential building by developer **Innova Desarrollos**, in the Recoleta neighbourhood of Asunción. CALISTA markets it and guides you through the purchase, in English.
 
     **Location**
 
-    📍 Av. Brasilia 1000, between Tte. Vicente Jara and Libertad, Barrio Jara, Asunción. Near Universidad Americana and Colegio San José (according to the developer's brochure).
+    📍 Dr. Toribio Pacheco street, Recoleta, Asunción. A short walk from Shopping Mariscal and La Cuadrita, in an area with restaurants, shops, banks and schools (according to the developer's brochure).
 
     **The building**
 
-    - Ground floor + 6 floors, with shared spaces on the roof
-    - Expected delivery: **May 2027**
-    - Entrance lobby with reception
-    - Parking on the ground floor and in the basement (sold separately)
+    - 15 floors, 98 apartments
+    - Stage: before construction starts (pre-pozo)
+    - Expected delivery: **late 2029**
+    - Air-conditioned lobby with 24-hour security
+    - Generator for the shared areas
+    - Car parking, motorbike spaces and storage unit (sold separately)
 
     **The apartments**
 
-    | Type | Covered area |
+    | Type | Area |
     |---|---|
-    | Studio | 26 m² |
-    | Large studio with balcony | 33 m² |
-    | 1 bedroom with balcony and laundry area, facing Av. Brasilia | 51 m² |
+    | Studio | 27 to 30 m² |
+    | 1 bedroom | 37 to 41 m² |
+    | 1 bedroom Plus | 45 m² |
+    | 2 bedrooms | 70.67 m² |
+
+    **Included fittings**
+
+    Upper and lower kitchen units, granite worktop, electric hob, digital lock on the front door, bedroom wardrobes, shower screen, LED lighting, 60 × 60 porcelain tiles and air conditioning in every room.
 
     **Shared spaces**
 
-    🏊 Rooftop pool, outdoor lounge and sun deck · 🔥 Air-conditioned quincho · 💻 Coworking · 🧺 Laundry
+    🏊 Pool · 🏋️ Equipped gym · 💻 Coworking and meeting room · 🔥 Air-conditioned quincho · 🌿 Outdoor quincho · 🐾 Pet spa
 
     **Price**
 
-    From **USD 44,200**. Ask us about availability, unit-by-unit prices and payment options.
+    From **USD 49,334** in cash (price in dollars, subject to the exchange rate of the day). A 20 – 50 – 30 payment plan is also available. Ask us about availability, unit-by-unit prices and payment terms.
 
-    *Information provided by the developer, for guidance only and not contractual. Furniture shown in the images is not included.*
+    *Information provided by the developer, preliminary and not contractual. Furniture shown in the images is not included.*
 pt:
-  titulo: Edificio Mallorca – Studios e 1 quarto na planta, Jara
-  descripcion: 'Edifício de apartamentos na planta na Av. Brasilia, no bairro Jara, perto da Universidad Americana. Studios de 26 e 33 m² e apartamentos de 1 dormitório de 51 m². Piscina e solário na cobertura, quincho climatizado, coworking e lavanderia. Entrega prevista: maio de 2027. A partir de USD 44.200. Empreendimento da Mediterránea PY, comercializado pela CALISTA.'
+  titulo: Innova Recoleta – Studios, 1 e 2 quartos na planta, Recoleta
+  descripcion: 'Edifício de apartamentos na planta na rua Dr. Toribio Pacheco, em Recoleta, a poucos passos do Shopping Mariscal e de La Cuadrita. 98 unidades em 15 andares: studios de 27 a 30 m², apartamentos de 1 dormitório de 37 a 45 m² e um de 2 dormitórios de 70 m². Piscina, academia, coworking, quinchos e pet spa. Entrega prevista: final de 2029. A partir de USD 49.334. Empreendimento da Innova Desarrollos, comercializado pela CALISTA.'
   cuerpo: |-
-    **Edificio Mallorca** é um edifício residencial novo da incorporadora **Mediterránea PY**, construído pela Icon Houzze, no bairro Jara, em Assunção. A CALISTA comercializa o empreendimento e acompanha você na compra, em português.
+    **Innova Recoleta** é um edifício residencial novo da incorporadora **Innova Desarrollos**, no bairro Recoleta, em Assunção. A CALISTA comercializa o empreendimento e acompanha você na compra, em português.
 
     **Localização**
 
-    📍 Av. Brasilia 1000, entre Tte. Vicente Jara e Libertad, Barrio Jara, Assunção. Perto da Universidad Americana e do Colegio San José (segundo o folheto da incorporadora).
+    📍 Rua Dr. Toribio Pacheco, Recoleta, Assunção. A poucos passos do Shopping Mariscal e de La Cuadrita, em uma região com restaurantes, comércio, bancos e escolas (segundo o folheto da incorporadora).
 
     **O edifício**
 
-    - Térreo + 6 andares, com áreas comuns na cobertura
-    - Entrega prevista: **maio de 2027**
-    - Hall de entrada com recepção
-    - Vagas de garagem no térreo e no subsolo (vendidas separadamente)
+    - 15 andares, 98 apartamentos
+    - Fase: antes do início das obras (pre-pozo)
+    - Entrega prevista: **final de 2029**
+    - Hall climatizado com segurança 24 horas
+    - Gerador para as áreas comuns
+    - Vagas de carro, vagas de moto e depósito (vendidos separadamente)
 
     **Os apartamentos**
 
-    | Tipo | Área coberta |
+    | Tipo | Área |
     |---|---|
-    | Studio | 26 m² |
-    | Studio grande com sacada | 33 m² |
-    | 1 dormitório com sacada e lavanderia, de frente para a Av. Brasilia | 51 m² |
+    | Studio | 27 a 30 m² |
+    | 1 dormitório | 37 a 41 m² |
+    | 1 dormitório Plus | 45 m² |
+    | 2 dormitórios | 70,67 m² |
+
+    **Equipamentos incluídos**
+
+    Armários de cozinha superiores e inferiores, bancada de granito, cooktop elétrico, fechadura digital na porta de entrada, armários nos dormitórios, box no banheiro, iluminação LED, porcelanato 60 × 60 e ar-condicionado em todos os ambientes.
 
     **Áreas comuns**
 
-    🏊 Piscina, lounge externo e solário na cobertura · 🔥 Quincho climatizado · 💻 Coworking · 🧺 Lavanderia
+    🏊 Piscina · 🏋️ Academia equipada · 💻 Coworking e sala de reuniões · 🔥 Quincho climatizado · 🌿 Quincho ao ar livre · 🐾 Pet spa
 
     **Preço**
 
-    A partir de **USD 44.200**. Consulte a disponibilidade, o preço de cada unidade e as formas de pagamento.
+    A partir de **USD 49.334** à vista (preço em dólares, sujeito ao câmbio do dia). Há também um plano de pagamento 20 – 50 – 30. Consulte a disponibilidade, o preço de cada unidade e as condições de pagamento.
 
-    *Informações da incorporadora, de caráter indicativo e não contratual. Os móveis das imagens não estão incluídos.*
+    *Informações da incorporadora, de caráter preliminar e não contratual. Os móveis das imagens não estão incluídos.*
 fecha: 2026-12-17T06:00:00
 ---
 

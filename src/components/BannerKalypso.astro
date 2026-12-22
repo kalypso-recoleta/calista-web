@@ -11,6 +11,8 @@ import { esKalypso } from '../lib/desarrollos';
 import { formatPrecio } from '../lib/format';
 import { getLangFromUrl, useTranslations, localizePath } from '../i18n/utils';
 
+interface Props { sello?: string } // étiquette (par défaut : « notre propre programme »)
+const { sello } = Astro.props;
 const lang = getLangFromUrl(Astro.url);
 const t = useTranslations(lang);
 type Trad = { lema?: string };
@@ -28,7 +30,7 @@ const href = localizePath('/desarrollos/kalypso-recoleta', lang);
 <a class="banner" href={href}>
   {foto && <img src={img(foto, { w: 1400, h: 440 })} alt={e.nombre} width="1400" height="440" loading="eager" />}
   <div class="txt">
-    <span class="sello">{t('des.propio_largo')}</span>
+    <span class="sello">{sello ?? t('des.propio_largo')}</span>
     <strong>{e.nombre}</strong>
     {lema && <span>{lema}</span>}
     {desde && <span class="desde">{t('tar.desde')} {desde}</span>}
