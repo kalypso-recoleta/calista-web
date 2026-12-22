@@ -7,6 +7,8 @@ import BannerAregua from '../aregua/BannerAregua.astro';
 import PanelDestacados from '../temporal/PanelDestacados.astro';
 import { hayPanel } from '../temporal/datos';
 import BannerKalypso from '../BannerKalypso.astro';
+import GuiaSurPlan from './GuiaSurPlan.astro';
+import { precioEur } from '../../lib/euros';
 import { esKalypso } from '../../lib/desarrollos';
 import { getLangFromUrl, useTranslations, localizePath } from '../../i18n/utils';
 
@@ -51,12 +53,23 @@ const mostrarBanos = kind !== 'terrenos' && !enPozo;
 // Bande « Destacados » sous les filtres (rien du tout s'il n'y en a pas)
 const conPanel = kind === 'kalypso' ? false : await hayPanel(kind);
 
-const titulo = t(`lista.${kind}_title`);
 const eyebrow = t(`lista.${kind}_eyebrow`);
-const intro = t(`lista.${kind}_intro`);
+
+// /fr/desarrollos/ : page guide « Acheter sur plan » (prix, étapes, risques, FAQ) sous les programmes
+const enUsd = biens.filter((b) => b.data.moneda === 'USD' && b.data.precio > 0);
+const guia = kind === 'desarrollos' && lang === 'fr' && enUsd.length > 0;
+const desde = guia ? precioEur(Math.min(...enUsd.map((b) => b.data.precio))) : '';
+const titulo = guia ? 'Acheter un appartement sur plan à Asunción' : t(`lista.${kind}_title`);
+const intro = guia
+  ? `À Asunción, les appartements sur plan que nous vendons commencent à ${desde}. Selon le programme, vous payez une partie à la signature, puis le reste pendant les travaux.`
+  : t(`lista.${kind}_intro`);
+const seoTitulo = guia ? 'Acheter sur plan à Asunción : prix, étapes et risques' : titulo;
+const seoDesc = guia
+  ? 'Appartements sur plan à Asunción : prix de départ, paiement pendant les travaux, étapes, risques et questions fréquentes. Agence francophone sur place.'
+  : intro;
 ---
 
-<Layout zona title={titulo} description={intro}>
+<Layout zona title={seoTitulo} description={seoDesc}>
   <ListadoBiens
     eyebrow={eyebrow}
     titulo={titulo}
@@ -67,15 +80,17 @@ const intro = t(`lista.${kind}_intro`);
     sinFiltros={enPozo}
     ocultarVacia={kind === 'desarrollos'}
     volver={kind === 'kalypso' ? { href: localizePath('/desarrollos', lang), label: t('nav.desarrollos') } : undefined}
-    tituloLista={kind === 'kalypso' ? t('des.modelos') : kind === 'desarrollos' && biens.length > 0 ? t('des.otros') : undefined}
+    tituloLista={kind === 'kalypso' ? t('des.modelos') : guia ? 'Les programmes' : kind === 'desarrollos' && biens.length > 0 ? t('des.otros') : undefined}
   >
+    {guia && <p class="lead" style="max-width:none">CALISTA est une agence immobilière francophone installée à Asunción depuis 11 ans. Nous vendons les programmes de plusieurs promoteurs. Nous vous aidons à les comparer, à vérifier le contrat, à acheter à distance, puis à louer votre appartement.</p>}
     {conPanel && <PanelDestacados slot="destacados" rubrica={kind} />}
     {/* Une seule expression pour le slot « intro » : deux expressions visant le même slot
          s'écrasaient, et la présentation Kalypso n'apparaissait pas. */}
-    {kind === 'desarrollos' ? <BannerKalypso slot="intro" />
+    {guia ? null : kind === 'desarrollos' ? <BannerKalypso slot="intro" />
       : kind === 'kalypso' ? <PresentacionEdificio slot="intro" />
       : kind === 'terrenos' ? <BannerAregua slot="intro" /> : null}
   </ListadoBiens>
+  {guia && <GuiaSurPlan biens={enUsd} desde={desde} />}
 </Layout>
 
 
