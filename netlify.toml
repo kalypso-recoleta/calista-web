@@ -117,7 +117,7 @@ status = 301
 
 [[redirects]]
   from = "/propiedad/depto-2-dorm--65-m--residence-roa-herrera-asunción"
-  to = "/propiedad/depto-2-dorm-65-m2-residence-roa-herrera-asuncion/"
+  to = "/propiedad/depto-2-dorm-65-m-residence-roa-herrera-asuncion/"
   status = 301
 
 [[redirects]]
@@ -127,7 +127,7 @@ status = 301
 
 [[redirects]]
   from = "/fr/propiedad/depto-2-dorm--65-m--residence-roa-herrera-asunción"
-  to = "/fr/propiedad/depto-2-dorm-65-m2-residence-roa-herrera-asuncion/"
+  to = "/fr/propiedad/depto-2-dorm-65-m-residence-roa-herrera-asuncion/"
   status = 301
 
 [[redirects]]
@@ -137,7 +137,7 @@ status = 301
 
 [[redirects]]
   from = "/en/propiedad/depto-2-dorm--65-m--residence-roa-herrera-asunción"
-  to = "/en/propiedad/depto-2-dorm-65-m2-residence-roa-herrera-asuncion/"
+  to = "/en/propiedad/depto-2-dorm-65-m-residence-roa-herrera-asuncion/"
   status = 301
 
 [[redirects]]
@@ -147,7 +147,7 @@ status = 301
 
 [[redirects]]
   from = "/pt/propiedad/depto-2-dorm--65-m--residence-roa-herrera-asunción"
-  to = "/pt/propiedad/depto-2-dorm-65-m2-residence-roa-herrera-asuncion/"
+  to = "/pt/propiedad/depto-2-dorm-65-m-residence-roa-herrera-asuncion/"
   status = 301
 
 # Biens supprimés du site (plus de fiche) → page la plus proche
@@ -221,7 +221,7 @@ status = 301
 
 [[redirects]]
   from = "/propiedad/depto-2-dorm--65-m--residence-roa-herrera-asunci%C3%B3n"
-  to = "/propiedad/depto-2-dorm-65-m2-residence-roa-herrera-asuncion/"
+  to = "/propiedad/depto-2-dorm-65-m-residence-roa-herrera-asuncion/"
   status = 301
 
 [[redirects]]
@@ -231,7 +231,7 @@ status = 301
 
 [[redirects]]
   from = "/fr/propiedad/depto-2-dorm--65-m--residence-roa-herrera-asunci%C3%B3n"
-  to = "/fr/propiedad/depto-2-dorm-65-m2-residence-roa-herrera-asuncion/"
+  to = "/fr/propiedad/depto-2-dorm-65-m-residence-roa-herrera-asuncion/"
   status = 301
 
 [[redirects]]
@@ -241,7 +241,7 @@ status = 301
 
 [[redirects]]
   from = "/en/propiedad/depto-2-dorm--65-m--residence-roa-herrera-asunci%C3%B3n"
-  to = "/en/propiedad/depto-2-dorm-65-m2-residence-roa-herrera-asuncion/"
+  to = "/en/propiedad/depto-2-dorm-65-m-residence-roa-herrera-asuncion/"
   status = 301
 
 [[redirects]]
@@ -251,7 +251,7 @@ status = 301
 
 [[redirects]]
   from = "/pt/propiedad/depto-2-dorm--65-m--residence-roa-herrera-asunci%C3%B3n"
-  to = "/pt/propiedad/depto-2-dorm-65-m2-residence-roa-herrera-asuncion/"
+  to = "/pt/propiedad/depto-2-dorm-65-m-residence-roa-herrera-asuncion/"
   status = 301
 
 
