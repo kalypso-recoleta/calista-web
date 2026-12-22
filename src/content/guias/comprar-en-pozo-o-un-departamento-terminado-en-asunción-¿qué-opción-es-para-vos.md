@@ -101,6 +101,7 @@ fr:
 
     ## Pour aller plus loin
 
+    - [Appartements sur plan à Asunción : prix, étapes et risques](/fr/desarrollos/)
     - [Kalypso Recoleta : appartements sur plan](/fr/desarrollos/kalypso-recoleta/)
     - [Acheter un appartement sur plan : ce qu'il faut vérifier avant de signer](/fr/blog/comprar-un-departamento-en-pozo-que-revisar/)
     - [Biens à vendre](/fr/comprar/)
@@ -197,6 +198,7 @@ en:
 
     ## Further reading
 
+    - [Off-plan apartments in Asunción: prices, steps and risks](/en/desarrollos/)
     - [Kalypso Recoleta: off-plan apartments](/en/desarrollos/kalypso-recoleta/)
     - [Buying an off-plan apartment: what to check before you sign](/en/blog/comprar-un-departamento-en-pozo-que-revisar/)
     - [Properties for sale](/en/comprar/)
@@ -293,6 +295,7 @@ pt:
 
     ## Para saber mais
 
+    - [Apartamentos na planta em Assunção: preços, etapas e riscos](/pt/desarrollos/)
     - [Kalypso Recoleta: apartamentos na planta](/pt/desarrollos/kalypso-recoleta/)
     - [Comprar um apartamento na planta: o que verificar antes de assinar](/pt/blog/comprar-un-departamento-en-pozo-que-revisar/)
     - [Imóveis à venda](/pt/comprar/)
@@ -385,6 +388,7 @@ En la esquina de **Cruz del Chaco y Alfredo Seiferheld**, Kalypso Recoleta ofre
 
 ## Para ir más lejos
 
+- [Departamentos en pozo en Asunción: precios, pasos y riesgos](/desarrollos/)
 - [Kalypso Recoleta: departamentos en pozo](/desarrollos/kalypso-recoleta/)
 - [Comprar un departamento en pozo: qué revisar antes de firmar](/blog/comprar-un-departamento-en-pozo-que-revisar/)
 - [Departamentos y casas en venta](/comprar/)

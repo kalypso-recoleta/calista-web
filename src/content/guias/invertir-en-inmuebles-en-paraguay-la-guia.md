@@ -78,6 +78,8 @@ fr:
     Acheter **sur plan** (_en pozo_) permet souvent d’étaler les paiements et de choisir son appartement, mais il faut attendre la livraison et l’on dépend du promoteur. Acheter **déjà livré** permet de visiter le bien réel et de le louer plus vite. Depuis la crise d’Ueno Bank, nous recommandons de regarder de près les projets déjà livrés par le promoteur, l’avancement du chantier et la façon dont il financera les étapes restantes.
 
     → [Acheter sur plan ou déjà livré à Asunción : quel choix pour vous ?](/fr/blog/comprar-en-pozo-o-un-departamento-terminado-en-asuncion-que-opcion-es-para-vos/)
+    → [Appartements sur plan à Asunción : prix, étapes et risques](/fr/desarrollos/)
+
     → [Acheter un appartement sur plan : ce qu'il faut vérifier avant de signer](/fr/blog/comprar-un-departamento-en-pozo-que-revisar/)
 
     ## 7. Les étapes de l’achat et les frais
@@ -185,6 +187,8 @@ en:
     Buying **off-plan** (_en pozo_) often lets you pay in instalments and choose your unit, but you have to wait for delivery and you depend on the developer. Buying **completed** lets you see the real property and rent it out sooner. Since the Ueno Bank crisis, we recommend looking closely at the projects the developer has already delivered, the progress of the works and how the remaining stages will be financed.
 
     → [Buying off-plan or a completed apartment in Asunción: which is right for you?](/en/blog/comprar-en-pozo-o-un-departamento-terminado-en-asuncion-que-opcion-es-para-vos/)
+    → [Off-plan apartments in Asunción: prices, steps and risks](/en/desarrollos/)
+
     → [Buying an off-plan apartment: what to check before you sign](/en/blog/comprar-un-departamento-en-pozo-que-revisar/)
 
     ## 7. Buying steps and costs
@@ -292,6 +296,8 @@ pt:
     Comprar **na planta** (_en pozo_) costuma permitir pagar em parcelas e escolher a unidade, mas é preciso esperar a entrega e depende-se do incorporador. Comprar **pronto** permite visitar o imóvel real e alugá-lo mais cedo. Desde a crise do Ueno Bank, recomendamos olhar de perto os projetos que o incorporador já entregou, o andamento da obra e como ele vai financiar as etapas que faltam.
 
     → [Comprar na planta ou um apartamento pronto em Assunção: qual opção é para você?](/pt/blog/comprar-en-pozo-o-un-departamento-terminado-en-asuncion-que-opcion-es-para-vos/)
+    → [Apartamentos na planta em Assunção: preços, etapas e riscos](/pt/desarrollos/)
+
     → [Comprar um apartamento na planta: o que verificar antes de assinar](/pt/blog/comprar-un-departamento-en-pozo-que-revisar/)
 
     ## 7. As etapas da compra e os custos
@@ -392,6 +398,8 @@ Los inmuebles suelen venderse en dólares, pero los alquileres a menudo se fijan
 Comprar **en pozo** suele permitir pagar en cuotas y elegir la unidad, pero hay que esperar la entrega y se depende del desarrollador. Comprar **terminado** permite visitar el inmueble real y alquilarlo antes. Desde la crisis de Ueno Bank, recomendamos mirar de cerca los proyectos que el desarrollador ya entregó, el avance de la obra y cómo financiará las etapas que faltan.
 
 → [Comprar en pozo o un departamento terminado en Asunción: ¿qué opción es para vos?](/blog/comprar-en-pozo-o-un-departamento-terminado-en-asuncion-que-opcion-es-para-vos/)
+→ [Departamentos en pozo en Asunción: precios, pasos y riesgos](/desarrollos/)
+
 → [Comprar un departamento en pozo: qué revisar antes de firmar](/blog/comprar-un-departamento-en-pozo-que-revisar/)
 
 ## 7. Los pasos de la compra y los costos

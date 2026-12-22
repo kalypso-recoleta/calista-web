@@ -93,6 +93,7 @@ fr:
     ## Pour aller plus loin
 
     - [Acheter un bien immobilier au Paraguay : du contrat préliminaire à l’acte notarié](/fr/blog/comprar-un-inmueble-en-paraguay-paso-a-paso/)
+    - [Appartements sur plan à Asunción : prix, étapes et risques](/fr/desarrollos/)
     - [Acheter un appartement sur plan : ce qu’il faut vérifier avant de signer](/fr/blog/comprar-un-departamento-en-pozo-que-revisar/)
     - [Location classique ou temporaire à Asunción : quelle option choisir ?](/fr/blog/alquilar-tu-departamento-tradicional-o-temporal/)
     - [Comment financer l’achat de votre logement au Paraguay](/fr/blog/como-financiar-la-compra-de-tu-vivienda-en-paraguay/)
@@ -185,6 +186,7 @@ en:
     ## Further reading
 
     - [Buying Property in Paraguay: From the Preliminary Agreement to the Notarial Deed](/en/blog/comprar-un-inmueble-en-paraguay-paso-a-paso/)
+    - [Off-plan apartments in Asunción: prices, steps and risks](/en/desarrollos/)
     - [Buying an off-plan apartment: what to check before you sign](/en/blog/comprar-un-departamento-en-pozo-que-revisar/)
     - [Traditional or short-term rentals in Asunción: which option is right for you?](/en/blog/alquilar-tu-departamento-tradicional-o-temporal/)
     - [How to finance your home purchase in Paraguay](/en/blog/como-financiar-la-compra-de-tu-vivienda-en-paraguay/)
@@ -277,6 +279,7 @@ pt:
     ## Para saber mais
 
     - [Comprar um imóvel no Paraguai: do boleto à escritura](/pt/blog/comprar-un-inmueble-en-paraguay-paso-a-paso/)
+    - [Apartamentos na planta em Assunção: preços, etapas e riscos](/pt/desarrollos/)
     - [Comprar um apartamento na planta: o que verificar antes de assinar](/pt/blog/comprar-un-departamento-en-pozo-que-revisar/)
     - [Aluguel tradicional ou de temporada em Assunção: o que vale mais a pena para você?](/pt/blog/alquilar-tu-departamento-tradicional-o-temporal/)
     - [Como financiar a compra da sua moradia no Paraguai](/pt/blog/como-financiar-la-compra-de-tu-vivienda-en-paraguay/)
@@ -359,6 +362,7 @@ _Este artículo es informativo. Para tu caso, consultá con el escribano a cargo
 ## Para ir más lejos
 
 - [Comprar un inmueble en Paraguay: del boleto a la escritura](/blog/comprar-un-inmueble-en-paraguay-paso-a-paso/)
+- [Departamentos en pozo en Asunción: precios, pasos y riesgos](/desarrollos/)
 - [Comprar un departamento en pozo: qué revisar antes de firmar](/blog/comprar-un-departamento-en-pozo-que-revisar/)
 - [Alquiler tradicional o temporal en Asunción: ¿qué te conviene?](/blog/alquilar-tu-departamento-tradicional-o-temporal/)
 - [Cómo financiar la compra de tu vivienda en Paraguay](/blog/como-financiar-la-compra-de-tu-vivienda-en-paraguay/)
