@@ -66,7 +66,7 @@ const seoTitulo = guia?.seoTitulo ?? titulo;
 const seoDesc = guia?.seoDesc ?? intro;
 ---
 
-<Layout zona tituloCompleto={!!guia} title={seoTitulo} description={seoDesc}>
+<Layout zona={!guia} tituloCompleto={!!guia} title={seoTitulo} description={seoDesc}>
   <ListadoBiens
     eyebrow={eyebrow}
     titulo={titulo}
