@@ -63,6 +63,8 @@ fr:
     - **Réception de votre appartement neuf : 500 USD.** Visite technique du logement avec vous ou à votre place, relevé des réserves avec photos et suivi auprès du promoteur jusqu’à leur levée.
     - **[Mise en location et gestion locative](/fr/administracion/).** Estimation du loyer, recherche et sélection du locataire, puis gestion de votre bien au quotidien. Voir [nos honoraires](/fr/blog/combien-coute-une-agence-immobiliere-au-paraguay/).
 
+    [Appartements sur plan à Asunción : prix, étapes et risques](/fr/desarrollos/)
+
     [Contactez-nous pour en parler](/fr/contacto/).
 en:
   titulo: "I bought an off-plan apartment in Asunción: when will I receive my first rent?"
@@ -117,6 +119,8 @@ en:
 
     - **Handover of your new apartment: 500 USD.** Technical inspection of the apartment with you or on your behalf, a list of defects with photos, and follow-up with the developer until they are fixed.
     - **[Letting and property management](/en/administracion/).** Rent estimate, tenant search and screening, then day-to-day management of your property. See [our fees](/en/blog/how-much-does-a-real-estate-agency-charge-in-paraguay/).
+
+    [Off-plan apartments in Asunción: prices, steps and risks](/en/desarrollos/)
 
     [Contact us to talk it over](/en/contacto/).
 pt:
@@ -173,6 +177,8 @@ pt:
     - **Vistoria de entrega do seu apartamento novo: 500 USD.** Visita técnica do apartamento com você ou em seu lugar, levantamento dos defeitos com fotos e acompanhamento junto à incorporadora até a correção.
     - **[Locação e administração](/pt/administracion/).** Estimativa do aluguel, busca e seleção do inquilino e administração do seu imóvel no dia a dia. Veja [nossos honorários](/pt/blog/quanto-cobra-uma-imobiliaria-no-paraguai/).
 
+    [Apartamentos na planta em Assunção: preços, etapas e riscos](/pt/desarrollos/)
+
     [Fale conosco](/pt/contacto/).
 ---
 
@@ -222,5 +228,7 @@ Preguntá qué va a estar instalado en la entrega, cuándo vas a poder entrar al
 
 - **Recepción de tu departamento nuevo: 500 USD.** Visita técnica del departamento con vos o en tu lugar, relevamiento de las observaciones con fotos y seguimiento ante la desarrolladora hasta que se resuelvan.
 - **[Alquiler y administración](/administracion/).** Estimación del alquiler, búsqueda y selección del inquilino, y administración de tu inmueble en el día a día. Ver [nuestros honorarios](/blog/cuanto-cobra-una-inmobiliaria-en-paraguay/).
+
+[Departamentos en pozo en Asunción: precios, pasos y riesgos](/desarrollos/)
 
 [Contactanos para conversarlo](/contacto/).
