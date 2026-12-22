@@ -55,7 +55,10 @@ if (!reduce && 'IntersectionObserver' in window) {
   );
   document.querySelectorAll('[data-split], .eyebrow, .hero-grid, .sv').forEach((el) => io.observe(el));
 
-  /* ── 4. Chiffres qui défilent (ex. « 5,5 % », « 15 días ») ─ */
+  /* ── 4. Chiffres qui défilent (ex. « 5,5 % », « 15 días ») ─
+     Le vrai texte n'est jamais modifié : les valeurs intermédiaires vont dans
+     data-n, affiché par-dessus en CSS (::after, voir global.css). Un robot qui
+     lit la page pendant l'animation trouve donc toujours le bon chiffre. */
   function countUp(el: HTMLElement) {
     const txt = el.textContent || '';
     const m = txt.match(/(\d+)([.,](\d+))?/);
@@ -66,10 +69,12 @@ if (!reduce && 'IntersectionObserver' in window) {
     const [before, after] = [txt.slice(0, m.index), txt.slice(m.index! + m[0].length)];
     const t0 = performance.now(), dur = 1400;
     const step = (now: number) => {
-      const p = Math.min(1, (now - t0) / dur);
+      // « now » peut précéder t0 (début de l'image en cours) : jamais sous 0
+      const p = Math.min(1, Math.max(0, (now - t0) / dur));
+      if (p === 1) { delete el.dataset.n; return; }
       const v = target * (1 - Math.pow(1 - p, 3));
-      el.textContent = before + v.toFixed(dec).replace('.', sep) + after;
-      if (p < 1) requestAnimationFrame(step); else el.textContent = txt;
+      el.dataset.n = before + v.toFixed(dec).replace('.', sep) + after;
+      requestAnimationFrame(step);
     };
     requestAnimationFrame(step);
   }

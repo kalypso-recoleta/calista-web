@@ -337,3 +337,7 @@ html.fx .hero-media.in img { scale: 1; }
 
 /* Boutons magnétiques : retour en douceur */
 .btn { transition: translate 0.35s var(--ease), transform 0.3s var(--ease), background 0.3s var(--ease), border-color 0.3s var(--ease), box-shadow 0.3s var(--ease); }
+
+/* Chiffres animés : la valeur intermédiaire (data-n) couvre le vrai texte, qui reste intact dans la page */
+html.fx .sv[data-n] { position: relative; color: transparent; }
+html.fx .sv[data-n]::after { content: attr(data-n) / ''; position: absolute; inset: 0; color: var(--violet); }
