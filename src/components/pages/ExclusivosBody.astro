@@ -4,7 +4,10 @@ import Layout from '../../layouts/Layout.astro';
 import ExclusivaFeature from '../ExclusivaFeature.astro';
 import WhatsAppButton from '../WhatsAppButton.astro';
 import { whatsappLink } from '../../lib/whatsapp';
-import { getLangFromUrl, useTranslations } from '../../i18n/utils';
+import { getLangFromUrl, useTranslations, localizePath } from '../../i18n/utils';
+import { slugify } from '../../lib/slug';
+import { localizar } from '../../lib/traduccion';
+import { ID } from '../../lib/entidades';
 
 const lang = getLangFromUrl(Astro.url);
 const t = useTranslations(lang);
@@ -13,12 +16,39 @@ const biens = (await getCollection('biens', (b) => b.data.en_linea !== false && 
   .filter((b) => b.data.exclusivo)
   .sort((a, b) => +b.data.fecha - +a.data.fecha);
 
+// Données structurées : la page est une collection de biens haut de gamme (aide Google et les IA)
+// « / » final : adresse servie par Netlify et utilisée dans le canonical
+const conBarra = (p: string) => p.replace(/\/?$/, '/');
+const urlPagina = new URL(conBarra(localizePath('/exclusivos/', lang)), Astro.site).toString();
+const ld = {
+  '@context': 'https://schema.org',
+  '@type': 'CollectionPage',
+  '@id': `${urlPagina}#coleccion`,
+  url: urlPagina,
+  name: t('excl.seo_title'),
+  description: t('excl.seo_desc'),
+  inLanguage: lang,
+  isPartOf: { '@id': ID.web },
+  publisher: { '@id': ID.agencia },
+  mainEntity: {
+    '@type': 'ItemList',
+    numberOfItems: biens.length,
+    itemListElement: biens.map((b, i) => ({
+      '@type': 'ListItem',
+      position: i + 1,
+      url: new URL(conBarra(localizePath(`/propiedad/${slugify(b.id)}`, lang)), Astro.site).toString(),
+      name: localizar(b.data, lang).titulo,
+    })),
+  },
+};
+
 const wa = whatsappLink(
   'Hola Calista, me interesa la cartera exclusiva. Quisiera una consulta privada.'
 );
 ---
 
-<Layout zona title={t('excl.hero_title')} description={t('excl.hero_lead')}>
+<Layout title={t('excl.seo_title')} description={t('excl.seo_desc')}>
+  <script type="application/ld+json" set:html={JSON.stringify(ld)} />
   <section class="hero-ex">
     <div class="container">
       <p class="eyebrow on-dark">{t('excl.hero_eyebrow')}</p>
@@ -30,6 +60,7 @@ const wa = whatsappLink(
 
   <section class="section showcase">
     <div class="container">
+      <p class="intro-ex">{t('excl.intro')}</p>
       {
         biens.length > 0 ? (
           <div class="features">
@@ -95,6 +126,10 @@ const wa = whatsappLink(
   }
   .showcase {
     padding-top: clamp(1.5rem, 4vw, 2.5rem);
+  }
+  .intro-ex {
+    max-width: 70ch;
+    margin: 0 0 2rem;
   }
   .vacio-ex {
     text-align: center;
