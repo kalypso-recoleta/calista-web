@@ -60,7 +60,7 @@ export const POZO: Record<Lang, TextoPozo> = {
       items: [['Le plus petit budget :', '{barato}, à partir de {desde}.'], ['La livraison la plus proche :', '{primero}, prévue pour {fecha}.'], ['Le plus d’espace :', '{grande}, jusqu’à {m2} m².'], ['Un paiement en mensualités :', 'Kalypso Recoleta, 32 mensualités sans intérêts.']],
     },
     que: {
-      h: 'Que veut dire « acheter sur plan » ?',
+      h: 'Que veut dire acheter sur plan ?',
       p: ['Acheter sur plan, c’est acheter un appartement avant la fin de sa construction. Au Paraguay, on dit « comprar en pozo ». Le mot « pozo » (le trou) rappelle le début du chantier.', 'Vous choisissez votre appartement sur les plans et vous payez souvent en plusieurs fois. En échange, vous attendez la livraison et vous acceptez les risques d’un chantier.'],
     },
     pago: {
