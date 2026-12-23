@@ -1,9 +1,13 @@
 /**
  * Textes de la page guide « Comprar en pozo » (/desarrollos/), dans les 4 langues.
  * ⚠️ Ne mettre ici que des informations vérifiées. {desde} = prix de départ, calculé depuis les fiches de biens.
+ * {barato}, {primero}, {fecha}, {grande}, {m2} : calculés depuis les fiches et le tableau de GuiaPozo.astro.
  * Les textes « html » peuvent contenir {revisar}, {barrios}, {neto} : adresses des articles du blog.
  */
 import type { Lang } from './utils';
+
+/** Date de la dernière mise à jour de la page (affichée sur la page). À changer à chaque mise à jour. */
+export const ACTUALIZADO = '2026-12-23';
 
 /** Articles du blog reliés à la page (nom du fichier dans src/content/guias) */
 export const ARTICULOS = {
@@ -20,8 +24,11 @@ interface TextoPozo {
   titulo: string; intro: string; lead: string; seoTitulo: string; seoDesc: string; lista: string; sello: string;
   meses: string[]; fin: string; confirmar: string; consultar: string;
   tipos: Record<'estudio1' | 'estudio12' | 'uno2', string>;
-  precios: { h: string; aria: string; cols: string[]; nota: string };
-  pago: { h: string; intro: string; items: string[][]; fin: string };
+  precios: { h: string; aria: string; cols: string[]; nota: string; actualizado: string };
+  elegir: { h: string; items: string[][] };
+  que: { h: string; p: string[] };
+  pago: { h: string; intro: string; items: string[][]; ejemploH: string; ejemplo: string; fin: string };
+  documentosH: string; documentos: string[]; 
   pasosH: string; pasos: string[][];
   riesgosH: string; riesgos: string[][]; riesgosFin: string;
   rentaH: string; renta: string[];
@@ -32,10 +39,10 @@ interface TextoPozo {
 
 export const POZO: Record<Lang, TextoPozo> = {
   fr: {
-    titulo: 'Acheter un appartement sur plan à Asunción',
+    titulo: 'Appartements sur plan à Asunción, au Paraguay',
     intro: 'À Asunción, les appartements sur plan que nous vendons commencent à {desde}. Selon le programme, vous payez une partie à la signature, puis le reste pendant les travaux.',
     lead: 'CALISTA est une agence immobilière francophone installée à Asunción depuis 11 ans. Nous vendons les programmes de plusieurs promoteurs. Nous vous aidons à les comparer, à vérifier le contrat, à acheter à distance, puis à louer votre appartement.',
-    seoTitulo: 'Acheter sur plan à Asunción : prix, étapes et risques',
+    seoTitulo: 'Appartements sur plan à Asunción, Paraguay : prix et étapes',
     seoDesc: 'Appartements sur plan à Asunción : prix de départ, paiement pendant les travaux, étapes, risques et questions fréquentes. Agence francophone sur place.',
     lista: 'Les programmes',
     sello: 'Un programme d’El Solar',
@@ -44,12 +51,23 @@ export const POZO: Record<Lang, TextoPozo> = {
     tipos: { estudio1: 'Studio, 1 chambre', estudio12: 'Studio, 1 et 2 chambres', uno2: '1 et 2 chambres' },
     precios: {
       h: 'Les prix de départ', aria: 'Prix de départ par programme',
-      cols: ['Programme', 'Prix de départ', 'Livraison prévue', 'Quartier', 'Types'],
+      cols: ['Programme', 'Prix de départ', 'Livraison prévue', 'Quartier', 'Types', 'Surfaces', 'Promoteur'],
       nota: 'Prix de l’appartement le moins cher de chaque programme, parfois réservé au paiement comptant. Le parking est vendu séparément dans plusieurs immeubles. Euros : taux de la Banque de France du {cambio}. Demandez-nous les prix et les disponibilités du jour.',
+      actualizado: 'Page mise à jour le {hoy}. Surfaces indiquées par les promoteurs.',
+    },
+    elegir: {
+      h: 'Quel programme choisir ?',
+      items: [['Le plus petit budget :', '{barato}, à partir de {desde}.'], ['La livraison la plus proche :', '{primero}, prévue pour {fecha}.'], ['Le plus d’espace :', '{grande}, jusqu’à {m2} m².'], ['Un paiement en mensualités :', 'Kalypso Recoleta, 32 mensualités sans intérêts.']],
+    },
+    que: {
+      h: 'Que veut dire « acheter sur plan » ?',
+      p: ['Acheter sur plan, c’est acheter un appartement avant la fin de sa construction. Au Paraguay, on dit « comprar en pozo ». Le mot « pozo » (le trou) rappelle le début du chantier.', 'Vous choisissez votre appartement sur les plans et vous payez souvent en plusieurs fois. En échange, vous attendez la livraison et vous acceptez les risques d’un chantier.'],
     },
     pago: {
       h: 'Comment se passe le paiement ?', intro: 'Chaque promoteur a ses conditions. Deux exemples :',
       items: [['Kalypso Recoleta :', '10 % à la réservation, puis 32 mensualités sans intérêts pendant les travaux.'], ['Innova Recoleta :', 'un plan en trois parts, 20 %, 50 % et 30 %. Nous vous envoyons le calendrier détaillé.']],
+      ejemploH: 'Un exemple de calcul',
+      ejemplo: 'Pour un appartement à 80 000 USD, avec 10 % à la réservation et 32 mensualités sans intérêts, vous payez 8 000 USD, puis 2 250 USD par mois. C’est un exemple, pas le prix d’un appartement précis.',
       fin: 'Prévoyez aussi les frais d’acte. Pour un achat sur plan, ils sont à la charge de l’acheteur. Demandez un devis au notaire avant de signer.',
     },
     pasosH: 'Les étapes de l’achat',
@@ -71,6 +89,16 @@ export const POZO: Record<Lang, TextoPozo> = {
       ['L’attente.', 'Vous ne touchez aucun loyer avant la livraison et l’arrivée d’un locataire.'],
     ],
     riesgosFin: 'Avant de signer, suivez notre <a href="{revisar}">liste des points à vérifier</a>.',
+    documentosH: 'Les documents à demander avant de signer',
+    documentos: [
+      'Le nom et le numéro fiscal (RUC) de la société qui vend.',
+      'Le titre du terrain, avec les hypothèques éventuelles.',
+      'L’accord de la mairie sur les plans.',
+      'Les plans de votre appartement, avec son étage, son numéro et sa surface.',
+      'La liste des matériaux et des équipements inclus.',
+      'Le calendrier des paiements et ce qui est prévu en cas de retard.',
+      'Le règlement de copropriété et la date prévue pour l’acte de propriété.',
+    ],
     rentaH: 'Combien peut rapporter la location ?',
     renta: [
       'Dans notre étude de novembre 2026, le rendement brut affiché va de <strong>6,2 % à 8,9 % par an</strong> selon le quartier. Le calcul porte sur 12 quartiers d’Asunción et sur les loyers affichés en guaraníes.',
@@ -96,6 +124,8 @@ export const POZO: Record<Lang, TextoPozo> = {
       { q: 'Vaut-il mieux acheter sur plan ou déjà livré ?', a: 'Sur plan, vous étalez souvent le paiement, mais vous attendez. Livré, vous visitez le logement réel et pouvez le louer plus vite.', link: { guia: 'terminado', label: 'Notre comparaison' } },
       { q: 'Quand touche-t-on le premier loyer ?', a: 'Après la livraison, une fois les défauts corrigés et le locataire installé. En préparant la location avant la remise des clés, le délai peut se réduire à quelques semaines.', link: { guia: 'alquiler', label: 'Comment s’y préparer' } },
       { q: 'Que se passe-t-il si je ne peux plus payer ?', a: 'Cela dépend du contrat et de ce que vous avez déjà payé. Au-delà de 25 % du prix, le Code civil protège en principe l’acheteur contre l’annulation de la vente (article 782). Faites relire cette clause par un avocat avant de signer.' },
+      { q: 'Quel programme sera livré en premier ?', a: '{primero}, dont la livraison est prévue pour {fecha}. Cette date est donnée par le promoteur et peut changer.' },
+      { q: 'Peut-on revendre avant la livraison ?', a: 'Cela dépend du contrat. Avant de signer, demandez si vous pouvez céder votre compromis à une autre personne, et à quel coût.' },
     ],
     ctaH: 'Vous voulez comparer ces programmes ?',
     cta: 'Donnez-nous votre budget et votre date : nous vous envoyons les prix du jour et les plans de paiement.',
@@ -103,10 +133,10 @@ export const POZO: Record<Lang, TextoPozo> = {
     wa: 'Bonjour CALISTA, je souhaite comparer vos programmes sur plan.',
   },
   es: {
-    titulo: 'Comprar un departamento en pozo en Asunción',
+    titulo: 'Departamentos en pozo en Asunción, Paraguay',
     intro: 'En Asunción, los departamentos en pozo que vendemos empiezan en {desde}. Según el proyecto, pagás una parte al firmar y el resto durante la obra.',
     lead: 'CALISTA es una inmobiliaria con 11 años en Asunción. Vendemos proyectos de varios desarrolladores. Te ayudamos a compararlos, a revisar el contrato, a comprar a distancia y después a alquilar tu departamento.',
-    seoTitulo: 'Comprar en pozo en Asunción: precios, pasos y riesgos',
+    seoTitulo: 'Departamentos en pozo en Asunción: precios, pagos y entrega',
     seoDesc: 'Departamentos en pozo en Asunción: precios desde, pago durante la obra, pasos, riesgos y preguntas frecuentes. Proyectos de varios desarrolladores.',
     lista: 'Los proyectos',
     sello: 'Un proyecto de El Solar',
@@ -115,12 +145,23 @@ export const POZO: Record<Lang, TextoPozo> = {
     tipos: { estudio1: 'Monoambiente, 1 dormitorio', estudio12: 'Monoambiente, 1 y 2 dormitorios', uno2: '1 y 2 dormitorios' },
     precios: {
       h: 'Precios desde', aria: 'Precio desde, por proyecto',
-      cols: ['Proyecto', 'Precio desde', 'Entrega prevista', 'Barrio', 'Tipos'],
+      cols: ['Proyecto', 'Precio desde', 'Entrega prevista', 'Barrio', 'Tipos', 'Superficies', 'Desarrollador'],
       nota: 'Precio del departamento más económico de cada proyecto, a veces solo para pago al contado. La cochera se vende por separado en varios edificios. Consultanos los precios y la disponibilidad del día.',
+      actualizado: 'Página actualizada el {hoy}. Superficies indicadas por los desarrolladores.',
+    },
+    elegir: {
+      h: '¿Qué proyecto elegir?',
+      items: [['El presupuesto más bajo:', '{barato}, desde {desde}.'], ['La entrega más cercana:', '{primero}, prevista para {fecha}.'], ['Más espacio:', '{grande}, hasta {m2} m².'], ['Pago en cuotas:', 'Kalypso Recoleta, 32 cuotas sin intereses.']],
+    },
+    que: {
+      h: '¿Qué significa comprar en pozo?',
+      p: ['Comprar en pozo es comprar un departamento antes de que termine su construcción. También se dice comprar en preventa o en planos. El nombre viene del pozo que se cava al empezar la obra.', 'Elegís tu departamento en los planos y muchas veces pagás en partes. A cambio, esperás la entrega y aceptás los riesgos de una obra.'],
     },
     pago: {
       h: '¿Cómo se paga?', intro: 'Cada desarrollador tiene sus condiciones. Dos ejemplos:',
       items: [['Kalypso Recoleta:', '10 % de entrega y 32 cuotas sin intereses durante la obra.'], ['Innova Recoleta:', 'un plan en tres partes, 20 %, 50 % y 30 %. Te enviamos el calendario detallado.']],
+      ejemploH: 'Un ejemplo de cálculo',
+      ejemplo: 'Para un departamento de USD 80.000, con 10 % de entrega y 32 cuotas sin intereses, pagás USD 8.000 y después USD 2.250 por mes. Es un ejemplo, no el precio de un departamento en particular.',
       fin: 'Tené en cuenta también los gastos de escritura. En una compra en pozo, los paga el comprador. Pedí un presupuesto al escribano antes de firmar.',
     },
     pasosH: 'Los pasos de la compra',
@@ -142,6 +183,16 @@ export const POZO: Record<Lang, TextoPozo> = {
       ['La espera.', 'No cobrás alquiler hasta que te entreguen el departamento y llegue un inquilino.'],
     ],
     riesgosFin: 'Antes de firmar, seguí nuestra <a href="{revisar}">lista de puntos a revisar</a>.',
+    documentosH: 'Los documentos que conviene pedir antes de firmar',
+    documentos: [
+      'El nombre y el RUC de la empresa que vende.',
+      'El título del terreno, con las hipotecas que pueda tener.',
+      'La aprobación de los planos por la municipalidad.',
+      'Los planos de tu departamento, con su piso, su número y su superficie.',
+      'La lista de materiales y de equipamiento incluido.',
+      'El calendario de pagos y qué pasa si hay atrasos.',
+      'El reglamento de copropiedad y la fecha prevista para la escritura.',
+    ],
     rentaH: '¿Cuánto puede rendir el alquiler?',
     renta: [
       'En nuestro estudio de noviembre de 2026, la rentabilidad bruta publicada va del <strong>6,2 % al 8,9 % anual</strong> según el barrio. El cálculo abarca 12 barrios de Asunción y los alquileres publicados en guaraníes.',
@@ -167,6 +218,8 @@ export const POZO: Record<Lang, TextoPozo> = {
       { q: '¿Conviene más comprar en pozo o terminado?', a: 'En pozo, muchas veces pagás en cuotas, pero tenés que esperar. Terminado, visitás el departamento real y podés alquilarlo antes.', link: { guia: 'terminado', label: 'Nuestra comparación' } },
       { q: '¿Cuándo se cobra el primer alquiler?', a: 'Después de la entrega, con los defectos corregidos y el inquilino instalado. Si preparás el alquiler antes de recibir las llaves, el plazo puede bajar a unas semanas.', link: { guia: 'alquiler', label: 'Cómo prepararte' } },
       { q: '¿Qué pasa si no puedo seguir pagando?', a: 'Depende del contrato y de lo que ya pagaste. Si ya pagaste más del 25 % del precio, el Código Civil protege en principio al comprador contra la anulación de la venta (artículo 782). Hacé revisar esta cláusula por un abogado antes de firmar.' },
+      { q: '¿Qué proyecto se entrega primero?', a: '{primero}, con entrega prevista para {fecha}. La fecha la da el desarrollador y puede cambiar.' },
+      { q: '¿Puedo vender mi departamento antes de la entrega?', a: 'Depende del contrato. Antes de firmar, preguntá si podés ceder tu boleto a otra persona y cuánto cuesta.' },
     ],
     ctaH: '¿Querés comparar estos proyectos?',
     cta: 'Contanos tu presupuesto y tu fecha: te enviamos los precios del día y los planes de pago.',
@@ -174,10 +227,10 @@ export const POZO: Record<Lang, TextoPozo> = {
     wa: 'Hola CALISTA, quiero comparar sus proyectos en pozo.',
   },
   en: {
-    titulo: 'Buy an off-plan apartment in Asunción',
+    titulo: 'Off-plan apartments in Asunción, Paraguay',
     intro: 'In Asunción, the off-plan apartments we sell start at {desde}. Depending on the development, you pay part when you sign and the rest during construction.',
     lead: 'CALISTA is a real estate agency with 11 years in Asunción, Paraguay. We sell developments by several developers. We help you compare them, check the contract, buy remotely and then rent out your apartment.',
-    seoTitulo: 'Buy off-plan in Asunción: prices, steps and risks',
+    seoTitulo: 'Off-plan apartments in Asunción, Paraguay: prices and steps',
     seoDesc: 'Off-plan apartments in Asunción, Paraguay: starting prices, payment during construction, steps, risks and common questions. English-speaking agency.',
     lista: 'The developments',
     sello: 'A development by El Solar',
@@ -186,12 +239,23 @@ export const POZO: Record<Lang, TextoPozo> = {
     tipos: { estudio1: 'Studio, 1 bedroom', estudio12: 'Studio, 1 and 2 bedrooms', uno2: '1 and 2 bedrooms' },
     precios: {
       h: 'Starting prices', aria: 'Starting price by development',
-      cols: ['Development', 'Starting price', 'Expected delivery', 'Neighborhood', 'Types'],
+      cols: ['Development', 'Starting price', 'Expected delivery', 'Neighborhood', 'Types', 'Sizes', 'Developer'],
       nota: 'Price of the cheapest apartment in each development, sometimes for cash payment only. Parking is sold separately in several buildings. Ask us for today’s prices and availability.',
+      actualizado: 'Page updated on {hoy}. Sizes given by the developers.',
+    },
+    elegir: {
+      h: 'Which development should you choose?',
+      items: [['The lowest budget:', '{barato}, from {desde}.'], ['The earliest delivery:', '{primero}, expected in {fecha}.'], ['The most space:', '{grande}, up to {m2} m².'], ['Monthly payments:', 'Kalypso Recoleta, 32 interest-free installments.']],
+    },
+    que: {
+      h: 'What does buying off-plan mean?',
+      p: ['Buying off-plan means buying an apartment before it is finished. In Paraguay, people say “comprar en pozo”. “Pozo” means hole, like the one dug when construction starts.', 'You choose your apartment on the plans and often pay in several parts. In return, you wait for delivery and accept the risks of a construction project.'],
     },
     pago: {
       h: 'How do payments work?', intro: 'Each developer sets its own terms. Two examples:',
-      items: [['Kalypso Recoleta:', '10% deposit, then 32 interest-free instalments during construction.'], ['Innova Recoleta:', 'a three-part plan: 20%, 50% and 30%. We send you the detailed schedule.']],
+      items: [['Kalypso Recoleta:', '10% deposit, then 32 interest-free installments during construction.'], ['Innova Recoleta:', 'a three-part plan: 20%, 50% and 30%. We send you the detailed schedule.']],
+      ejemploH: 'A worked example',
+      ejemplo: 'For an apartment at USD 80,000, with a 10% deposit and 32 interest-free installments, you pay USD 8,000 and then USD 2,250 a month. This is an example, not the price of a specific apartment.',
       fin: 'Allow for deed costs too. When you buy off-plan, the buyer pays them. Ask the notary for a quote before you sign.',
     },
     pasosH: 'The steps to buy',
@@ -213,6 +277,16 @@ export const POZO: Record<Lang, TextoPozo> = {
       ['The wait.', 'You receive no rent until the apartment is delivered and a tenant moves in.'],
     ],
     riesgosFin: 'Before you sign, follow our <a href="{revisar}">list of points to check</a>.',
+    documentosH: 'Documents to ask for before you sign',
+    documentos: [
+      'The name and tax number (RUC) of the company that is selling.',
+      'The title to the land, with any mortgages on it.',
+      'The city’s approval of the building plans.',
+      'The plans of your apartment, with its floor, number and size.',
+      'The list of materials and equipment included.',
+      'The payment schedule and what happens if there are delays.',
+      'The building’s co-ownership rules and the expected date of the title deed.',
+    ],
     rentaH: 'How much can renting it out bring in?',
     renta: [
       'In our November 2026 study, the advertised gross yield ranges from <strong>6.2% to 8.9% a year</strong> depending on the neighborhood. It covers 12 neighborhoods in Asunción and rents advertised in guaraníes.',
@@ -238,6 +312,8 @@ export const POZO: Record<Lang, TextoPozo> = {
       { q: 'Is it better to buy off-plan or completed?', a: 'Off-plan, you can often spread the payments, but you have to wait. Completed, you visit the real apartment and can rent it out sooner.', link: { guia: 'terminado', label: 'Our comparison' } },
       { q: 'When will I receive the first rent?', a: 'After delivery, once the defects are fixed and the tenant has moved in. If you prepare the rental before you get the keys, this can take just a few weeks.', link: { guia: 'alquiler', label: 'How to prepare' } },
       { q: 'What happens if I can no longer pay?', a: 'It depends on the contract and on what you have already paid. Once you have paid more than 25% of the price, the Paraguayan Civil Code in principle protects the buyer against cancellation of the sale (article 782). Have a lawyer review this clause before you sign.' },
+      { q: 'Which development will be delivered first?', a: '{primero}, with delivery expected in {fecha}. The developer sets this date and it may change.' },
+      { q: 'Can I sell my apartment before delivery?', a: 'It depends on the contract. Before you sign, ask whether you can transfer your purchase agreement to someone else, and at what cost.' },
     ],
     ctaH: 'Want to compare these developments?',
     cta: 'Tell us your budget and your timing: we send you today’s prices and the payment plans.',
@@ -245,10 +321,10 @@ export const POZO: Record<Lang, TextoPozo> = {
     wa: 'Hello CALISTA, I would like to compare your off-plan developments.',
   },
   pt: {
-    titulo: 'Comprar um apartamento na planta em Assunção',
+    titulo: 'Apartamentos na planta em Assunção, Paraguai',
     intro: 'Em Assunção, os apartamentos na planta que vendemos começam em {desde}. Conforme o empreendimento, você paga uma parte na assinatura e o restante durante a obra.',
     lead: 'A CALISTA é uma imobiliária com 11 anos em Assunção, no Paraguai. Vendemos empreendimentos de várias incorporadoras. Ajudamos você a compará-los, a verificar o contrato, a comprar à distância e depois a alugar o seu apartamento.',
-    seoTitulo: 'Comprar na planta em Assunção: preços, etapas e riscos',
+    seoTitulo: 'Apartamentos na planta em Assunção, Paraguai: preços e etapas',
     seoDesc: 'Apartamentos na planta em Assunção, Paraguai: preços iniciais, pagamento durante a obra, etapas, riscos e dúvidas frequentes. Atendimento em português.',
     lista: 'Os empreendimentos',
     sello: 'Um empreendimento da El Solar',
@@ -257,12 +333,23 @@ export const POZO: Record<Lang, TextoPozo> = {
     tipos: { estudio1: 'Studio, 1 dormitório', estudio12: 'Studio, 1 e 2 dormitórios', uno2: '1 e 2 dormitórios' },
     precios: {
       h: 'Preços iniciais', aria: 'Preço inicial por empreendimento',
-      cols: ['Empreendimento', 'Preço inicial', 'Entrega prevista', 'Bairro', 'Tipos'],
+      cols: ['Empreendimento', 'Preço inicial', 'Entrega prevista', 'Bairro', 'Tipos', 'Áreas', 'Incorporadora'],
       nota: 'Preço do apartamento mais barato de cada empreendimento, às vezes só para pagamento à vista. A vaga de garagem é vendida separadamente em vários edifícios. Consulte os preços e a disponibilidade do dia.',
+      actualizado: 'Página atualizada em {hoy}. Áreas informadas pelas incorporadoras.',
+    },
+    elegir: {
+      h: 'Qual empreendimento escolher?',
+      items: [['O menor orçamento:', '{barato}, a partir de {desde}.'], ['A entrega mais próxima:', '{primero}, prevista para {fecha}.'], ['Mais espaço:', '{grande}, até {m2} m².'], ['Pagamento em parcelas:', 'Kalypso Recoleta, 32 parcelas sem juros.']],
+    },
+    que: {
+      h: 'O que significa comprar na planta?',
+      p: ['Comprar na planta é comprar um apartamento antes do fim da construção. No Paraguai, as pessoas dizem “comprar en pozo”. “Pozo” quer dizer poço, como o buraco aberto no início da obra.', 'Você escolhe o apartamento nas plantas e muitas vezes paga em partes. Em troca, espera a entrega e aceita os riscos de uma obra.'],
     },
     pago: {
       h: 'Como funciona o pagamento?', intro: 'Cada incorporadora tem suas condições. Dois exemplos:',
       items: [['Kalypso Recoleta:', '10% de entrada e 32 parcelas sem juros durante a obra.'], ['Innova Recoleta:', 'um plano em três partes, 20%, 50% e 30%. Enviamos o calendário detalhado.']],
+      ejemploH: 'Um exemplo de cálculo',
+      ejemplo: 'Para um apartamento de USD 80.000, com 10% de entrada e 32 parcelas sem juros, você paga USD 8.000 e depois USD 2.250 por mês. É um exemplo, não o preço de um apartamento específico.',
       fin: 'Considere também os custos de escritura. Na compra na planta, eles são pagos pelo comprador. Peça um orçamento ao tabelião antes de assinar.',
     },
     pasosH: 'As etapas da compra',
@@ -284,6 +371,16 @@ export const POZO: Record<Lang, TextoPozo> = {
       ['A espera.', 'Você não recebe aluguel antes da entrega e da chegada de um inquilino.'],
     ],
     riesgosFin: 'Antes de assinar, siga a nossa <a href="{revisar}">lista de pontos a verificar</a>.',
+    documentosH: 'Os documentos que vale a pena pedir antes de assinar',
+    documentos: [
+      'O nome e o número fiscal (RUC) da empresa que vende.',
+      'O título do terreno, com as hipotecas que possa ter.',
+      'A aprovação das plantas pela prefeitura.',
+      'As plantas do seu apartamento, com o andar, o número e a área.',
+      'A lista de materiais e equipamentos incluídos.',
+      'O calendário de pagamentos e o que acontece em caso de atraso.',
+      'O regulamento do condomínio e a data prevista para a escritura.',
+    ],
     rentaH: 'Quanto o aluguel pode render?',
     renta: [
       'No nosso estudo de novembro de 2026, a rentabilidade bruta anunciada vai de <strong>6,2% a 8,9% ao ano</strong>, conforme o bairro. O cálculo cobre 12 bairros de Assunção e os aluguéis anunciados em guaranis.',
@@ -309,6 +406,8 @@ export const POZO: Record<Lang, TextoPozo> = {
       { q: 'É melhor comprar na planta ou pronto?', a: 'Na planta, muitas vezes você parcela o pagamento, mas precisa esperar. Pronto, você visita o apartamento real e pode alugá-lo antes.', link: { guia: 'terminado', label: 'Nossa comparação' } },
       { q: 'Quando se recebe o primeiro aluguel?', a: 'Depois da entrega, com os defeitos corrigidos e o inquilino instalado. Se você preparar o aluguel antes de receber as chaves, o prazo pode cair para algumas semanas.', link: { guia: 'alquiler', label: 'Como se preparar' } },
       { q: 'O que acontece se eu não puder mais pagar?', a: 'Depende do contrato e do que você já pagou. Acima de 25% do preço pago, o Código Civil paraguaio protege, em princípio, o comprador contra o cancelamento da venda (artigo 782). Peça a um advogado que revise esta cláusula antes de assinar.' },
+      { q: 'Qual empreendimento será entregue primeiro?', a: '{primero}, com entrega prevista para {fecha}. A data é informada pela incorporadora e pode mudar.' },
+      { q: 'Posso vender meu apartamento antes da entrega?', a: 'Depende do contrato. Antes de assinar, pergunte se você pode ceder seu contrato a outra pessoa e quanto custa.' },
     ],
     ctaH: 'Quer comparar estes empreendimentos?',
     cta: 'Conte-nos o seu orçamento e o prazo: enviamos os preços do dia e os planos de pagamento.',

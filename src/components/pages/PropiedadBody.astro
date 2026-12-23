@@ -23,6 +23,7 @@ import {
   estadoLabel,
 } from '../../lib/format';
 import { getLangFromUrl, useTranslations, localizePath } from '../../i18n/utils';
+import { POZO } from '../../i18n/pozo';
 
 interface Props {
   bien: CollectionEntry<'biens'>;
@@ -186,6 +187,8 @@ const articulos = (await guiasPublicadas())
   .sort((a, c) => temasOp.indexOf(a.entry.data.tema!) - temasOp.indexOf(c.entry.data.tema!))
   .slice(0, 3)
   .map((g) => ({ href: hrefGuia(g.entry, lang), titulo: localizar(g.entry.data, lang).titulo }));
+// Programme sur plan : le guide « Comprar en pozo » en premier
+if (d.desarrollo) articulos.splice(0, articulos.length, { href: localizePath('/desarrollos', lang) + '/', titulo: POZO[lg].seoTitulo }, ...articulos.slice(0, 2));
 // Bien déjà loué ou vendu : la page reste en ligne avec un bandeau (au lieu d'une erreur 404)
 const cerrado = d.estado === 'vendido' || d.estado === 'alquilado';
 const CERR = {
