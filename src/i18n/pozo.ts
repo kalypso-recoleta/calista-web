@@ -32,7 +32,7 @@ interface TextoPozo {
   pasosH: string; pasos: string[][];
   riesgosH: string; riesgos: string[][]; riesgosFin: string;
   rentaH: string; renta: string[];
-  razonesH: string; razones: string[][]; vinculo: string[]; opinion: { texto: string; origen: string; traducido: string }; video: string[];
+  razonesH: string; razones: string[][]; vinculo: string[]; video: string[];
   faqH: string; faq: { q: string; a: string; link?: { guia: Articulo; label: string } }[];
   ctaH: string; cta: string; ctaBtn: string; wa: string;
 }
@@ -113,7 +113,6 @@ export const POZO: Record<Lang, TextoPozo> = {
       ['Des avis vérifiables.', '5,0 sur 5 sur Google, avec 25 avis au 22 décembre 2026.'],
     ],
     vinculo: ['Nos liens avec Kalypso Recoleta.', 'Ce programme est construit par El Solar SRL, société fondée par Hélène Montourcy, qui dirige aussi CALISTA. Nous vous le disons pour que vous puissiez comparer librement avec les autres programmes.'],
-    opinion: { texto: "Super projet, le quartier change à toute allure et s'améliore a chaque projet. Un grand merci à toute l'équipe, très professionnelle et très compréhensive. J'ai hâte de vivre dans l'appartement que je viens de m'offrir", origen: 'Avis Google, Kalypso Recoleta', traducido: '' },
     video: ['En vidéo.', 'Le podcast Metria', ' parle de l’immobilier au Paraguay avec des spécialistes. Le premier épisode reçoit l’avocat Carlos Espínola. Metria et CALISTA font partie du même groupe.'],
     faqH: 'Questions fréquentes',
     faq: [
@@ -207,7 +206,6 @@ export const POZO: Record<Lang, TextoPozo> = {
       ['Reseñas verificables.', '5,0 sobre 5 en Google, con 25 reseñas al 22 de diciembre de 2026.'],
     ],
     vinculo: ['Nuestro vínculo con Kalypso Recoleta.', 'Este proyecto lo construye El Solar SRL, empresa fundada por Hélène Montourcy, que también dirige CALISTA. Te lo decimos para que puedas compararlo libremente con los demás proyectos.'],
-    opinion: { texto: "Súper proyecto, el barrio cambia a toda velocidad y mejora con cada proyecto. Muchas gracias a todo el equipo, muy profesional y muy comprensivo. Tengo muchas ganas de vivir en el departamento que me acabo de regalar", origen: 'Reseña de Google, Kalypso Recoleta', traducido: 'Traducido del francés' },
     video: ['En video.', 'El podcast Metria', ' habla del mercado inmobiliario de Paraguay con especialistas. El primer episodio recibe al abogado Carlos Espínola. Metria y CALISTA son parte del mismo grupo.'],
     faqH: 'Preguntas frecuentes',
     faq: [
@@ -301,7 +299,6 @@ export const POZO: Record<Lang, TextoPozo> = {
       ['Reviews you can check.', '5.0 out of 5 on Google, with 25 reviews as of December 22, 2026.'],
     ],
     vinculo: ['Our link with Kalypso Recoleta.', 'This development is built by El Solar SRL, a company founded by Hélène Montourcy, who also runs CALISTA. We tell you so that you can compare it freely with the other developments.'],
-    opinion: { texto: "Great project, the neighborhood is changing at full speed and gets better with every project. A big thank you to the whole team, very professional and very understanding. I can’t wait to live in the apartment I have just treated myself to", origen: 'Google review, Kalypso Recoleta', traducido: 'Translated from French' },
     video: ['On video.', 'The Metria podcast', ' covers real estate in Paraguay with specialists. The guest of the first episode is lawyer Carlos Espínola. Metria and CALISTA belong to the same group.'],
     faqH: 'Frequently asked questions',
     faq: [
@@ -395,7 +392,6 @@ export const POZO: Record<Lang, TextoPozo> = {
       ['Avaliações verificáveis.', '5,0 de 5 no Google, com 25 avaliações em 22 de dezembro de 2026.'],
     ],
     vinculo: ['Nossa ligação com o Kalypso Recoleta.', 'Este empreendimento é construído pela El Solar SRL, empresa fundada por Hélène Montourcy, que também dirige a CALISTA. Informamos isso para que você possa compará-lo livremente com os outros empreendimentos.'],
-    opinion: { texto: "Ótimo projeto, o bairro muda a toda velocidade e melhora a cada projeto. Meu agradecimento a toda a equipe, muito profissional e muito compreensiva. Mal posso esperar para morar no apartamento que acabei de me dar de presente", origen: 'Avaliação do Google, Kalypso Recoleta', traducido: 'Traduzido do francês' },
     video: ['Em vídeo.', 'O podcast Metria', ' fala do mercado imobiliário do Paraguai com especialistas. O primeiro episódio recebe o advogado Carlos Espínola. A Metria e a CALISTA fazem parte do mesmo grupo.'],
     faqH: 'Perguntas frequentes',
     faq: [

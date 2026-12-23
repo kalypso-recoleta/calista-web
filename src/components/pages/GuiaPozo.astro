@@ -54,9 +54,6 @@ const filas = [
   { href: localizePath('/desarrollos/kalypso-recoleta', lang) + '/', nombre: 'Kalypso Recoleta', celdas: [x.consultar, entrega('05/2029'), 'Recoleta', ...tipoYm2('Kalypso Recoleta'), 'El Solar SRL'] },
 ];
 
-// Avis Google laissé sur la fiche du programme (nom et texte tels que publiés sur Google)
-const FICHA_KALYPSO = 'https://www.google.com/maps/search/?api=1&query=Kalypso%20Recoleta&query_place_id=ChIJC_X2EwCpXZQRn6U6A6xZZ6g';
-
 // Repères calculés : programme le moins cher, première livraison, plus grande surface
 const nombre = (b: CollectionEntry<'biens'>) => b.data.proyecto ?? b.data.titulo;
 const plazo = (e?: string) => { const m = e?.match(/(\d{2})\/(\d{4})$/); return m ? +m[2] * 12 + +m[1] : Infinity; };
@@ -167,20 +164,6 @@ const ld = [{
       <h2>{x.razonesH}</h2>
       <ul>{x.razones.map(([h, p]) => <li><strong>{h}</strong> {p}</li>)}</ul>
       <p><strong>{x.vinculo[0]}</strong> {x.vinculo[1]}</p>
-      <figure class="testi">
-        <div class="estrellas" role="img" aria-label="5 / 5">
-          {Array.from({ length: 5 }).map(() => (
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
-              <path d="M12 2l2.9 6.3 6.9.7-5.1 4.6 1.4 6.7L12 17.8 5.9 20.3l1.4-6.7L2.2 9l6.9-.7z" />
-            </svg>
-          ))}
-        </div>
-        <blockquote>{x.opinion.texto}</blockquote>
-        <figcaption>
-          <span class="nombre">Ab Ab</span>
-          <span class="contexto"><a href={FICHA_KALYPSO} target="_blank" rel="noopener">{x.opinion.origen}</a>{x.opinion.traducido && ` · ${x.opinion.traducido}`}</span>
-        </figcaption>
-      </figure>
       <p><strong>{x.video[0]}</strong> <a href={site.podcastCanal}>{x.video[1]}</a>{x.video[2]}</p>
     </div>
 
@@ -222,15 +205,6 @@ const ld = [{
   .etapas li::before { content: counter(e); font-family: var(--display); font-size: 1.9rem; font-weight: 600; line-height: 1; color: var(--violet); }
   .etapas h3 { margin: 0.4rem 0 0.3rem; }
   .etapas p { margin: 0; color: var(--muted); font-size: 0.97rem; }
-  /* Même carte que les avis de l'accueil (Testimonios.astro) */
-  .testi { margin: 1.6rem 0; background: var(--surface); border: 1px solid var(--line); border-top: 2px solid var(--violet); border-radius: var(--radius); padding: 1.6rem; box-shadow: var(--shadow); display: flex; flex-direction: column; gap: 0.9rem; }
-  .estrellas { display: flex; gap: 2px; color: var(--gold); }
-  .testi blockquote { margin: 0; font-family: var(--display); font-size: 1.15rem; line-height: 1.5; color: var(--ink); font-weight: 400; }
-  .testi blockquote::before { content: '“'; color: var(--violet); }
-  .testi blockquote::after { content: '”'; color: var(--violet); }
-  .testi figcaption { display: flex; flex-direction: column; padding-top: 0.5rem; border-top: 1px solid var(--line); }
-  .nombre { font-weight: 700; font-size: 0.95rem; }
-  .contexto { font-size: 0.83rem; color: var(--muted); }
   .faq { margin-top: 1.2rem; display: grid; gap: 0.8rem; }
   details { background: #fff; border: 1px solid var(--line); border-left: 4px solid var(--violet); border-radius: var(--radius); box-shadow: var(--shadow); }
   summary { cursor: pointer; list-style: none; padding: 1.1rem 3rem 1.1rem 1.3rem; font-weight: 700; position: relative; }
