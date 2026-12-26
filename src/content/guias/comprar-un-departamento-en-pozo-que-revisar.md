@@ -5,6 +5,7 @@ categoria: guia
 tema: comprar
 borrador: false
 fecha: 2026-10-07
+actualizado: 2026-12-26
 portada_foto: /uploads/Maquette Kalypso sur plans architecturaux.jpg
 portada_ia: true
 fr:
@@ -31,9 +32,9 @@ fr:
 
     Même signées, ces clauses n'ont aucune valeur.
 
-    **3. Ce que vous avez déjà payé est protégé**
+    **3. Ce que vous avez déjà payé : ce que protège la loi**
 
-    Lorsque l'acheteur a déjà payé 25 % du prix en mensualités, le vendeur ne peut plus résoudre le contrat, quoi que dise une clause (Code civil paraguayen, art. 782).
+    Lorsque l'acheteur a déjà payé 25 % du prix en mensualités, le vendeur ne peut en principe plus résoudre le contrat (Code civil paraguayen, art. 782). Cette protection n'est pas absolue : l'avocat Federico Silva cite un arrêt de la Cour suprême de 2008 qui a admis la résolution dans un cas où le contrat la prévoyait en cas d'impayé. Faites relire par un avocat ce que dit le vôtre en cas de retard de paiement.
 
     **4. La garantie de dix ans**
 
@@ -81,6 +82,7 @@ fr:
     ## Pour aller plus loin
 
     - [Acheter sur plan ou déjà livré à Asunción : quel choix pour vous ?](/fr/blog/comprar-en-pozo-o-un-departamento-terminado-en-asuncion-que-opcion-es-para-vos/)
+    - [Appartement sur plan à Asunción : quand toucher le premier loyer ?](/fr/blog/appartement-sur-plan-a-asuncion-quand-toucher-le-premier-loyer/)
     - [Appartements sur plan à Asunción : prix, étapes et risques](/fr/desarrollos/)
     - [Kalypso Recoleta : appartements sur plan](/fr/desarrollos/kalypso-recoleta/)
     - [Acheter un bien immobilier au Paraguay : du contrat préliminaire à l’acte notarié](/fr/blog/comprar-un-inmueble-en-paraguay-paso-a-paso/)
@@ -89,6 +91,7 @@ fr:
 
     - [Code civil (loi n° 1183/85), livre III](https://www.bacn.gov.py/leyes-paraguayas/522/ley-n-1183-codigo-civil-iii-parte-libro-tercero-br), articles 700 à 702, 782 et 860 — Biblioteca y Archivo Central del Congreso Nacional. L’article 2147 (règlement de copropriété) figure au livre IV du Code civil.
     - Loi n° 1334/98 de défense du consommateur et de l’usager, articles 4, 10, 14 et 28.
+    - Federico Silva (Ehreke Business Attorney), [analyse de l’article 782 et de l’arrêt de 2008](https://infonegocios.com.py/infolegal/se-puede-resolver-un-contrato-de-compraventa-de-inmueble-despues-de-pagar-el-25), InfoNegocios, 5 avril 2024 (en espagnol).
 en:
   titulo: 'Buying an off-plan apartment: what to check before you sign'
   slug: buying-an-off-plan-apartment-what-to-check-before-you-sign
@@ -112,9 +115,9 @@ en:
 
     Even if signed, these clauses have no legal effect.
 
-    **3. What you have already paid is protected**
+    **3. What you have already paid: what the law protects**
 
-    Once the buyer has paid 25% of the price in installments, the seller can no longer terminate the contract, whatever a clause may say (Paraguayan Civil Code, art. 782).
+    Once the buyer has paid 25% of the price in installments, the seller can in principle no longer terminate the contract (Paraguayan Civil Code, art. 782). This protection is not absolute: lawyer Federico Silva cites a 2008 Supreme Court ruling that accepted termination in a case where the contract provided for it in the event of non-payment. Have a lawyer review what yours says about late payments.
 
     **4. The ten-year guarantee**
 
@@ -162,6 +165,7 @@ en:
     ## Further reading
 
     - [Buying off-plan or a completed apartment in Asunción: which is right for you?](/en/blog/comprar-en-pozo-o-un-departamento-terminado-en-asuncion-que-opcion-es-para-vos/)
+    - [Off-plan apartment in Asunción: when will I receive my first rent?](/en/blog/off-plan-apartment-in-asuncion-when-will-i-receive-my-first-rent/)
     - [Off-plan apartments in Asunción: prices, steps and risks](/en/desarrollos/)
     - [Kalypso Recoleta: off-plan apartments](/en/desarrollos/kalypso-recoleta/)
     - [Buying Property in Paraguay: From the Preliminary Agreement to the Notarial Deed](/en/blog/comprar-un-inmueble-en-paraguay-paso-a-paso/)
@@ -170,6 +174,7 @@ en:
 
     - [Civil Code (Law No. 1183/85), Book III](https://www.bacn.gov.py/leyes-paraguayas/522/ley-n-1183-codigo-civil-iii-parte-libro-tercero-br), articles 700 to 702, 782 and 860 — Biblioteca y Archivo Central del Congreso Nacional. Article 2147 (building rules) is in Book IV of the Civil Code.
     - Law No. 1334/98 on Consumer and User Protection, articles 4, 10, 14 and 28.
+    - Federico Silva (Ehreke Business Attorney), [analysis of article 782 and the 2008 ruling](https://infonegocios.com.py/infolegal/se-puede-resolver-un-contrato-de-compraventa-de-inmueble-despues-de-pagar-el-25), InfoNegocios, 5 April 2024 (in Spanish).
 pt:
   titulo: 'Comprar um apartamento na planta: o que verificar antes de assinar'
   slug: comprar-um-apartamento-na-planta-o-que-verificar-antes-de-assinar
@@ -194,9 +199,9 @@ pt:
 
     Mesmo que estejam assinadas, não têm valor.
 
-    ## 3. O que você já pagou está protegido
+    ## 3. O que você já pagou: o que a lei protege
 
-    Quando o comprador já pagou **25 % do preço** em parcelas, o vendedor não pode mais resolver o contrato, diga o que disser uma cláusula (Código Civil, art. 782).
+    Quando o comprador já pagou **25 % do preço** em parcelas, o vendedor, em princípio, não pode mais resolver o contrato (Código Civil, art. 782). Essa proteção não é absoluta: o advogado Federico Silva cita uma decisão da Corte Suprema de 2008 que admitiu a resolução em um caso em que o contrato a previa por falta de pagamento. Peça a um advogado que revise o que o seu diz sobre atrasos no pagamento.
 
     ## 4. A garantia de dez anos
 
@@ -244,6 +249,7 @@ pt:
     ## Para saber mais
 
     - [Comprar na planta ou um apartamento pronto em Assunção: qual opção é para você?](/pt/blog/comprar-en-pozo-o-un-departamento-terminado-en-asuncion-que-opcion-es-para-vos/)
+    - [Comprei um apartamento na planta: quando vou receber o primeiro aluguel?](/pt/blog/comprei-um-apartamento-na-planta-em-assuncao-quando-vou-receber-o-primeiro-aluguel/)
     - [Apartamentos na planta em Assunção: preços, etapas e riscos](/pt/desarrollos/)
     - [Kalypso Recoleta: apartamentos na planta](/pt/desarrollos/kalypso-recoleta/)
     - [Comprar um imóvel no Paraguai: do boleto à escritura](/pt/blog/comprar-un-inmueble-en-paraguay-paso-a-paso/)
@@ -252,6 +258,7 @@ pt:
 
     - [Código Civil (Lei n.º 1183/85), livro III](https://www.bacn.gov.py/leyes-paraguayas/522/ley-n-1183-codigo-civil-iii-parte-libro-tercero-br), artigos 700 a 702, 782 e 860 — Biblioteca y Archivo Central del Congreso Nacional. O artigo 2147 (regulamento de condomínio) está no livro IV do Código Civil.
     - Lei n.º 1334/98 de Defesa do Consumidor e do Usuário, artigos 4, 10, 14 e 28.
+    - Federico Silva (Ehreke Business Attorney), [análise do artigo 782 e da decisão de 2008](https://infonegocios.com.py/infolegal/se-puede-resolver-un-contrato-de-compraventa-de-inmueble-despues-de-pagar-el-25), InfoNegocios, 5 de abril de 2024 (em espanhol).
 ---
 
 Comprar en pozo permite pagar en cuotas durante la obra y elegir tu unidad entre las primeras. A cambio, firmás un contrato sobre algo que todavía no existe. Estos son los puntos que conviene revisar.
@@ -272,9 +279,9 @@ Según el artículo 28 de la Ley 1334/98, son nulas, entre otras, las cláusulas
 
 Aunque estén firmadas, no tienen valor.
 
-## 3. Lo que ya pagaste está protegido
+## 3. Lo que ya pagaste: qué protege la ley
 
-Cuando el comprador ya pagó el **25 % del precio** en cuotas, el vendedor ya no puede resolver el contrato, diga lo que diga una cláusula (Código Civil, art. 782).
+Cuando el comprador ya pagó el **25 % del precio** en cuotas, el vendedor, en principio, ya no puede resolver el contrato (Código Civil, art. 782). Esta protección no es absoluta: el abogado Federico Silva cita un fallo de la Corte Suprema de 2008 que admitió la resolución en un caso en que el contrato la preveía por falta de pago. Hacé revisar por un abogado qué dice el tuyo sobre los atrasos en las cuotas.
 
 ## 4. La garantía de diez años
 
@@ -322,6 +329,7 @@ Conocé Kalypso Recoleta, las unidades disponibles y las formas de pag
 ## Para ir más lejos
 
 - [Comprar en pozo o un departamento terminado en Asunción: ¿qué opción es para vos?](/blog/comprar-en-pozo-o-un-departamento-terminado-en-asuncion-que-opcion-es-para-vos/)
+- [Compré un departamento en pozo: ¿cuándo voy a cobrar el primer alquiler?](/blog/compre-un-departamento-en-pozo-cuando-voy-a-cobrar-el-primer-alquiler/)
 - [Departamentos en pozo en Asunción: precios, pasos y riesgos](/desarrollos/)
 - [Kalypso Recoleta: departamentos en pozo](/desarrollos/kalypso-recoleta/)
 - [Comprar un inmueble en Paraguay: del boleto a la escritura](/blog/comprar-un-inmueble-en-paraguay-paso-a-paso/)
@@ -330,3 +338,4 @@ Conocé Kalypso Recoleta, las unidades disponibles y las formas de pag
 
 - [Código Civil (Ley N.º 1183/85), libro III](https://www.bacn.gov.py/leyes-paraguayas/522/ley-n-1183-codigo-civil-iii-parte-libro-tercero-br), arts. 700 a 702, 782 y 860 — Biblioteca y Archivo Central del Congreso Nacional. El art. 2147 (reglamento de copropiedad) figura en el libro IV del Código Civil.
 - Ley N.º 1334/98 de Defensa del Consumidor y del Usuario, arts. 4, 10, 14 y 28.
+- Federico Silva (Ehreke Business Attorney), [análisis del artículo 782 y del fallo de 2008](https://infonegocios.com.py/infolegal/se-puede-resolver-un-contrato-de-compraventa-de-inmueble-despues-de-pagar-el-25), InfoNegocios, 5 de abril de 2024.

@@ -91,11 +91,13 @@ fr:
 
     Vérifiez aussi les titres et la possibilité de signer l’_escritura_, l’état du logement et des parties communes, les charges de copropriété et les éventuelles sommes restant dues. Une visite attentive et un contrôle documentaire sont complémentaires.
 
-    Pour approfondir les clauses du contrat et les précautions à prendre, consultez notre guide : _Acheter un appartement sur plan : ce qu’il faut vérifier avant de signer_.
+    Pour approfondir les clauses du contrat et les précautions à prendre, consultez notre guide : [Acheter un appartement sur plan : ce qu’il faut vérifier avant de signer](/fr/blog/acheter-un-appartement-sur-plan-ce-qu-il-faut-verifier-avant-de-signer/).
 
     ## Kalypso Recoleta : une option sur plan à Asunción
 
     À l’angle de **Cruz del Chaco et Alfredo Seiferheld**, Kalypso Recoleta propose un paiement avec **10 % d’apport, puis le solde en 32 mensualités sans intérêts pendant le chantier**. La livraison est **prévue pour mai 2029**. www.kalypso.com.py
+
+    Par transparence : ce programme est construit par El Solar SRL, société fondée par Hélène Montourcy, qui dirige aussi CALISTA.
 
     **Vous souhaitez étudier cette option ? Contactez CALISTA Inmobiliaria pour recevoir les plans, les prix et les disponibilités, ainsi que les conditions détaillées du programme.**
 
@@ -104,6 +106,7 @@ fr:
     - [Appartements sur plan à Asunción : prix, étapes et risques](/fr/desarrollos/)
     - [Kalypso Recoleta : appartements sur plan](/fr/desarrollos/kalypso-recoleta/)
     - [Acheter un appartement sur plan : ce qu'il faut vérifier avant de signer](/fr/blog/comprar-un-departamento-en-pozo-que-revisar/)
+    - [Appartement sur plan à Asunción : quand toucher le premier loyer ?](/fr/blog/appartement-sur-plan-a-asuncion-quand-toucher-le-premier-loyer/)
     - [Biens à vendre](/fr/comprar/)
 en:
   titulo: 'Buying off-plan or a completed apartment in Asunción: which is right for you?'
@@ -188,11 +191,13 @@ en:
 
     Also check the title documents and whether the title deed can be executed, the condition of the apartment and shared areas, building charges and any outstanding amounts. A thorough inspection and a document review complement each other.
 
-    For more on contractual clauses and precautions, read our guide: _Buying an apartment off-plan: what to check before signing_.
+    For more on contractual clauses and precautions, read our guide: [Buying an off-plan apartment: what to check before you sign](/en/blog/buying-an-off-plan-apartment-what-to-check-before-you-sign/).
 
     ## Kalypso Recoleta: an off-plan option in Asunción
 
     At the corner of **Cruz del Chaco and Alfredo Seiferheld**, Kalypso Recoleta offers payment terms of **10% upfront, followed by the balance in 32 interest-free monthly instalments during construction**. Handover is **scheduled for May 2029**. www.kalypso.com.py
+
+    For transparency: this development is built by El Solar SRL, a company founded by Hélène Montourcy, who also runs CALISTA.
 
     **Interested in exploring this option? Contact CALISTA Inmobiliaria for floor plans, prices and availability, along with the development’s detailed terms.**
 
@@ -201,6 +206,7 @@ en:
     - [Off-plan apartments in Asunción: prices, steps and risks](/en/desarrollos/)
     - [Kalypso Recoleta: off-plan apartments](/en/desarrollos/kalypso-recoleta/)
     - [Buying an off-plan apartment: what to check before you sign](/en/blog/comprar-un-departamento-en-pozo-que-revisar/)
+    - [Off-plan apartment in Asunción: when will I receive my first rent?](/en/blog/off-plan-apartment-in-asuncion-when-will-i-receive-my-first-rent/)
     - [Properties for sale](/en/comprar/)
 pt:
   titulo: 'Comprar na planta ou um apartamento pronto em Assunção: qual opção é para você?'
@@ -285,11 +291,13 @@ pt:
 
     Verifique também os títulos e a possibilidade de lavrar a escritura, o estado do apartamento e das áreas comuns, as expensas e as possíveis dívidas pendentes. Uma visita detalhada e uma revisão documental se complementam.
 
-    Para se aprofundar nas cláusulas do contrato e nas precauções necessárias, consulte nosso guia: _Comprar um apartamento na planta: o que verificar antes de assinar_.
+    Para se aprofundar nas cláusulas do contrato e nas precauções necessárias, consulte nosso guia: [Comprar um apartamento na planta: o que verificar antes de assinar](/pt/blog/comprar-um-apartamento-na-planta-o-que-verificar-antes-de-assinar/).
 
     ## Kalypso Recoleta: uma opção na planta em Assunção
 
     Na esquina da **Cruz del Chaco com a Alfredo Seiferheld**, o Kalypso Recoleta oferece uma forma de pagamento com **10 % de entrada e o saldo em 32 parcelas mensais sem juros durante a obra**. A entrega está **prevista para maio de 2029**. www.kalypso.com.py
+
+    Por transparência: este projeto é construído pela El Solar SRL, empresa fundada por Hélène Montourcy, que também dirige a CALISTA.
 
     **Quer avaliar esta opção? Entre em contato com a CALISTA Inmobiliaria para receber as plantas, os preços e a disponibilidade, junto com as condições detalhadas do projeto.**
 
@@ -298,6 +306,7 @@ pt:
     - [Apartamentos na planta em Assunção: preços, etapas e riscos](/pt/desarrollos/)
     - [Kalypso Recoleta: apartamentos na planta](/pt/desarrollos/kalypso-recoleta/)
     - [Comprar um apartamento na planta: o que verificar antes de assinar](/pt/blog/comprar-un-departamento-en-pozo-que-revisar/)
+    - [Comprei um apartamento na planta: quando vou receber o primeiro aluguel?](/pt/blog/comprei-um-apartamento-na-planta-em-assuncao-quando-vou-receber-o-primeiro-aluguel/)
     - [Imóveis à venda](/pt/comprar/)
 ---
 
@@ -378,11 +387,13 @@ En ambos casos, compará **el costo total**, incluidos los gastos de compra, la
 
 Verificá también los títulos y la posibilidad de escriturar, el estado del departamento y de las áreas comunes, las expensas y las posibles deudas pendientes. Una visita detallada y una revisión documental se complementan.
 
-Para profundizar en las cláusulas del contrato y las precauciones necesarias, consultá nuestra guía: _Comprar un departamento en pozo: qué verificar antes de firmar_.
+Para profundizar en las cláusulas del contrato y las precauciones necesarias, consultá nuestra guía: [Comprar un departamento en pozo: qué revisar antes de firmar](/blog/comprar-un-departamento-en-pozo-que-revisar/).
 
 ## Kalypso Recoleta: una opción en pozo en Asunción
 
 En la esquina de **Cruz del Chaco y Alfredo Seiferheld**, Kalypso Recoleta ofrece una forma de pago con **10 % de entrega inicial y el saldo en 32 cuotas mensuales sin intereses durante la obra**. La entrega está **prevista para mayo de 2029**. www.kalypso.com.py
+
+Por transparencia: este proyecto lo construye El Solar SRL, empresa fundada por Hélène Montourcy, que también dirige CALISTA.
 
 **¿Querés evaluar esta opción? Contactá a CALISTA Inmobiliaria para recibir los planos, los precios y la disponibilidad, junto con las condiciones detalladas del proyecto.**
 
@@ -391,4 +402,5 @@ En la esquina de **Cruz del Chaco y Alfredo Seiferheld**, Kalypso Recoleta ofre
 - [Departamentos en pozo en Asunción: precios, pasos y riesgos](/desarrollos/)
 - [Kalypso Recoleta: departamentos en pozo](/desarrollos/kalypso-recoleta/)
 - [Comprar un departamento en pozo: qué revisar antes de firmar](/blog/comprar-un-departamento-en-pozo-que-revisar/)
+- [Compré un departamento en pozo: ¿cuándo voy a cobrar el primer alquiler?](/blog/compre-un-departamento-en-pozo-cuando-voy-a-cobrar-el-primer-alquiler/)
 - [Departamentos y casas en venta](/comprar/)

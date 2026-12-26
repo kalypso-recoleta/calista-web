@@ -54,7 +54,7 @@ fr:
 
     ## Avant la livraison, posez ces questions au promoteur
 
-    Demandez-lui ce qui sera installé à la livraison, quand vous pourrez accéder à l’appartement pour prendre les mesures, si les visites sont possibles avant la remise des clés et comment seront traités les défauts constatés à la réception. Ces réponses vous aideront à prévoir le budget et le calendrier jusqu’au premier loyer. Si vous n’avez pas encore signé, lisez aussi [Acheter un appartement sur plan : ce qu’il faut vérifier avant de signer](/fr/blog/acheter-un-appartement-sur-plan-ce-qu-il-faut-verifier-avant-de-signer/).
+    Demandez-lui ce qui sera installé à la livraison, quand vous pourrez accéder à l’appartement pour prendre les mesures, si les visites sont possibles avant la remise des clés et comment seront traités les défauts constatés à la réception. Ces réponses vous aideront à prévoir le budget et le calendrier jusqu’au premier loyer. Si vous n’avez pas encore signé, lisez aussi [Acheter un appartement sur plan : ce qu’il faut vérifier avant de signer](/fr/blog/acheter-un-appartement-sur-plan-ce-qu-il-faut-verifier-avant-de-signer/) et [Acheter sur plan ou déjà livré à Asunción : quel choix pour vous ?](/fr/blog/acheter-sur-plan-ou-deja-livre-a-asuncion-quel-choix-pour-vous/)
 
     ## Comment CALISTA vous accompagne
 
@@ -111,7 +111,7 @@ en:
 
     ## Before handover, ask the developer these questions
 
-    Ask what will be installed at handover, when you will be able to access the apartment to take measurements, whether viewings are possible before you get the keys, and how defects found at the inspection will be handled. The answers will help you plan the budget and the timeline up to the first rent payment. If you have not signed yet, also read [Buying an off-plan apartment: what to check before you sign](/en/blog/buying-an-off-plan-apartment-what-to-check-before-you-sign/).
+    Ask what will be installed at handover, when you will be able to access the apartment to take measurements, whether viewings are possible before you get the keys, and how defects found at the inspection will be handled. The answers will help you plan the budget and the timeline up to the first rent payment. If you have not signed yet, also read [Buying an off-plan apartment: what to check before you sign](/en/blog/buying-an-off-plan-apartment-what-to-check-before-you-sign/) and [Buying off-plan or a completed apartment in Asunción: which is right for you?](/en/blog/buying-off-plan-or-a-completed-apartment-in-asuncion-which-is-right-for-you/)
 
     ## How CALISTA can help
 
@@ -168,7 +168,7 @@ pt:
 
     ## Antes da entrega, faça estas perguntas à incorporadora
 
-    Pergunte o que estará instalado na entrega, quando você poderá acessar o apartamento para tirar medidas, se é possível fazer visitas antes da entrega das chaves e como serão tratados os defeitos encontrados na vistoria. Essas respostas vão ajudar você a prever o orçamento e o calendário até o primeiro aluguel. Se ainda não assinou, leia também [Comprar um apartamento na planta: o que verificar antes de assinar](/pt/blog/comprar-um-apartamento-na-planta-o-que-verificar-antes-de-assinar/).
+    Pergunte o que estará instalado na entrega, quando você poderá acessar o apartamento para tirar medidas, se é possível fazer visitas antes da entrega das chaves e como serão tratados os defeitos encontrados na vistoria. Essas respostas vão ajudar você a prever o orçamento e o calendário até o primeiro aluguel. Se ainda não assinou, leia também [Comprar um apartamento na planta: o que verificar antes de assinar](/pt/blog/comprar-um-apartamento-na-planta-o-que-verificar-antes-de-assinar/) e [Comprar na planta ou um apartamento pronto em Assunção: qual opção é para você?](/pt/blog/comprar-na-planta-ou-um-apartamento-pronto-em-assuncao-qual-opcao-e-para-voce/)
 
     ## Como a CALISTA acompanha você
 
@@ -220,7 +220,7 @@ Para un departamento alquilado en Gs 4.500.000 por mes, dos meses sin inquilino 
 
 ## Antes de la entrega, hacele estas preguntas a la desarrolladora
 
-Preguntá qué va a estar instalado en la entrega, cuándo vas a poder entrar al departamento para tomar medidas, si se pueden hacer visitas antes de la entrega de llaves y cómo se van a tratar los defectos encontrados en la recepción. Estas respuestas te van a ayudar a prever el presupuesto y el calendario hasta el primer alquiler. Si todavía no firmaste, leé también [Comprar un departamento en pozo: qué revisar antes de firmar](/blog/comprar-un-departamento-en-pozo-que-revisar/).
+Preguntá qué va a estar instalado en la entrega, cuándo vas a poder entrar al departamento para tomar medidas, si se pueden hacer visitas antes de la entrega de llaves y cómo se van a tratar los defectos encontrados en la recepción. Estas respuestas te van a ayudar a prever el presupuesto y el calendario hasta el primer alquiler. Si todavía no firmaste, leé también [Comprar un departamento en pozo: qué revisar antes de firmar](/blog/comprar-un-departamento-en-pozo-que-revisar/) y [Comprar en pozo o un departamento terminado en Asunción: ¿qué opción es para vos?](/blog/comprar-en-pozo-o-un-departamento-terminado-en-asuncion-que-opcion-es-para-vos/)
 
 ## Cómo te acompaña CALISTA
 

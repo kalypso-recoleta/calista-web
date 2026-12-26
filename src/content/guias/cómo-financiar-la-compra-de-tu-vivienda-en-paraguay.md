@@ -87,7 +87,7 @@ fr:
     - Si l’acquéreur ne formalisait pas la garantie ou ne respectait pas certaines obligations fiscales, le taux prévu pour un prêt sans garantie réelle pouvait s’appliquer.
     - Avec des fonds AFD, le taux pouvait être ajusté selon les conditions du contrat.
 
-    Ces clauses concernent cette opération. **Toutes les banques ne proposent pas le même mécanisme ni les mêmes conditions.** Si vous achetez un logement en construction, faites-vous expliquer les garanties, les délais et les conséquences d’un retard avant de signer.
+    Ces clauses concernent cette opération. **Toutes les banques ne proposent pas le même mécanisme ni les mêmes conditions.** Si vous achetez un logement en construction, faites-vous expliquer les garanties, les délais et les conséquences d’un retard avant de signer. Notre guide [Acheter sur plan : ce qu’il faut vérifier avant de signer](/fr/blog/acheter-un-appartement-sur-plan-ce-qu-il-faut-verifier-avant-de-signer/) détaille les points du contrat.
 
     ## Que comparer entre banques ?
 
@@ -151,6 +151,7 @@ fr:
     ## Pour aller plus loin
 
     - [Biens à vendre](/fr/comprar/)
+    - [Appartements sur plan à Asunción : prix, étapes et risques](/fr/desarrollos/)
     - [Le crédit suffit-il pour acheter ? Notre regard sur le marché immobilier](/fr/blog/alcanza-el-credito-para-comprar-nuestra-lectura-del-mercado-inmobiliario/)
     - [Acheter un bien immobilier au Paraguay : du contrat préliminaire à l’acte notarié](/fr/blog/comprar-un-inmueble-en-paraguay-paso-a-paso/)
 
@@ -303,6 +304,7 @@ en:
     ## Further reading
 
     - [Properties for sale](/en/comprar/)
+    - [Buying an off-plan apartment: what to check before you sign](/en/blog/buying-an-off-plan-apartment-what-to-check-before-you-sign/)
     - [Is a mortgage enough to buy a home? Our perspective on the property market](/en/blog/alcanza-el-credito-para-comprar-nuestra-lectura-del-mercado-inmobiliario/)
     - [Buying Property in Paraguay: From the Preliminary Agreement to the Notarial Deed](/en/blog/comprar-un-inmueble-en-paraguay-paso-a-paso/)
 
@@ -455,6 +457,7 @@ pt:
     ## Para saber mais
 
     - [Imóveis à venda](/pt/comprar/)
+    - [Comprar um apartamento na planta: o que verificar antes de assinar](/pt/blog/comprar-um-apartamento-na-planta-o-que-verificar-antes-de-assinar/)
     - [O crédito é suficiente para comprar? Nossa leitura do mercado imobiliário](/pt/blog/alcanza-el-credito-para-comprar-nuestra-lectura-del-mercado-inmobiliario/)
     - [Comprar um imóvel no Paraguai: do boleto à escritura](/pt/blog/comprar-un-inmueble-en-paraguay-paso-a-paso/)
 
@@ -535,7 +538,7 @@ En esa operación concreta, el contrato establecía:
 - Si el comprador no formalizaba la garantía o incumplía determinadas obligaciones tributarias, podía aplicarse la tasa prevista para un préstamo sin garantía real.
 - Con fondos AFD, la tasa podía ajustarse según las condiciones previstas en el contrato.
 
-Estas cláusulas corresponden a esa operación. **No todos los bancos ofrecen el mismo mecanismo ni las mismas condiciones.** Si comprás en obra, pedí que te expliquen las garantías, los plazos y las consecuencias de un retraso antes de firmar.
+Estas cláusulas corresponden a esa operación. **No todos los bancos ofrecen el mismo mecanismo ni las mismas condiciones.** Si comprás en obra, pedí que te expliquen las garantías, los plazos y las consecuencias de un retraso antes de firmar. Nuestra guía [Comprar un departamento en pozo: qué revisar antes de firmar](/blog/comprar-un-departamento-en-pozo-que-revisar/) detalla los puntos del contrato.
 
 ## Qué comparar entre bancos
 
@@ -599,6 +602,7 @@ _Esta guía es informativa. No constituye asesoramiento financiero ni una recome
 ## Para ir más lejos
 
 - [Departamentos y casas en venta](/comprar/)
+- [Departamentos en pozo en Asunción: precios, pasos y riesgos](/desarrollos/)
 - [¿Alcanza el crédito para comprar? Nuestra lectura del mercado inmobiliario](/blog/alcanza-el-credito-para-comprar-nuestra-lectura-del-mercado-inmobiliario/)
 - [Comprar un inmueble en Paraguay: del boleto a la escritura](/blog/comprar-un-inmueble-en-paraguay-paso-a-paso/)
 
