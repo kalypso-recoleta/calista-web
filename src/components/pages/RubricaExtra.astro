@@ -3,6 +3,7 @@
  * Bas des pages « Comprar », « Departamentos en venta », « Alquilar » et « Terrenos » (4 langues) :
  * raccourcis, coûts, étapes, avis, questions et contact. Textes dans src/i18n/rubricas.ts.
  */
+import { idiomaDe } from '../../lib/idioma';
 import { getCollection, type CollectionEntry } from 'astro:content';
 import WhatsAppButton from '../WhatsAppButton.astro';
 import { whatsappLink } from '../../lib/whatsapp';
@@ -106,7 +107,7 @@ const ld = {
           {resenas.map((r) => (
             <figure>
               <div class="est" aria-label={`${r.data.estrellas} / 5`}>{'★'.repeat(r.data.estrellas)}</div>
-              <blockquote>{r.data.texto}</blockquote>
+              <blockquote lang={idiomaDe(r.data.texto)}>{r.data.texto}</blockquote>
               <figcaption>{r.data.nombre}</figcaption>
             </figure>
           ))}

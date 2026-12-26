@@ -1,4 +1,5 @@
 ---
+import { idiomaDe } from '../lib/idioma';
 import type { CollectionEntry } from 'astro:content';
 import { site } from '../lib/site';
 import { getLangFromUrl, useTranslations } from '../i18n/utils';
@@ -55,7 +56,7 @@ const textos = {
             </svg>
           ))}
         </div>
-        <blockquote>{r.data.texto}</blockquote>
+        <blockquote lang={idiomaDe(r.data.texto)}>{r.data.texto}</blockquote>
         <figcaption>
           <span class="nombre">{r.data.nombre}</span>
           {r.data.contexto && <span class="contexto">{r.data.contexto}</span>}

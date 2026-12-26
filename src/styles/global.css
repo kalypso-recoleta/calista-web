@@ -341,3 +341,37 @@ html.fx .hero-media.in img { scale: 1; }
 /* Chiffres animés : la valeur intermédiaire (data-n) couvre le vrai texte, qui reste intact dans la page */
 html.fx .sv[data-n] { position: relative; color: transparent; }
 html.fx .sv[data-n]::after { content: attr(data-n) / ''; position: absolute; inset: 0; color: var(--violet); }
+
+/* ============================================================
+   Textes justifiés (déc. 2026, demande d'Hélène) : paragraphes et
+   listes de tout le site, comme déjà dans les articles du blog.
+   Coupure des mots selon la langue de la page, pour éviter les grands
+   espaces. :where() garde une priorité nulle : le style propre d'un
+   composant l'emporte toujours. Restent tels quels : titres, boutons,
+   surtitres, blocs centrés.
+   ============================================================ */
+:where(main) :where(
+    p, dd, blockquote, .desc, .ref-desc, .d,
+    li:not(:has(h2, h3, h4, p, span, img, button, .btn, > a:only-child))
+  ):where(:not(
+    .eyebrow, .vermas, .cifras-nota,
+    :where(.cierre, .cierre-ex, .final, .vacio, .vacio-ex, .center, .cifras-grid, .adm-cifra) *,
+    .vacio
+  )) {
+  text-align: justify;
+  hyphens: auto;
+  -webkit-hyphens: auto;
+  hyphenate-limit-chars: 7 3 3;
+}
+/* Avis dont la langue n'est pas indiquée : pas de coupure selon la langue de la page */
+:where(main blockquote:not([lang])) {
+  hyphens: manual;
+  -webkit-hyphens: manual;
+}
+/* Sur téléphone, ces deux présentations sont centrées */
+@media (max-width: 600px) {
+  :where(main .hel) :where(p) { text-align: center; }
+}
+@media (max-width: 520px) {
+  :where(main .fundadora) :where(p) { text-align: center; }
+}
