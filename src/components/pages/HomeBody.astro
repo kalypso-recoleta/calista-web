@@ -6,6 +6,7 @@ import PropertyCard from '../PropertyCard.astro';
 import WhatsAppButton from '../WhatsAppButton.astro';
 import Testimonios from '../Testimonios.astro';
 import EstimacionForm from '../EstimacionForm.astro';
+import BloqueAregua from '../aregua/BloqueInicio.astro';
 import { img } from '../../lib/cloudinary';
 import { whatsappLink } from '../../lib/whatsapp';
 import { site } from '../../lib/site';
@@ -42,12 +43,16 @@ const resenas = (await getCollection('resenas'))
 // « ¿Qué necesitás? » : acheter, louer, faire gérer (textes dans src/i18n/rubricas.ts)
 const p = PUERTAS[lang as 'es' | 'fr' | 'en' | 'pt'];
 const recientes = [...activos].sort((a, b) => +b.data.fecha - +a.data.fecha);
-// À vendre : les biens cochés « destacado » dans l'admin (projets compris), puis les plus récents déjà construits
+// À vendre : les biens cochés « página de inicio » dans l'admin (projets compris), puis les plus récents déjà construits.
+// Toujours avec un prix affiché, et sans répéter l'annonce de la grande photo.
 const enVenta = recientes
-  .filter((b) => b.data.operacion === 'venta' && b.data.estado === 'disponible' && (b.data.destacado || (!b.data.desarrollo && b.data.tipo !== 'terreno')))
+  .filter((b) => b.data.operacion === 'venta' && b.data.estado === 'disponible' && b.data.precio > 0 && b.id !== hero?.id && (b.data.destacado || (!b.data.desarrollo && b.data.tipo !== 'terreno')))
   .sort((a, b) => Number(!!b.data.destacado) - Number(!!a.data.destacado))
   .slice(0, 3);
 const enAlquiler = recientes.filter((b) => b.data.operacion === 'alquiler' && b.data.estado === 'disponible').slice(0, 3);
+
+// Avis d'acheteur, sous les biens à vendre : texte exact, dans sa langue d'origine (src/content/resenas)
+const resenaCompra = (await getCollection('resenas')).find((r) => r.id === site.resenaCompradorInicio);
 
 // Messages WhatsApp : volontairement en espagnol (l'agence les lit en espagnol).
 const zonas = await zonasConBienes();
@@ -341,9 +346,19 @@ const waProp = whatsappLink(x.wa_prop, site.whatsappTemporal);
           <a href={L('/comprar')} class="ver-todo">{p.venta_todas}</a>
         </header>
         <div class="grid-biens">{enVenta.map((bien) => <PropertyCard bien={bien} />)}</div>
+        {resenaCompra && (
+          <figure class="comprador">
+            <div class="est" role="img" aria-label={`${resenaCompra.data.estrellas} / 5`}>{'★'.repeat(resenaCompra.data.estrellas)}</div>
+            <blockquote>{resenaCompra.data.texto.trim()}</blockquote>
+            <figcaption><strong>{resenaCompra.data.nombre}</strong>{resenaCompra.data.contexto && <span>{resenaCompra.data.contexto}</span>}</figcaption>
+          </figure>
+        )}
       </div>
     </section>
   )}
+
+  <!-- AREGUÁ FOREST (interrupteur : areguaEnInicio dans src/lib/site.ts) -->
+  {site.areguaEnInicio && <BloqueAregua />}
 
   <!-- À LOUER -->
   {enAlquiler.length > 0 && (
@@ -492,6 +507,11 @@ const waProp = whatsappLink(x.wa_prop, site.whatsappTemporal);
   .puerta li a { display: block; padding: 0.5rem 0; border-top: 1px solid var(--line); font-weight: 600; color: var(--violet); }
   .lista-sec { padding-top: 0; }
   .temporal { margin: 1.4rem 0 0; }
+  .comprador { margin: 1.8rem 0 0; padding: clamp(1.5rem, 3vw, 2.2rem) clamp(1.4rem, 4vw, 2.8rem); background: var(--violet-soft); border: 1px solid var(--line); border-radius: var(--radius); }
+  .comprador .est { color: var(--gold); letter-spacing: 0.12em; }
+  .comprador blockquote { margin: 0.5rem 0 0.9rem; font-family: var(--display); font-size: clamp(1.2rem, 2vw, 1.45rem); line-height: 1.45; white-space: pre-line; }
+  .comprador figcaption { display: flex; flex-wrap: wrap; gap: 0.2rem 0.8rem; }
+  .comprador figcaption span { color: var(--muted); font-size: 0.92rem; }
   .zonas-section { padding-top: 0; }
   .zonas-chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.6rem; }
   .zonas-chips a { display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.55rem 1rem; border: 1px solid var(--line); border-radius: 999px; background: #fff; color: var(--brand); font-weight: 600; text-decoration: none; }

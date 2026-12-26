@@ -59,6 +59,11 @@ export const site = {
   googleNota: '5,0',
   googleCantidad: 25,
 
+  // Avis d'acheteur affiché sous les biens à vendre de l'accueil = nom du fichier dans src/content/resenas (vide = masqué)
+  resenaCompradorInicio: 'sara-and-yann-202607',
+  // Bloc Areguá Forest sur l'accueil : false = masqué, true = affiché.
+  areguaEnInicio: false as boolean,
+
   // Réseaux (servent uniquement aux données structurées sameAs ; laisse vide pour retirer)
   instagram: 'https://www.instagram.com/calistainmobiliaria/',
   facebook: 'https://www.facebook.com/p/Calista-Inmobiliaria-61563139323511/',

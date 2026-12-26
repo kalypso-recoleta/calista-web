@@ -4,7 +4,7 @@ en_linea: true
 operacion: venta
 tipo: departamento
 estado: disponible
-destacado: true
+destacado: false
 lateral: true
 portada: false
 exclusivo: false
