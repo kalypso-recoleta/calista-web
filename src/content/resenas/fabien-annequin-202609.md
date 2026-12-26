@@ -3,6 +3,6 @@ nombre: Fabien Annequin
 estrellas: 5
 destacada: false
 texto: |-
-  Nous devions louer notre nouvel appartement de deux chambres à Luque. On nous a recommandé Mme Hélène Montourcy. Elle nous a prodigué de précieux conseils sur le mobilier et la décoration, et nous a aidés à optimiser le loyer. Nous louons cet appartement par l'intermédiaire de CALISTA Inmobiliaria au tarif le plus élevé de l'immeuble. Nous recommandons vivement ses services. La gestion locative est impeccable et parfaitement optimisée. N'hésitez pas à contacter CALISTA Inmobiliaria pour vos achats ou locations immobilières.
+  We needed to rent our new 2 bedrooms flat in Luque. Mrs Hélène Montourcy was recommended to us. She professionally advised us on the furnitures and style for the appartment and helped us to optimise the rental price . We are renting the flat thru CALISTA Inmobiliaria at the higghest rate of the building. We do recommend her services highly. The management of the rentals is perfect and really optimised. Do not hesitate to contact CALISTA Inmobiliaria for your purchase or rentals.
 fecha: 2026-09-06T12:00
 ---

@@ -57,7 +57,7 @@ export const site = {
   // Note Google affichée en haut de l'accueil (écrite dans la page pour Google et les IA).
   // ⚠️ À METTRE À JOUR à la main quand la note ou le nombre d'avis change. Vide = masqué.
   googleNota: '5,0',
-  googleCantidad: 25,
+  googleCantidad: 26,
 
   // Avis d'acheteur affiché sous les biens à vendre de l'accueil = nom du fichier dans src/content/resenas (vide = masqué)
   resenaCompradorInicio: 'sara-and-yann-202607',
