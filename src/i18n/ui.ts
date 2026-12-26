@@ -358,7 +358,7 @@ export const ui: Record<Lang, Record<string, string>> = {
     'prop.tasar_mas': "¿Solo querés saber cuánto vale tu propiedad? Pedí una tasación",
     'adm.eyebrow': "Administración de alquileres",
     'adm.title': "Alquilá tu propiedad sin ocuparte de nada.",
-    'adm.lead': "Hacemos la gestión de alquileres completa en Asunción: buscamos al inquilino, preparamos el contrato, cobramos el alquiler y te rendimos cuentas cada mes. Vos solo recibís tu renta.",
+    'adm.lead': "Hacemos la administración completa de tu alquiler en Asunción: buscamos al inquilino, preparamos el contrato, cobramos el alquiler y te rendimos cuentas cada mes. Vos solo recibís tu renta.",
     'adm.cta_wa': "Quiero administrar mi alquiler",
     'adm.wa_msg': "Hola Calista, quiero que administren el alquiler de mi propiedad.",
     'adm.cta_tarifas': "Ver las tarifas",
