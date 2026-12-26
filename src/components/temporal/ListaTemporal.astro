@@ -31,7 +31,7 @@ const textos = {
 };
 ---
 
-<Layout zona title={tituloPagina ? `${tituloPagina} — ${t('temp.title')}` : ({ es: 'Alquiler temporal amoblado', pt: 'Aluguel temporário mobiliado' } as Record<string, string>)[lang] ?? t('temp.title')} description={esKalypso ? t('temp.kalypso_intro') : modo === 'otros' ? t('temp.otros_intro') : t('temp.intro')}>
+<Layout zona title={modo === 'otros' && (lang === 'fr' || lang === 'en') ? `${tituloPagina} ${lang === 'fr' ? 'à louer' : 'for rent'}` : tituloPagina ? `${tituloPagina} — ${t('temp.title')}` : ({ es: 'Alquiler temporal amoblado', pt: 'Aluguel temporário mobiliado' } as Record<string, string>)[lang] ?? t('temp.title')} description={esKalypso ? t('temp.kalypso_intro') : modo === 'otros' ? t('temp.otros_intro') : t('temp.intro')}>
   <section class="section">
     <div class="container">
       {!esInicio && (

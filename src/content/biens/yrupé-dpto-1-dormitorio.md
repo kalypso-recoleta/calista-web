@@ -57,7 +57,7 @@ incluye:
   - A partir de un mes solo incluye wifi.
 reservas:
   - desde: 2026-09-19
-    hasta: 2026-12-18
+    hasta: 2027-01-18
 fr:
   titulo: "Yrupé – Appartement meublé 1 ch. · 49 m², Mburucuyá"
   descripcion: "Appartement meublé d'une chambre à Mburucuyá, première Résidence Kalypso : une grande fresque de yrupés, balcon, cuisine équipée et climatisation. De 7 jours à 6 mois, en direct."

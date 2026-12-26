@@ -62,7 +62,7 @@ export const textos = {
     ],
     faq_t: 'Preguntas frecuentes',
     faq: [
-      ['¿Cuánto cuesta un lote?', 'Al contado, desde USD 68/m² en la etapa 5: unos USD 25.100 por un lote de unos 370 m². El precio depende de la etapa, de la ubicación (central o esquina) y de la superficie: mirá la tabla de precios más arriba. Te enviamos la lista actualizada de lotes disponibles.'],
+      ['¿Cuánto cuesta un lote?', 'Al contado, desde USD 68/m² en la etapa 5: USD 25.133 por un lote central de 369,6 m². El precio depende de la etapa, de la ubicación (central o esquina) y de la superficie: mirá la tabla de precios más arriba. Te enviamos la lista actualizada de lotes disponibles.'],
       ['¿Cómo se paga?', 'Al contado, con el mejor precio, o financiado: 20 % de entrega y el saldo en 36 cuotas sin intereses, directamente con el desarrollador y sin crédito bancario.'],
       ['¿Qué es la reserva de dominio?', 'Es una cláusula por la que el vendedor conserva la propiedad del lote hasta que se cumplan las condiciones del contrato; después se firma la escritura a tu nombre. Te explicamos qué condiciones aplican antes de firmar.'],
       ['¿Qué incluye el lote?', 'Según el desarrollador, cuando la etapa tiene la infraestructura terminada, los lotes se entregan con cierre perimetral, agua y bajada eléctrica, en un barrio con acceso controlado.'],
@@ -146,7 +146,7 @@ export const textos = {
     ],
     faq_t: 'Questions fréquentes',
     faq: [
-      ['Combien coûte un lot ?', 'Au comptant, à partir de 68 USD/m² sur l’étape 5 : environ 25 100 USD pour un lot d’environ 370 m². Le prix dépend de l’étape, de l’emplacement (central ou d’angle) et de la surface : voir la grille de prix plus haut. Nous vous envoyons la liste à jour des lots disponibles.'],
+      ['Combien coûte un lot ?', 'Au comptant, à partir de 68 USD/m² sur l’étape 5 : 25 133 USD pour un lot central de 369,6 m². Le prix dépend de l’étape, de l’emplacement (central ou d’angle) et de la surface : voir la grille de prix plus haut. Nous vous envoyons la liste à jour des lots disponibles.'],
       ['Comment paie-t-on ?', 'Au comptant, au meilleur prix, ou en financement : 20 % d’apport et le solde en 36 mensualités sans intérêts, directement avec le développeur et sans crédit bancaire.'],
       ['Qu’est-ce que la réserve de propriété (reserva de dominio) ?', 'C’est une clause par laquelle le vendeur reste propriétaire du lot jusqu’à ce que les conditions du contrat soient remplies ; l’acte est ensuite signé à votre nom. Nous vous expliquons les conditions applicables avant la signature.'],
       ['Que comprend le lot ?', 'Selon le développeur, une fois les infrastructures de l’étape terminées, les lots sont livrés avec clôture d’enceinte, eau et raccordement électrique, dans une résidence à accès contrôlé.'],
@@ -230,7 +230,7 @@ export const textos = {
     ],
     faq_t: 'Frequently asked questions',
     faq: [
-      ['How much is a plot?', 'Cash prices from USD 68/m² in stage 5: about USD 25,100 for a plot of about 370 m². Prices depend on the stage, location (inner or corner) and size: see the price table above. We will send you the updated list of available plots.'],
+      ['How much is a plot?', 'Cash prices from USD 68/m² in stage 5: USD 25,133 for a central plot of 369.6 m². Prices depend on the stage, location (inner or corner) and size: see the price table above. We will send you the updated list of available plots.'],
       ['How do I pay?', 'Cash, at the best price, or financed: 20 % down and the balance in 36 interest-free instalments, directly with the developer and with no bank loan.'],
       ['What is retention of title (reserva de dominio)?', 'A clause by which the seller keeps ownership of the plot until the contract conditions are met; the deed is then signed in your name. We explain which conditions apply before you sign.'],
       ['What does the plot include?', 'According to the developer, once the stage’s infrastructure is complete, plots are delivered with perimeter fencing, water and electricity connection, inside a community with controlled access.'],
@@ -314,7 +314,7 @@ export const textos = {
     ],
     faq_t: 'Perguntas frequentes',
     faq: [
-      ['Quanto custa um lote?', 'À vista, a partir de USD 68/m² na etapa 5: cerca de USD 25.100 por um lote de cerca de 370 m². O preço depende da etapa, da localização (central ou esquina) e da área: veja a tabela de preços acima. Enviamos a lista atualizada de lotes disponíveis.'],
+      ['Quanto custa um lote?', 'À vista, a partir de USD 68/m² na etapa 5: USD 25.133 por um lote central de 369,6 m². O preço depende da etapa, da localização (central ou esquina) e da área: veja a tabela de preços acima. Enviamos a lista atualizada de lotes disponíveis.'],
       ['Como se paga?', 'À vista, com o melhor preço, ou financiado: 20 % de entrada e o saldo em 36 parcelas sem juros, diretamente com o desenvolvedor e sem financiamento bancário.'],
       ['O que é a reserva de domínio?', 'É uma cláusula pela qual o vendedor mantém a propriedade do lote até que as condições do contrato sejam cumpridas; depois a escritura é assinada em seu nome. Explicamos quais condições se aplicam antes de assinar.'],
       ['O que o lote inclui?', 'Segundo o desenvolvedor, quando a infraestrutura da etapa estiver concluída, os lotes são entregues com cerca perimetral, água e ligação de energia elétrica, em um condomínio com acesso controlado.'],

@@ -129,7 +129,7 @@ const zona = !guia && !x;
       </div>
     </section>
   )}
-  {x && <RubricaExtra rubrica={kind as RubricaGuia} precios={precios} />}
+  {x && <RubricaExtra rubrica={kind as RubricaGuia} precios={precios} biens={[...biens, ...(kind === 'departamentos' ? segunda : [])].filter((b) => b.data.estado === 'disponible')} />}
   {guia && <GuiaPozo biens={enUsd} desde={desde} />}
 </Layout>
 

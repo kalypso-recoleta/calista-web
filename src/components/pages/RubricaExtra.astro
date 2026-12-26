@@ -3,16 +3,17 @@
  * Bas des pages « Comprar », « Departamentos en venta », « Alquilar » et « Terrenos » (4 langues) :
  * raccourcis, coûts, étapes, avis, questions et contact. Textes dans src/i18n/rubricas.ts.
  */
-import { getCollection } from 'astro:content';
+import { getCollection, type CollectionEntry } from 'astro:content';
 import WhatsAppButton from '../WhatsAppButton.astro';
 import { whatsappLink } from '../../lib/whatsapp';
 import { slugify } from '../../lib/slug';
 import { hrefGuia } from '../../lib/guias';
 import { RUBRICAS, ARTICULOS_RUBRICA, type RubricaGuia } from '../../i18n/rubricas';
+import { localizar } from '../../lib/traduccion';
 import { getLangFromUrl, localizePath } from '../../i18n/utils';
 
-interface Props { rubrica: RubricaGuia; precios: Record<string, string> }
-const { rubrica, precios } = Astro.props;
+interface Props { rubrica: RubricaGuia; precios: Record<string, string>; biens: CollectionEntry<'biens'>[] }
+const { rubrica, precios, biens } = Astro.props;
 const lang = getLangFromUrl(Astro.url);
 const x = RUBRICAS[lang][rubrica];
 const conPrecio = (s: string) => s.replace(/\{(\w+)\}/g, (todo, k) => precios[k] ?? todo);
@@ -29,10 +30,29 @@ const todas = await getCollection('resenas');
 const resenas = x.resenas.flatMap((id) => todas.filter((r) => r.id === id));
 
 const faq = x.faq.map((i) => ({ ...i, a: conPrecio(i.a) }));
+// Données structurées : fil d'Ariane, liste des biens disponibles (dans l'ordre de la page) et questions
+const abs = (p: string) => new URL(localizePath(p, lang).replace(/\/?$/, '/'), Astro.site).toString();
 const ld = {
   '@context': 'https://schema.org',
-  '@type': 'FAQPage',
-  mainEntity: faq.map((i) => ({ '@type': 'Question', name: i.q, acceptedAnswer: { '@type': 'Answer', text: i.a } })),
+  '@graph': [
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'CALISTA', item: abs('/') },
+        { '@type': 'ListItem', position: 2, name: x.titulo, item: new URL(Astro.url.pathname.replace(/\/?$/, '/'), Astro.site).toString() },
+      ],
+    },
+    ...(biens.length > 0 ? [{
+      '@type': 'ItemList',
+      name: x.titulo,
+      numberOfItems: biens.length,
+      itemListElement: biens.map((b, i) => ({ '@type': 'ListItem', position: i + 1, name: localizar(b.data, lang).titulo, url: abs(`/propiedad/${slugify(b.id)}`) })),
+    }] : []),
+    {
+      '@type': 'FAQPage',
+      mainEntity: faq.map((i) => ({ '@type': 'Question', name: i.q, acceptedAnswer: { '@type': 'Answer', text: i.a } })),
+    },
+  ],
 };
 ---
 
