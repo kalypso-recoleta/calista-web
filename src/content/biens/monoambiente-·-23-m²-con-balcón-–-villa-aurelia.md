@@ -33,6 +33,10 @@ en:
   titulo: Studio · 23 m² with balcony – Villa Aurelia
   descripcion: Bright 23 m² studio at Villa Aurelia, 2nd floor street-facing, with balcony, private bathroom, fitted kitchen and air conditioning. PYG 1,512,500/month + waste fee and ANDE electricity. Available from January 4.
   cuerpo: 'Bright 23 m² studio in the Villa Aurelia complex, 2nd floor street-facing, with a balcony overlooking greenery. Private bathroom with shower, fitted kitchenette (cooktop, range hood, cabinets), air conditioning and built-in shelving. Rent: PYG 1,512,500 per month, plus waste collection fee and ANDE electricity (individual sub-meter). Water is included. Conditions: maximum 2 adults, no parking, no dogs. Available from January 4.'
+pt:
+  titulo: Studio · 23 m² com sacada – Villa Aurelia
+  descripcion: Studio iluminado de 23 m² em Villa Aurelia, 2º andar de frente, com sacada, banheiro privativo, cozinha equipada e ar-condicionado. Gs. 1.512.500/mês + taxa de lixo e energia (ANDE). Disponível a partir de 4 de janeiro.
+  cuerpo: "Studio iluminado de 23 m² no conjunto Villa Aurelia, no 2º andar de frente, com sacada e vista para o verde. Banheiro privativo com chuveiro, cozinha mobiliada e equipada (cooktop, coifa e armários), ar-condicionado e prateleiras embutidas. Preço: Gs. 1.512.500 por mês, mais taxa de lixo e consumo de energia da ANDE (medidor individual). A água está incluída. Condições: máximo de 2 adultos, sem vaga de garagem, não são aceitos cães. Disponível a partir de 4 de janeiro."
 fecha: 2026-12-07T06:41:00
 ---
 
