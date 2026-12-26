@@ -278,6 +278,11 @@ export const ui: Record<Lang, Record<string, string>> = {
     'excl.cierre_wa':
       'Hola Calista, me interesa la cartera exclusiva. Quisiera una consulta privada.',
     'excl.feature_wa': 'Consulta privada',
+    'excl.seo_title': 'Propiedades de lujo y alta gama en Asunción',
+    'excl.seo_desc':
+      'Casas, departamentos y oficinas de alta gama en Asunción: cartera exclusiva, búsqueda privada y propiedades fuera de mercado, con total discreción.',
+    'excl.intro':
+      'Desde hace 11 años, CALISTA acompaña a compradores y propietarios de propiedades de alta gama en Asunción: casas, departamentos de categoría y oficinas premium, en barrios como Ykuá Satí, Las Mercedes o Mburucuyá. Algunas propiedades se venden fuera de mercado, a pedido de sus dueños. Atendemos en español, francés, inglés y portugués, también a quienes compran desde el exterior.',
 
     // Historia
     'hist.eyebrow': 'Quiénes somos',
@@ -762,6 +767,11 @@ export const ui: Record<Lang, Record<string, string>> = {
     'excl.cierre_wa':
       "Bonjour Calista, le portefeuille exclusif m'intéresse. Je souhaiterais une demande privée.",
     'excl.feature_wa': 'Demande privée',
+    'excl.seo_title': 'Biens de luxe et haut de gamme à Asunción',
+    'excl.seo_desc':
+      "Maisons, appartements et bureaux haut de gamme à Asunción : portefeuille exclusif, recherche privée et biens hors marché, en toute discrétion.",
+    'excl.intro':
+      "Depuis 11 ans, CALISTA accompagne acheteurs et propriétaires de biens haut de gamme à Asunción : maisons, appartements de standing et bureaux premium, dans des quartiers comme Ykuá Satí, Las Mercedes ou Mburucuyá. Certains biens se vendent hors marché, à la demande de leurs propriétaires. Nous parlons espagnol, français, anglais et portugais, y compris avec ceux qui achètent depuis l'étranger.",
 
     // Historia
     'hist.eyebrow': 'Qui sommes-nous',
@@ -1245,6 +1255,11 @@ export const ui: Record<Lang, Record<string, string>> = {
     'excl.cierre_wa':
       "Hello Calista, I'm interested in the exclusive portfolio. I'd like a private enquiry.",
     'excl.feature_wa': 'Private enquiry',
+    'excl.seo_title': 'Luxury and high-end properties in Asunción',
+    'excl.seo_desc':
+      'High-end houses, apartments and offices in Asunción: exclusive portfolio, private search and off-market properties, handled with full discretion.',
+    'excl.intro':
+      'For 11 years, CALISTA has guided buyers and owners of high-end properties in Asunción: houses, premium apartments and offices, in neighbourhoods such as Ykuá Satí, Las Mercedes and Mburucuyá. Some properties are sold off-market, at their owners\' request. We work in Spanish, French, English and Portuguese, including with buyers abroad.',
 
     // Historia
     'hist.eyebrow': 'Who we are',
@@ -1729,6 +1744,11 @@ export const ui: Record<Lang, Record<string, string>> = {
     'excl.cierre_wa':
       'Olá Calista, tenho interesse na carteira exclusiva. Gostaria de uma consulta privada.',
     'excl.feature_wa': 'Consulta privada',
+    'excl.seo_title': 'Imóveis de luxo e alto padrão em Assunção',
+    'excl.seo_desc':
+      'Casas, apartamentos e escritórios de alto padrão em Assunção: carteira exclusiva, busca privada e imóveis fora do mercado, com total discrição.',
+    'excl.intro':
+      'Há 11 anos, a CALISTA acompanha compradores e proprietários de imóveis de alto padrão em Assunção: casas, apartamentos de categoria e escritórios premium, em bairros como Ykuá Satí, Las Mercedes ou Mburucuyá. Alguns imóveis são vendidos fora do mercado, a pedido dos proprietários. Atendemos em espanhol, francês, inglês e português, inclusive quem compra do exterior.',
 
     // Historia
     'hist.eyebrow': 'Quem somos',
