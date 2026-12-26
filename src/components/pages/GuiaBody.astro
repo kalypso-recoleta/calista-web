@@ -30,13 +30,21 @@ const wa = whatsappLink(`Hola Calista, leí el artículo "${guia.data.titulo}" y
 // Autres articles : d'abord ceux du même thème, puis de la même catégorie (guide / actualité), puis les plus récents
 const proximidad = (g: { entry: CollectionEntry<'guias'> }) => (guia.data.tema && g.entry.data.tema === guia.data.tema ? 2 : 0) + (g.entry.data.categoria === guia.data.categoria ? 1 : 0);
 const otras = (await guiasPublicadas()).filter((g) => g.slug !== slug).sort((a, b) => proximidad(b) - proximidad(a)).slice(0, 3).map((g) => ({ href: hrefGuia(g.entry, lang), titulo: localizar(g.entry.data, lang).titulo }));
-// Articles du thème « comprar » seulement : liens vers les biens à vendre (les articles pour propriétaires ne changent pas)
-const enVenta = guia.data.tema === 'comprar' ? {
+// Articles « comprar » et « invertir » : liens vers les biens à vendre
+const enVenta = guia.data.tema === 'comprar' || guia.data.tema === 'invertir' ? {
   es: { h: 'Propiedades en venta con CALISTA', l: [['/departamentos-en-venta', 'Departamentos en venta en Asunción'], ['/comprar', 'Casas y oficinas en venta'], ['/desarrollos', 'Departamentos en pozo'], ['/terrenos/aregua-forest', 'Lotes en Areguá Forest']] },
   fr: { h: 'Biens à vendre avec CALISTA', l: [['/departamentos-en-venta', 'Appartements à vendre à Asunción'], ['/comprar', 'Maisons et bureaux à vendre'], ['/desarrollos', 'Appartements sur plan'], ['/terrenos/aregua-forest', 'Lots à Areguá Forest']] },
   en: { h: 'Properties for sale with CALISTA', l: [['/departamentos-en-venta', 'Apartments for sale in Asunción'], ['/comprar', 'Houses and offices for sale'], ['/desarrollos', 'Off-plan apartments'], ['/terrenos/aregua-forest', 'Plots at Areguá Forest']] },
   pt: { h: 'Imóveis à venda com a CALISTA', l: [['/departamentos-en-venta', 'Apartamentos à venda em Assunção'], ['/comprar', 'Casas e escritórios à venda'], ['/desarrollos', 'Apartamentos na planta'], ['/terrenos/aregua-forest', 'Lotes no Areguá Forest']] },
 }[lang as 'es' | 'fr' | 'en' | 'pt'] : undefined;
+// Articles pour propriétaires (« propietarios » et « alquilar ») : liens vers la gestion et l'estimation
+const enGestion = guia.data.tema === 'propietarios' || guia.data.tema === 'alquilar' ? {
+  es: { h: '¿Tenés una propiedad en Asunción?', l: [['/administracion', 'Administración de alquileres'], ['/administracion#estimacion', 'Estimar mi alquiler gratis'], ['/tasaciones', 'Tasar mi propiedad'], ['/propietarios', 'Vender mi propiedad']] },
+  fr: { h: 'Vous avez un bien à Asunción ?', l: [['/administracion', 'Gestion locative'], ['/administracion#estimacion', 'Estimer mon loyer gratuitement'], ['/tasaciones', 'Faire estimer mon bien'], ['/propietarios', 'Vendre mon bien']] },
+  en: { h: 'Do you own a property in Asunción?', l: [['/administracion', 'Rental management'], ['/administracion#estimacion', 'Estimate my rent for free'], ['/tasaciones', 'Value my property'], ['/propietarios', 'Sell my property']] },
+  pt: { h: 'Você tem um imóvel em Assunção?', l: [['/administracion', 'Administração de aluguéis'], ['/administracion#estimacion', 'Estimar o meu aluguel grátis'], ['/tasaciones', 'Avaliar o meu imóvel'], ['/propietarios', 'Vender o meu imóvel']] },
+}[lang as 'es' | 'fr' | 'en' | 'pt'] : undefined;
+const enlaces = enVenta ?? enGestion;
 const url = new URL(Astro.url.pathname, Astro.site).toString();
 // Auteure des articles (signature visible + données structurées)
 const AUTORA = 'Hélène Montourcy';
@@ -97,10 +105,10 @@ const fmt = (f: Date) => f.toLocaleDateString(locale, { day: 'numeric', month: '
       <div class="prose">
         {html ? <Fragment set:html={html} /> : <Content />}
       </div>
-      {enVenta && (
-        <nav class="en-venta" aria-label={enVenta.h}>
-          <h2>{enVenta.h}</h2>
-          <ul>{enVenta.l.map(([href, label]) => <li><a href={L(href)}>{label} →</a></li>)}</ul>
+      {enlaces && (
+        <nav class="en-venta" aria-label={enlaces.h}>
+          <h2>{enlaces.h}</h2>
+          <ul>{enlaces.l.map(([href, label]) => <li><a href={L(href)}>{label} →</a></li>)}</ul>
         </nav>
       )}
       <aside class="autora" aria-label={bioTxt}>

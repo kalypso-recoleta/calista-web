@@ -49,6 +49,15 @@ export function img(
   return url.replace(marker, `${marker}${tx}/`);
 }
 
+/**
+ * srcset : la même image en plusieurs largeurs, pour que le téléphone charge la plus petite qui suffit.
+ * « ratio » = hauteur / largeur.
+ */
+export function imgSet(url: string | undefined, anchos: number[], ratio: number): string | undefined {
+  if (!url || !import.meta.env.PROD) return undefined;
+  return anchos.map((w) => `${img(url, { w, h: Math.round(w * ratio) })} ${w}w`).join(', ');
+}
+
 /** Construit une URL Cloudinary à partir d'un public_id (si jamais utile). */
 export function cloudinaryUrl(publicId: string): string {
   return `https://res.cloudinary.com/${site.cloudinaryCloudName}/image/upload/${publicId}`;

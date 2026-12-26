@@ -1,5 +1,6 @@
 ---
 import { site } from '../lib/site';
+import { img } from '../lib/cloudinary';
 import { whatsappLink, numeroPorRuta } from '../lib/whatsapp';
 import { getLangFromUrl, useTranslations, localizePath, stripLocale } from '../i18n/utils';
 
@@ -12,8 +13,8 @@ const year = new Date().getFullYear();
 <footer class="site-footer">
   <div class="container grid">
     <div class="col">
-      <img src="/logo-calista-oscuro.png" alt={site.nombre} class="logo" width="180" height="76" />
-      <p class="lema">{({ pt: 'Assessoria imobiliária em Assunção, com critério e honestidade.' } as Record<string, string>)[lang] ?? site.lema}</p>
+      <img src={img('/logo-calista-oscuro.png', { w: 360, h: 152, crop: 'fit' })} loading="lazy" alt={site.nombre} class="logo" width="180" height="76" />
+      <p class="lema">{({ fr: 'Accompagnement immobilier à Asunción, avec sérieux et honnêteté.', en: 'Real estate guidance in Asunción, with sound judgment and honesty.', pt: 'Assessoria imobiliária em Assunção, com critério e honestidade.' } as Record<string, string>)[lang] ?? site.lema}</p>
     </div>
 
     <div class="col">

@@ -184,6 +184,16 @@ export const RUBRICAS: Record<Lang, Record<RubricaGuia, TextoRubrica>> = {
         { href: '/comprar', t: 'Casas en venta', d: 'Si preferís una casa ya construida.' },
         { href: '/barrios/aregua', t: 'Vivir en Areguá', d: 'La zona y las propiedades publicadas.' },
       ],
+      costos: {
+        h: 'Terrenos en Areguá a cuotas: cómo se paga',
+        intro: 'Podés pagar tu lote en Areguá Forest de dos maneras:',
+        items: [
+          ['Al contado.', 'Es el precio por m² más bajo: desde {terreno} por un lote central de 369,6 m² en la etapa 5.'],
+          ['A cuotas.', '20 % de entrega y 36 cuotas sin intereses, directamente con el desarrollador.'],
+        ],
+        ejemplo: 'Ejemplo: por el lote central de 369,6 m² de la etapa 5, 7.392 USD de entrega y 36 cuotas de 821 USD.',
+        nota: 'El precio financiado por m² es más alto que el precio al contado. Compará los dos totales en el simulador antes de elegir.',
+      },
       pasosH: 'Cómo comprás tu lote con CALISTA',
       pasos: [
         ['Elegís la etapa', 'Comparamos con vos precio, entrega y ubicación.'],
@@ -341,6 +351,16 @@ export const RUBRICAS: Record<Lang, Record<RubricaGuia, TextoRubrica>> = {
         { href: '/comprar', t: 'Maisons à vendre', d: 'Si vous préférez une maison déjà construite.' },
         { href: '/barrios/aregua', t: 'Vivre à Areguá', d: 'Le secteur et les biens en ligne.' },
       ],
+      costos: {
+        h: 'Terrains à Areguá payables en plusieurs fois',
+        intro: 'Vous pouvez payer votre lot à Areguá Forest de deux façons :',
+        items: [
+          ['Au comptant.', 'C’est le prix au m² le plus bas : dès {terreno} pour un lot central de 369,6 m² à l’étape 5.'],
+          ['En plusieurs fois.', '20 % d’apport et 36 mensualités sans intérêts, directement avec le développeur.'],
+        ],
+        ejemplo: 'Exemple : pour le lot central de 369,6 m² de l’étape 5, 7 392 USD d’apport et 36 mensualités de 821 USD.',
+        nota: 'Le prix financé au m² est plus élevé que le prix au comptant. Comparez les deux totaux dans le simulateur avant de choisir.',
+      },
       pasosH: 'Comment vous achetez votre lot avec CALISTA',
       pasos: [
         ['Vous choisissez l’étape', 'Nous comparons avec vous le prix, la livraison et l’emplacement.'],
@@ -498,6 +518,16 @@ export const RUBRICAS: Record<Lang, Record<RubricaGuia, TextoRubrica>> = {
         { href: '/comprar', t: 'Houses for sale', d: 'If you prefer a house that is already built.' },
         { href: '/barrios/aregua', t: 'Living in Areguá', d: 'The area and our published properties.' },
       ],
+      costos: {
+        h: 'Land in Areguá in instalments: how it works',
+        intro: 'You can pay for your plot at Areguá Forest in two ways:',
+        items: [
+          ['In cash.', 'This is the lowest price per m²: from {terreno} for a central plot of 369.6 m² in stage 5.'],
+          ['In instalments.', '20% down and 36 interest-free instalments, directly with the developer.'],
+        ],
+        ejemplo: 'Example: for the central 369.6 m² plot in stage 5, USD 7,392 down and 36 instalments of USD 821.',
+        nota: 'The financed price per m² is higher than the cash price. Compare both totals in the simulator before you choose.',
+      },
       pasosH: 'How you buy your plot with CALISTA',
       pasos: [
         ['You choose the stage', 'We compare price, delivery and location with you.'],
@@ -655,6 +685,16 @@ export const RUBRICAS: Record<Lang, Record<RubricaGuia, TextoRubrica>> = {
         { href: '/comprar', t: 'Casas à venda', d: 'Se você prefere uma casa já construída.' },
         { href: '/barrios/aregua', t: 'Morar em Areguá', d: 'A região e os imóveis publicados.' },
       ],
+      costos: {
+        h: 'Terrenos em Areguá parcelados: como se paga',
+        intro: 'Você pode pagar o seu lote no Areguá Forest de duas maneiras:',
+        items: [
+          ['À vista.', 'É o preço por m² mais baixo: a partir de {terreno} por um lote central de 369,6 m² na etapa 5.'],
+          ['Parcelado.', '20% de entrada e 36 parcelas sem juros, diretamente com o desenvolvedor.'],
+        ],
+        ejemplo: 'Exemplo: pelo lote central de 369,6 m² da etapa 5, 7.392 USD de entrada e 36 parcelas de 821 USD.',
+        nota: 'O preço financiado por m² é mais alto que o preço à vista. Compare os dois totais no simulador antes de escolher.',
+      },
       pasosH: 'Como você compra o seu lote com a CALISTA',
       pasos: [
         ['Você escolhe a etapa', 'Comparamos com você o preço, a entrega e a localização.'],
@@ -686,6 +726,8 @@ export const PUERTAS: Record<Lang, {
   venta_e: string; venta_h: string; venta_todas: string;
   alq_e: string; alq_h: string; alq_todas: string; alq_temporal: string;
   faqH: string; faq: [string, string][];
+  /** Bloc « investir » sous les trois entrées (acheteurs étrangers). Absent = rien d'affiché. */
+  invertir?: { h: string; d: string; links: [string, string][] };
 }> = {
   es: {
     h: '¿Qué necesitás?',
@@ -713,6 +755,7 @@ export const PUERTAS: Record<Lang, {
     ],
     venta_e: 'À vendre', venta_h: 'Biens à vendre', venta_todas: 'Tout voir',
     alq_e: 'À louer', alq_h: 'Appartements à louer', alq_todas: 'Tout voir', alq_temporal: 'Vous le voulez meublé, à la semaine ou au mois ? Voir la location meublée temporaire',
+    invertir: { h: 'Investir au Paraguay depuis l’étranger', d: 'Vous voulez acheter un appartement à Asunción pour le louer ou pour y vivre ? Nous vous aidons à le choisir, nous relisons le contrat avec vous, puis nous pouvons le louer et le gérer.', links: [['/blog/invertir-en-inmuebles-en-paraguay-la-guia', 'Guide pour investir au Paraguay'], ['/departamentos-en-venta', 'Appartements à vendre à Asunción'], ['/blog/que-barrio-elegir-para-invertir-en-asuncion', 'Prix et rendement par quartier'], ['/blog/comprar-un-departamento-en-paraguay-a-distancia', 'Acheter sans être sur place']] },
     faqH: 'Les questions des acheteurs et des locataires',
     faq: [
       ['Un étranger peut-il acheter un appartement à Asunción ?', 'Oui. Il existe une limite pour les biens ruraux proches des frontières et les acheteurs des pays voisins. Elle ne concerne pas un appartement dans la ville d’Asunción.'],
@@ -730,6 +773,7 @@ export const PUERTAS: Record<Lang, {
     ],
     venta_e: 'For sale', venta_h: 'Properties for sale', venta_todas: 'See all',
     alq_e: 'For rent', alq_h: 'Apartments for rent', alq_todas: 'See all', alq_temporal: 'Want it furnished, by the week or month? See our furnished short-term rentals',
+    invertir: { h: 'Buying property in Asunción from abroad', d: 'Looking for an apartment in Asunción to rent out or to live in? We help you choose it, read the contract with you, and can then rent it out and manage it.', links: [['/blog/invertir-en-inmuebles-en-paraguay-la-guia', 'Guide to investing in Paraguay'], ['/departamentos-en-venta', 'Apartments for sale in Asunción'], ['/blog/que-barrio-elegir-para-invertir-en-asuncion', 'Prices and yields by neighborhood'], ['/blog/comprar-un-departamento-en-paraguay-a-distancia', 'Buying without being there']] },
     faqH: 'What buyers and tenants ask us',
     faq: [
       ['Can a foreigner buy an apartment in Asunción?', 'Yes. A restriction exists for rural property near the borders and buyers from neighboring countries. It does not affect an apartment in the city of Asunción.'],
@@ -747,6 +791,7 @@ export const PUERTAS: Record<Lang, {
     ],
     venta_e: 'À venda', venta_h: 'Imóveis à venda', venta_todas: 'Ver todos',
     alq_e: 'Para alugar', alq_h: 'Apartamentos para alugar', alq_todas: 'Ver todos', alq_temporal: 'Quer mobiliado, por semanas ou meses? Veja o aluguel temporário',
+    invertir: { h: 'Investir no Paraguai morando em outro país', d: 'Quer comprar um apartamento em Assunção para alugar ou para morar? Ajudamos você a escolher, lemos o contrato com você e depois podemos alugar e administrar o imóvel.', links: [['/blog/invertir-en-inmuebles-en-paraguay-la-guia', 'Guia para investir no Paraguai'], ['/departamentos-en-venta', 'Apartamentos à venda em Assunção'], ['/blog/que-barrio-elegir-para-invertir-en-asuncion', 'Preços e rentabilidade por bairro'], ['/blog/comprar-un-departamento-en-paraguay-a-distancia', 'Comprar sem estar no país']] },
     faqH: 'O que compradores e inquilinos nos perguntam',
     faq: [
       ['Um estrangeiro pode comprar um apartamento em Assunção?', 'Sim. Existe um limite para imóveis rurais perto da fronteira e compradores de países vizinhos, como o Brasil. Ele não afeta um apartamento na cidade de Assunção.'],

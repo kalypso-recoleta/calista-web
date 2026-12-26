@@ -15,6 +15,8 @@ import {
   LOCALES,
 } from '../i18n/utils';
 import '@fontsource-variable/manrope';
+import fuenteTitulos from '@fontsource/cormorant-garamond/files/cormorant-garamond-latin-500-normal.woff2?url';
+import fuenteTexto from '@fontsource-variable/manrope/files/manrope-latin-wght-normal.woff2?url';
 import '@fontsource/cormorant-garamond/latin-500.css';
 import '@fontsource/cormorant-garamond/latin-600.css';
 import '@fontsource/cormorant-garamond/latin-500-italic.css';
@@ -115,7 +117,7 @@ const orgSchema = {
       description: t('seo.home_desc'),
       founder: { '@id': ID.helene },
       // Profils officiels de l'agence (aide les moteurs et les IA à relier les sources)
-      sameAs: [site.googleResenas, site.instagram, site.facebook, ...site.perfiles].filter(Boolean),
+      sameAs: [site.googleResenas, site.instagram, site.facebook, site.whatsappCanal, ...site.perfiles].filter(Boolean),
     },
     {
       '@type': 'Person',
@@ -149,6 +151,9 @@ const orgSchema = {
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <!-- Google Search Console (validation du site) -->
     <meta name="google-site-verification" content="o8mSsXQCcjD4vAhIkumYZtiCSneSE1JHhsBfyRLHz-w" />
+    <!-- Polices du haut de page chargées en premier : le texte ne se déplace plus quand elles arrivent -->
+    <link rel="preload" href={fuenteTexto} as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href={fuenteTitulos} as="font" type="font/woff2" crossorigin />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=2" />
     <link rel="icon" href="/favicon.ico?v=2" sizes="48x48" />
     <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png?v=2" />
@@ -191,7 +196,7 @@ const orgSchema = {
     <!-- Données structurées : agence immobilière (toutes les pages) -->
     <script type="application/ld+json" set:html={JSON.stringify(orgSchema)} />
 
-    <!-- Police : police système (comme le logiciel CALISTA) — aucun chargement externe -->
+
     <!-- Active les animations seulement si le navigateur le permet -->
     <script is:inline>
       if (

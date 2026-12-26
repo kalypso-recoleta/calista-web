@@ -314,6 +314,13 @@ const waProp = whatsappLink(x.wa_prop, site.whatsappTemporal);
           </div>
         ))}
       </div>
+      {p.invertir && (
+        <div class="invertir">
+          <h2>{p.invertir.h}</h2>
+          <p>{p.invertir.d}</p>
+          <ul>{p.invertir.links.map(([href, label]) => <li><a href={L(href)}>{label} →</a></li>)}</ul>
+        </div>
+      )}
     </div>
   </section>
 
@@ -497,6 +504,11 @@ const waProp = whatsappLink(x.wa_prop, site.whatsappTemporal);
 </Layout>
 
 <style>
+  .invertir { margin-top: 1.6rem; padding: 1.4rem 1.6rem; background: var(--violet-soft); border: 1px solid var(--line); border-left: 4px solid var(--violet); border-radius: var(--radius); }
+  .invertir h2 { margin: 0 0 0.5rem; font-size: 1.6rem; }
+  .invertir p { margin: 0 0 0.9rem; max-width: 70ch; }
+  .invertir ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 0.4rem 1.2rem; }
+  .invertir a { font-weight: 600; }
   .puertas-sec h2 { margin-bottom: 1.2rem; }
   .puertas { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.1rem; }
   .puerta { background: #fff; border: 1px solid var(--line); border-top: 4px solid var(--violet); border-radius: var(--radius); box-shadow: var(--shadow); padding: 1.4rem 1.5rem; }
