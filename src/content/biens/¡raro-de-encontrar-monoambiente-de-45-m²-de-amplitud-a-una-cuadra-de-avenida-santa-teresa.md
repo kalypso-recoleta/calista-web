@@ -3,7 +3,7 @@ titulo: "Monoambiente · 45 m² – Ycuá Satí"
 operacion: venta
 tipo: departamento
 estado: disponible
-destacado: false
+destacado: true
 exclusivo: false
 desarrollo: false
 precio: 84000
