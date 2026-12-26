@@ -1,4 +1,5 @@
 ---
+import { idiomaDe } from '../../lib/idioma';
 import { slugify } from '../../lib/slug';
 import { getCollection } from 'astro:content';
 import Layout from '../../layouts/Layout.astro';
@@ -356,7 +357,7 @@ const waProp = whatsappLink(x.wa_prop, site.whatsappTemporal);
         {resenaCompra && (
           <figure class="comprador">
             <div class="est" role="img" aria-label={`${resenaCompra.data.estrellas} / 5`}>{'★'.repeat(resenaCompra.data.estrellas)}</div>
-            <blockquote>{resenaCompra.data.texto.trim()}</blockquote>
+            <blockquote lang={idiomaDe(resenaCompra.data.texto)}>{resenaCompra.data.texto.trim()}</blockquote>
             <figcaption><strong>{resenaCompra.data.nombre}</strong>{resenaCompra.data.contexto && <span>{resenaCompra.data.contexto}</span>}</figcaption>
           </figure>
         )}

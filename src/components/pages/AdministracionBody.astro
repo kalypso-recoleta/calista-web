@@ -1,4 +1,5 @@
 ---
+import { idiomaDe } from '../../lib/idioma';
 import Layout from '../../layouts/Layout.astro';
 import WhatsAppButton from '../WhatsAppButton.astro';
 import EstimacionForm from '../EstimacionForm.astro';
@@ -172,7 +173,7 @@ import GuiasRelacionadas from '../GuiasRelacionadas.astro';
         {resenas.map((r) => (
           <figure class="resena">
             <div class="r-estrellas" aria-label="5/5">★★★★★</div>
-            <blockquote>« {r.texto} »</blockquote>
+            <blockquote lang={idiomaDe(r.texto)}>« {r.texto} »</blockquote>
             <figcaption>{r.autor}{r.fuente && <span> · {r.fuente}</span>}</figcaption>
           </figure>
         ))}
