@@ -17,6 +17,16 @@ const minuscula = (s: string) => s.charAt(0).toLowerCase() + s.slice(1);
 /** Ex. « Departamento 2 dorm. en alquiler, Recoleta – Gs. 5.500.000 /mes » */
 export function tituloBien(b: Bien, lang: Lang): string {
   const t = useTranslations(lang);
+  // Lots d'un projet : on cherche le nom du projet (« Lote en Areguá Forest en venta desde USD 25.133 »)
+  if (b.tipo === 'terreno' && b.proyecto && b.precio > 0) {
+    const p = b.proyecto, precio = formatPrecio(b, lang);
+    return {
+      es: `Lote en ${p} en venta desde ${precio}`,
+      fr: `Lot à vendre à ${p}, dès ${precio}`,
+      en: `Plot for sale at ${p} from ${precio}`,
+      pt: `Lote à venda no ${p} desde ${precio}`,
+    }[lang];
+  }
   const partes = [t(`tipo.${b.tipo}`)];
   if (b.dormitorios) partes.push(`${b.dormitorios} ${DORM[lang]}`);
   if (b.tipo === 'terreno' && b.superficie_terreno) partes.push(`${b.superficie_terreno} m²`);
