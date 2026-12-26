@@ -387,7 +387,7 @@ export const RUBRICAS: Record<Lang, Record<RubricaGuia, TextoRubrica>> = {
     comprar: {
       eyebrow: 'For sale',
       titulo: 'Houses and apartments for sale in Asunción',
-      seoTitulo: 'Houses and apartments for sale in Asunción',
+      seoTitulo: 'Houses and apartments for sale in Asunción, Paraguay',
       seoDesc: 'Houses, apartments and offices for sale in Asunción, Luque and Lambaré, with published prices. We support you with the visit, the contract and the deed.',
       intro: 'Houses, apartments and offices in Asunción, Luque and Lambaré, with the price on every listing. We support you with the visit, the contract and the deed (escritura).',
       atajosH: 'What would you like to buy?',
@@ -421,7 +421,7 @@ export const RUBRICAS: Record<Lang, Record<RubricaGuia, TextoRubrica>> = {
     departamentos: {
       eyebrow: 'For sale',
       titulo: 'Apartments for sale in Asunción',
-      seoTitulo: 'Apartments for sale in Asunción: completed and off-plan',
+      seoTitulo: 'Apartments for sale in Asunción, Paraguay',
       seoDesc: 'Apartments for sale in Asunción and Luque: completed, ready to visit, and off-plan, with payment during construction depending on the development.',
       intro: 'Completed apartments you can visit now, and off-plan apartments paid partly during construction, depending on the development. The price is on every listing.',
       atajosH: 'You may also want',
@@ -465,7 +465,7 @@ export const RUBRICAS: Record<Lang, Record<RubricaGuia, TextoRubrica>> = {
     alquilar: {
       eyebrow: 'For rent',
       titulo: 'Apartments for rent in Asunción',
-      seoTitulo: 'Apartments for rent in Asunción',
+      seoTitulo: 'Apartments for rent in Asunción, Paraguay',
       seoDesc: 'Apartments for rent in Asunción with the monthly price on every listing. What you pay when you move in, how to visit, and furnished monthly options.',
       intro: 'Studios and apartments with the monthly price on every listing. We arrange the visit, prepare the lease and carry out the move-in inventory.',
       atajosH: 'What are you looking for?',
@@ -509,7 +509,7 @@ export const RUBRICAS: Record<Lang, Record<RubricaGuia, TextoRubrica>> = {
     terrenos: {
       eyebrow: 'Plots for sale',
       titulo: 'Land for sale in Areguá',
-      seoTitulo: 'Land for sale in Areguá: plots in a gated community',
+      seoTitulo: 'Land for sale in Areguá, Paraguay: gated community plots',
       seoDesc: 'Plots at Areguá Forest, a gated community 32 km from Asunción. From {terreno} in cash, or 20% down and 36 interest-free instalments.',
       intro: 'Today we sell plots at Areguá Forest, a gated community under development 32 km from Asunción. The price, instalments and delivery depend on the stage you choose.',
       atajosH: 'You may also want',

@@ -124,7 +124,7 @@ fr:
     **Sources :** relevé InfoCasas CALISTA du 27/11/2026 ; [grille tarifaire 2026-2027 du Lycée français Marcel-Pagnol](https://lfasu.com/wp-content/uploads/2026/06/Tarifs-2026-2027_LFASU.pdf) ; El Nacional, 1er mars 2026 ; Preciosmundi, juillet 2026 ; AsuGuide, septembre 2026 ; Banque centrale du Paraguay (SPI) ; DNIT (déclaration des espèces).
 en:
   titulo: "How much does it cost to live in Asunción with a child? Rent, school and groceries by neighborhood"
-  titulo_seo: "Living in Asunción with a child: budget by neighborhood"
+  titulo_seo: "Cost of living in Asunción with a child: 2026 budget"
   slug: cost-of-living-in-asuncion-with-a-child
   descripcion: "Rent for a two-bedroom apartment in 12 neighborhoods, the Marcel Pagnol school and groceries: the monthly budget of a family of three and what to have ready on arrival."
   descripcion_seo: "Monthly budget for a family of three in Asunción: rent by neighborhood, school, groceries and the cash to have ready on arrival."

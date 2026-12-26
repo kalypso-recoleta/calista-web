@@ -237,10 +237,10 @@ fr:
     - Observations de terrain de CALISTA Inmobiliaria.
 en:
   titulo: Which neighborhood should you invest in in Asunción? Prices, rents and yields by neighborhood
-  titulo_seo: 'Investing in Asunción: prices and yields by neighborhood'
+  titulo_seo: 'Rental yield in Asunción by neighborhood: prices and rents'
   slug: which-neighborhood-to-invest-in-asuncion
   descripcion: Sale prices, rents and gross yields in 12 Asunción neighborhoods, based on 1,489 InfoCasas listings from Nov 27, 2026, with our on-the-ground view.
-  descripcion_seo: 'Price per m², rents and gross yields in 12 Asunción neighborhoods: a study of 1,489 listings (November 2026) and advice from CALISTA.'
+  descripcion_seo: 'Gross rental yields from 6.2% to 9.5%, prices per m² and rents in 12 Asunción neighborhoods: our study of 1,489 listings (November 2026).'
   esencial:
     - The median asking price ranges from 1,200 USD/m² in the Centro to 2,371 USD/m² in Las Lomas.
     - 'Advertised gross yield: from 6.2% (Mburucuyá) to 8.9% (Las Mercedes) on rentals in guaraníes; from 6.3% to 9.5% (Recoleta) on all listings.'

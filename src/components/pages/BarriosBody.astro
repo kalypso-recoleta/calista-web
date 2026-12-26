@@ -15,6 +15,11 @@ const x = {
   pt: { eyebrow: 'Bairros', h1: 'Imóveis por bairro', lead: 'Escolha um bairro de Assunção ou uma cidade da Grande Assunção e veja todos os nossos imóveis nessa região.', n: (k: number) => `${k} ${k === 1 ? 'imóvel' : 'imóveis'}`, guia: 'Guia do bairro', tabla: 'Qual bairro escolher em Assunção?', tablaLead: 'Cada bairro tem seu perfil. Escolha de acordo com o que você procura: morar, alugar ou investir a longo prazo.', cols: ['Bairro', 'Em poucas palavras', 'Ideal para'] },
 }[lang as 'es' | 'fr' | 'en' | 'pt']!;
 
+// Titre et description Google : en anglais, on vise « best neighborhoods in Asunción » (le tableau de la page y répond)
+const seo = lang === 'en'
+  ? { t: 'Best neighborhoods in Asunción to live, rent or invest', d: 'Compare 12 neighborhoods of Asunción, Paraguay: what each one is like and who it suits, for living, renting out or investing. With our properties in each area.' }
+  : { t: x.h1, d: x.lead };
+
 const zonas = (await zonasConBienes()).map((z) => {
   const conFoto = [...z.bienes].sort((a, b) => Number(estaActivo(b.data)) - Number(estaActivo(a.data)))
     .find((b) => b.data.portada_foto || b.data.imagenes[0]);
@@ -41,7 +46,7 @@ const L2 = (lang as 'es' | 'fr' | 'en' | 'pt') in FILAS[0].t ? (lang as 'es' | '
 const conPagina = new Set(zonas.map((z) => z.slug));
 ---
 
-<Layout title={x.h1} description={x.lead}>
+<Layout title={seo.t} description={seo.d}>
   <section class="section">
     <div class="container">
       <header class="cab">
