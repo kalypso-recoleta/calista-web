@@ -6,6 +6,7 @@
  */
 import Layout from '../../layouts/Layout.astro';
 import { site } from '../../lib/site';
+import { googleAds } from '../../lib/googleAds';
 import { getLangFromUrl, localizePath } from '../../i18n/utils';
 
 interface Props { doc: 'aviso' | 'privacidad' }
@@ -58,7 +59,7 @@ const T: Record<'es' | 'fr' | 'en' | 'pt', Record<'aviso' | 'privacidad', { titl
           'Google: las reseñas de Google que mostramos se cargan desde sus servidores.',
           'Cloudinary: alojamiento de las fotos de las propiedades.',
           'Algunos de estos proveedores están fuera del Paraguay: tus datos pueden ser tratados en otros países.' ] },
-        { h: 'Cookies', p: ['El sitio no utiliza cookies de publicidad ni de seguimiento.'] },
+        { h: 'Cookies', p: googleAds.id ? ['Usamos Google Ads para saber si nuestros anuncios generan contactos. Google puede guardar cookies en tu navegador para esa medición. No hacemos publicidad personalizada. En el Espacio Económico Europeo, el Reino Unido y Suiza, estas cookies están desactivadas.'] : ['El sitio no utiliza cookies de publicidad ni de seguimiento.'] },
         { h: 'Conservación', p: ['Conservamos tus datos el tiempo necesario para atender tu consulta. Si te convertís en cliente, los conservamos durante la relación y el tiempo que exijan nuestras obligaciones legales (contables, tributarias y de prevención del lavado de dinero).'] },
         { h: 'Tus derechos', p: [`Podés pedir en cualquier momento el acceso, la rectificación, la actualización o la supresión de tus datos escribiendo a ${site.email}.`] },
         { h: 'Cambios', p: ['Podemos actualizar esta política; la fecha de la última versión figura al pie de esta página.'] },
@@ -105,7 +106,7 @@ const T: Record<'es' | 'fr' | 'en' | 'pt', Record<'aviso' | 'privacidad', { titl
           'Google : les avis Google affichés sont chargés depuis ses serveurs.',
           'Cloudinary : hébergement des photos des biens.',
           'Certains de ces prestataires sont situés hors du Paraguay : vos données peuvent être traitées dans d’autres pays.' ] },
-        { h: 'Cookies', p: ['Le site n’utilise pas de cookies publicitaires ni de suivi.'] },
+        { h: 'Cookies', p: googleAds.id ? ['Nous utilisons Google Ads pour savoir si nos annonces génèrent des contacts. Google peut enregistrer des cookies dans votre navigateur pour cette mesure. Nous ne faisons pas de publicité personnalisée. Dans l’Espace économique européen, au Royaume-Uni et en Suisse, ces cookies sont désactivés.'] : ['Le site n’utilise pas de cookies publicitaires ni de suivi.'] },
         { h: 'Durée de conservation', p: ['Nous conservons vos données le temps nécessaire pour traiter votre demande. Si vous devenez client, pendant la durée de la relation et celle qu’imposent nos obligations légales (comptables, fiscales et de lutte contre le blanchiment).'] },
         { h: 'Vos droits', p: [`Vous pouvez à tout moment demander l’accès, la rectification, la mise à jour ou la suppression de vos données en écrivant à ${site.email}.`] },
         { h: 'Modifications', p: ['Cette politique peut être mise à jour ; la date de la dernière version figure au bas de la page.'] },
@@ -152,7 +153,7 @@ const T: Record<'es' | 'fr' | 'en' | 'pt', Record<'aviso' | 'privacidad', { titl
           'Google: the Google reviews shown on the site are loaded from its servers.',
           'Cloudinary: hosting of property photos.',
           'Some of these providers are located outside Paraguay: your data may be processed in other countries.' ] },
-        { h: 'Cookies', p: ['The site does not use advertising or tracking cookies.'] },
+        { h: 'Cookies', p: googleAds.id ? ['We use Google Ads to know whether our ads generate enquiries. Google may store cookies in your browser for this measurement. We do not use personalised advertising. In the European Economic Area, the United Kingdom and Switzerland, these cookies are turned off.'] : ['The site does not use advertising or tracking cookies.'] },
         { h: 'Retention', p: ['We keep your data for as long as needed to handle your enquiry. If you become a client, for the duration of the relationship and as long as our legal obligations require (accounting, tax and anti-money-laundering).'] },
         { h: 'Your rights', p: [`You may at any time request access to, correction, update or deletion of your data by writing to ${site.email}.`] },
         { h: 'Changes', p: ['We may update this policy; the date of the latest version is shown at the bottom of this page.'] },
@@ -199,7 +200,7 @@ const T: Record<'es' | 'fr' | 'en' | 'pt', Record<'aviso' | 'privacidad', { titl
           'Google: as avaliações do Google que exibimos são carregadas dos servidores dele.',
           'Cloudinary: hospedagem das fotos dos imóveis.',
           'Alguns desses fornecedores estão fora do Paraguai: os seus dados podem ser tratados em outros países.' ] },
-        { h: 'Cookies', p: ['O site não usa cookies de publicidade nem de rastreamento.'] },
+        { h: 'Cookies', p: googleAds.id ? ['Usamos o Google Ads para saber se os nossos anúncios geram contatos. O Google pode armazenar cookies no seu navegador para essa medição. Não fazemos publicidade personalizada. No Espaço Econômico Europeu, no Reino Unido e na Suíça, esses cookies ficam desativados.'] : ['O site não usa cookies de publicidade nem de rastreamento.'] },
         { h: 'Conservação', p: ['Guardamos os seus dados pelo tempo necessário para atender à sua consulta. Se você se tornar cliente, nós os guardamos durante a relação e pelo tempo exigido pelas nossas obrigações legais (contábeis, tributárias e de prevenção à lavagem de dinheiro).'] },
         { h: 'Os seus direitos', p: [`Você pode pedir a qualquer momento o acesso, a retificação, a atualização ou a exclusão dos seus dados escrevendo para ${site.email}.`] },
         { h: 'Alterações', p: ['Podemos atualizar esta política; a data da última versão aparece no final desta página.'] },
