@@ -489,6 +489,11 @@ status = 301
   status = 410
 
 [[redirects]]
+  from = "/venta-venta-triplex-en-villa-aurelia-asuncion-barrio-aurelia-asuncion-12.html"
+  to = "/404.html"
+  status = 410
+
+[[redirects]]
   from = "/venta-casa-en-venta-en-mburucuya-barrio-mburucuya-asuncion-16.html"
   to = "/404.html"
   status = 410
