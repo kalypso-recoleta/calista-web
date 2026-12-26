@@ -10,7 +10,7 @@ precio: 84000
 moneda: USD
 periodo: total
 ciudad: Asunción
-barrio: Ycua Satí
+barrio: Ycuá Satí
 ubicacion: https://maps.app.goo.gl/Cgv6fJptdLNb828RA
 banos: 1
 cocheras: 1

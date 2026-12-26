@@ -19,6 +19,7 @@ const year = new Date().getFullYear();
     <div class="col">
       <h4>{t('footer.propiedades')}</h4>
       <a href={L('/comprar')}>{t('nav.comprar')}</a>
+      <a href={L('/departamentos-en-venta')}>{({ es: 'Departamentos en venta', fr: 'Appartements à vendre', en: 'Apartments for sale', pt: 'Apartamentos à venda' } as Record<string, string>)[lang] ?? 'Departamentos en venta'}</a>
       <a href={L('/alquilar')}>{t('nav.alquilar')}</a>
       <a href={L('/alquiler-temporal')}>{t('temp.title')}</a>
       <a href={L('/desarrollos')}>{t('footer.desarrollos')}</a>

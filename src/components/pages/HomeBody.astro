@@ -13,6 +13,7 @@ import { formatPrecio, formatUbicacion } from '../../lib/format';
 import { getLangFromUrl, useTranslations, localizePath } from '../../i18n/utils';
 import { zonasConBienes } from '../../lib/barrios';
 import { localizar } from '../../lib/traduccion';
+import { PUERTAS } from '../../i18n/rubricas';
 
 const lang = getLangFromUrl(Astro.url);
 const t = useTranslations(lang);
@@ -38,13 +39,15 @@ const resenas = (await getCollection('resenas'))
   .sort((a, b) => +b.data.fecha - +a.data.fecha)
   .slice(0, 3);
 
-const categorias = [
-  { href: '/comprar', label: t('home.cat_comprar'), desc: t('home.cat_comprar_d') },
-  { href: '/alquilar', label: t('home.cat_alquilar'), desc: t('home.cat_alquilar_d') },
-  { href: '/alquiler-temporal', label: t('home.cat_temporal'), desc: t('home.cat_temporal_d') },
-  { href: '/desarrollos', label: t('home.cat_desarrollos'), desc: t('home.cat_desarrollos_d') },
-  { href: '/terrenos', label: t('home.cat_terrenos'), desc: t('home.cat_terrenos_d') },
-];
+// « ¿Qué necesitás? » : acheter, louer, faire gérer (textes dans src/i18n/rubricas.ts)
+const p = PUERTAS[lang as 'es' | 'fr' | 'en' | 'pt'];
+const recientes = [...activos].sort((a, b) => +b.data.fecha - +a.data.fecha);
+// À vendre : les biens cochés « destacado » dans l'admin (projets compris), puis les plus récents déjà construits
+const enVenta = recientes
+  .filter((b) => b.data.operacion === 'venta' && b.data.estado === 'disponible' && (b.data.destacado || (!b.data.desarrollo && b.data.tipo !== 'terreno')))
+  .sort((a, b) => Number(!!b.data.destacado) - Number(!!a.data.destacado))
+  .slice(0, 3);
+const enAlquiler = recientes.filter((b) => b.data.operacion === 'alquiler' && b.data.estado === 'disponible').slice(0, 3);
 
 // Messages WhatsApp : volontairement en espagnol (l'agence les lit en espagnol).
 const zonas = await zonasConBienes();
@@ -79,7 +82,6 @@ const H = {
     f_acepto: 'Acepto que CALISTA me contacte sobre mi propiedad.',
     f_enviar: 'Quiero mi estimación',
     res_t: 'Lo que dicen nuestros clientes',
-    dest_t: 'Propiedades destacadas',
     pasos_t: 'Cómo administramos tu propiedad',
     pasos_d: 'Con nuestro propio software: cada cobro y cada gasto queda registrado, guaraníes y dólares por separado.',
     pasos: [['Precio y publicación', 'Te damos el precio real de mercado y publicamos tu propiedad en nuestros canales.'], ['Inquilino y contrato', 'Visitas, selección, garantías verificadas e inventario con fotos.'], ['Cobro y transferencia', 'Cobramos el alquiler y te lo transferimos el día 10 de cada mes.'], ['Rendición mensual', 'Recibís el detalle de lo cobrado y lo pagado, sin tener que pedirlo.']],
@@ -127,7 +129,6 @@ const H = {
     f_acepto: 'J’accepte que CALISTA me contacte au sujet de mon bien.',
     f_enviar: 'Recevoir mon estimation',
     res_t: 'Ce que disent nos clients',
-    dest_t: 'Biens à la une',
     pasos_t: 'Comment nous gérons votre bien',
     pasos_d: 'Avec notre propre logiciel : chaque encaissement et chaque dépense sont enregistrés, guaraníes et dollars séparés.',
     pasos: [['Prix et annonce', 'Nous vous donnons le vrai prix du marché et publions votre bien sur nos canaux.'], ['Locataire et bail', 'Visites, sélection, garanties vérifiées et état des lieux avec photos.'], ['Encaissement et virement', 'Nous encaissons le loyer et vous le virons le 10 de chaque mois.'], ['Relevé mensuel', 'Vous recevez le détail de ce qui a été encaissé et payé, sans avoir à le demander.']],
@@ -175,7 +176,6 @@ const H = {
     f_acepto: 'I agree that CALISTA may contact me about my property.',
     f_enviar: 'Get my estimate',
     res_t: 'What our clients say',
-    dest_t: 'Featured properties',
     pasos_t: 'How we manage your property',
     pasos_d: 'With our own software: every payment and every expense is recorded, guaraníes and dollars kept separate.',
     pasos: [['Price and listing', 'We give you the real market price and list your property on our channels.'], ['Tenant and lease', 'Viewings, screening, verified guarantees and a photo inventory.'], ['Collection and transfer', 'We collect the rent and transfer it to you on the 10th of every month.'], ['Monthly statement', 'You receive the detail of what was collected and paid, without having to ask.']],
@@ -223,7 +223,6 @@ const H = {
     f_acepto: 'Aceito que a CALISTA entre em contato comigo sobre o meu imóvel.',
     f_enviar: 'Quero a minha estimativa',
     res_t: 'O que dizem os nossos clientes',
-    dest_t: 'Imóveis em destaque',
     pasos_t: 'Como administramos o seu imóvel',
     pasos_d: 'Com o nosso próprio software: cada recebimento e cada despesa ficam registrados, com guaranis e dólares separados.',
     pasos: [['Preço e anúncio', 'Indicamos o preço real de mercado e anunciamos o seu imóvel nos nossos canais.'], ['Inquilino e contrato', 'Visitas, seleção, garantias verificadas e vistoria com fotos.'], ['Cobrança e transferência', 'Cobramos o aluguel e transferimos para você no dia 10 de cada mês.'], ['Prestação de contas mensal', 'Você recebe o detalhe do que foi recebido e pago, sem precisar pedir.']],
@@ -297,6 +296,22 @@ const waProp = whatsappLink(x.wa_prop, site.whatsappTemporal);
     <div class="container"><ul>{x.tira.map((v) => <li>{v}</li>)}</ul></div>
   </div>
 
+  <!-- TROIS ENTRÉES : acheter, louer, faire gérer -->
+  <section class="section puertas-sec">
+    <div class="container">
+      <h2>{p.h}</h2>
+      <div class="puertas">
+        {p.puertas.map((d) => (
+          <div class="puerta">
+            <h3><a href={L(d.href)}>{d.t}</a></h3>
+            <p>{d.d}</p>
+            <ul>{d.links.map(([href, label]) => <li><a href={href.startsWith('#') ? href : L(href)}>{label}</a></li>)}</ul>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
   <!-- PROPRIÉTAIRES + ESTIMATION DE LOYER -->
   <section class="section prop-sec" id="propietarios">
     <div class="container prop-grid">
@@ -314,6 +329,39 @@ const waProp = whatsappLink(x.wa_prop, site.whatsappTemporal);
     </div>
   </section>
 
+  <!-- À VENDRE -->
+  {enVenta.length > 0 && (
+    <section class="section lista-sec">
+      <div class="container">
+        <header class="row-head">
+          <div>
+            <p class="eyebrow">{p.venta_e}</p>
+            <h2>{p.venta_h}</h2>
+          </div>
+          <a href={L('/comprar')} class="ver-todo">{p.venta_todas}</a>
+        </header>
+        <div class="grid-biens">{enVenta.map((bien) => <PropertyCard bien={bien} />)}</div>
+      </div>
+    </section>
+  )}
+
+  <!-- À LOUER -->
+  {enAlquiler.length > 0 && (
+    <section class="section lista-sec">
+      <div class="container">
+        <header class="row-head">
+          <div>
+            <p class="eyebrow">{p.alq_e}</p>
+            <h2>{p.alq_h}</h2>
+          </div>
+          <a href={L('/alquilar')} class="ver-todo">{p.alq_todas}</a>
+        </header>
+        <div class="grid-biens">{enAlquiler.map((bien) => <PropertyCard bien={bien} />)}</div>
+        <p class="temporal"><a class="link" href={L('/alquiler-temporal')}>{p.alq_temporal} →</a></p>
+      </div>
+    </section>
+  )}
+
   <!-- AVIS (Google en direct, sinon avis saisis dans l'admin) -->
   <section class="section resenas-section">
     <div class="container">
@@ -325,35 +373,6 @@ const waProp = whatsappLink(x.wa_prop, site.whatsappTemporal);
         <a href={L('/resenas')} class="ver-todo">{t('common.ver_todas')}</a>
       </header>
       <Testimonios resenas={resenas} reemplazar />
-    </div>
-  </section>
-
-  <!-- CATÉGORIES + BIENS À LA UNE -->
-  <section class="section cats-section">
-    <div class="container">
-      <header class="row-head">
-        <div>
-          <p class="eyebrow">{t('home.destacados_eyebrow')}</p>
-          <h2>{x.dest_t}</h2>
-        </div>
-        <a href={L('/comprar')} class="ver-todo">{t('common.ver_todas')}</a>
-      </header>
-      <div class="cats">
-        {
-          categorias.map((c) => (
-            <a href={L(c.href)} class="cat">
-              <span class="cat-label">{c.label}</span>
-              <span class="cat-desc">{c.desc}</span>
-              <span class="cat-arrow" aria-hidden="true">→</span>
-            </a>
-          ))
-        }
-      </div>
-      {destacados.length > 0 && (
-        <div class="grid-biens dest">
-          {destacados.map((bien) => <PropertyCard bien={bien} />)}
-        </div>
-      )}
     </div>
   </section>
 
@@ -370,7 +389,7 @@ const waProp = whatsappLink(x.wa_prop, site.whatsappTemporal);
             <a href={L('/barrios')} class="ver-todo">{zTxt[2]}</a>
           </header>
           <ul class="zonas-chips">
-            {zonas.map((z) => <li><a href={L(`/barrios/${z.slug}`)}>{z.nombre} <span>{z.bienes.length}</span></a></li>)}
+            {zonas.map((z) => <li><a href={L(`/barrios/${z.slug}`)}>{z.nombre}{z.bienes.length > 0 && <Fragment> <span>{z.bienes.length}</span></Fragment>}</a></li>)}
           </ul>
         </div>
       </section>
@@ -435,6 +454,18 @@ const waProp = whatsappLink(x.wa_prop, site.whatsappTemporal);
     </div>
   </section>
 
+  <!-- QUESTIONS D'ACHETEURS ET DE LOCATAIRES -->
+  <section class="section faq-sec">
+    <div class="container faq-c">
+      <div class="faq-cab">
+        <h2>{p.faqH}</h2>
+      </div>
+      <div class="faq">
+        {p.faq.map(([q, a]) => <details><summary>{q}</summary><p>{a}</p></details>)}
+      </div>
+    </div>
+  </section>
+
   <!-- APPEL FINAL -->
   <section class="fin">
     <div class="container fin-c">
@@ -451,6 +482,16 @@ const waProp = whatsappLink(x.wa_prop, site.whatsappTemporal);
 </Layout>
 
 <style>
+  .puertas-sec h2 { margin-bottom: 1.2rem; }
+  .puertas { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.1rem; }
+  .puerta { background: #fff; border: 1px solid var(--line); border-top: 4px solid var(--violet); border-radius: var(--radius); box-shadow: var(--shadow); padding: 1.4rem 1.5rem; }
+  .puerta h3 { margin: 0 0 0.3rem; font-size: 1.6rem; }
+  .puerta h3 a { color: var(--violet); text-decoration: none; }
+  .puerta p { margin: 0 0 0.8rem; color: var(--muted); }
+  .puerta ul { list-style: none; margin: 0; padding: 0; }
+  .puerta li a { display: block; padding: 0.5rem 0; border-top: 1px solid var(--line); font-weight: 600; color: var(--violet); }
+  .lista-sec { padding-top: 0; }
+  .temporal { margin: 1.4rem 0 0; }
   .zonas-section { padding-top: 0; }
   .zonas-chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.6rem; }
   .zonas-chips a { display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.55rem 1rem; border: 1px solid var(--line); border-radius: 999px; background: #fff; color: var(--brand); font-weight: 600; text-decoration: none; }
@@ -527,9 +568,6 @@ const waProp = whatsappLink(x.wa_prop, site.whatsappTemporal);
     font-size: 0.82rem;
     color: var(--muted);
   }
-  .cats-section {
-    padding-block: 0;
-  }
   .adm-section {
     padding-bottom: 0;
   }
@@ -591,48 +629,6 @@ const waProp = whatsappLink(x.wa_prop, site.whatsappTemporal);
       grid-template-columns: 1fr;
       gap: 1.4rem;
     }
-  }
-  .cats {
-    display: grid;
-    grid-template-columns: repeat(5, 1fr);
-    gap: 1rem;
-  }
-  .cat {
-    display: flex;
-    flex-direction: column;
-    gap: 0.2rem;
-    padding: 1.3rem 1.4rem;
-    background: var(--surface);
-    border: 1px solid var(--line);
-    border-top: 2px solid var(--violet); /* liseré violet, comme les « tarjetas » du logiciel */
-    border-radius: var(--radius);
-    color: var(--ink);
-    position: relative;
-    transition: border-color 0.15s, transform 0.15s;
-  }
-  .cat:hover {
-    text-decoration: none;
-    border-color: var(--violet);
-    transform: translateY(-2px);
-  }
-  .cat-label {
-    font-family: var(--display);
-    font-size: 1.3rem;
-    font-weight: 600;
-  }
-  .cat-desc {
-    font-size: 0.86rem;
-    color: var(--muted);
-  }
-  .cat-arrow {
-    position: absolute;
-    top: 1.3rem;
-    right: 1.3rem;
-    color: var(--violet);
-    transition: transform 0.15s;
-  }
-  .cat:hover .cat-arrow {
-    transform: translateX(3px);
   }
   .row-head {
     display: flex;
@@ -759,14 +755,6 @@ const waProp = whatsappLink(x.wa_prop, site.whatsappTemporal);
     .hero-media {
       order: 2;
     }
-    .cats {
-      grid-template-columns: 1fr 1fr;
-    }
-  }
-  @media (max-width: 520px) {
-    .cats {
-      grid-template-columns: 1fr;
-    }
   }
 
   /* ——— Accueil « deux portes » ——— */
@@ -784,8 +772,6 @@ const waProp = whatsappLink(x.wa_prop, site.whatsappTemporal);
   .sl { font-size: 0.85rem; color: var(--muted); line-height: 1.35; }
   .nota { font-size: 0.92rem; color: var(--muted); margin: 0 0 0.6rem; }
   .link { color: var(--violet); font-weight: 600; text-decoration: none; }
-  .cats-section .cats { margin-bottom: 1.6rem; }
-  .cats-section { padding-bottom: clamp(2.5rem, 5vw, 4rem); }
   .suc-sec { padding-block: clamp(1.5rem, 3vw, 2.5rem) clamp(0.75rem, 1.5vw, 1.25rem); }
   /* La FAQ suit directement l'encadré Successions : écart réduit */
   .faq-sec { padding-top: clamp(1.25rem, 2.5vw, 2rem); }

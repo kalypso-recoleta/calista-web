@@ -30,6 +30,13 @@ const wa = whatsappLink(`Hola Calista, leí el artículo "${guia.data.titulo}" y
 // Autres articles : d'abord ceux du même thème, puis de la même catégorie (guide / actualité), puis les plus récents
 const proximidad = (g: { entry: CollectionEntry<'guias'> }) => (guia.data.tema && g.entry.data.tema === guia.data.tema ? 2 : 0) + (g.entry.data.categoria === guia.data.categoria ? 1 : 0);
 const otras = (await guiasPublicadas()).filter((g) => g.slug !== slug).sort((a, b) => proximidad(b) - proximidad(a)).slice(0, 3).map((g) => ({ href: hrefGuia(g.entry, lang), titulo: localizar(g.entry.data, lang).titulo }));
+// Articles du thème « comprar » seulement : liens vers les biens à vendre (les articles pour propriétaires ne changent pas)
+const enVenta = guia.data.tema === 'comprar' ? {
+  es: { h: 'Propiedades en venta con CALISTA', l: [['/departamentos-en-venta', 'Departamentos en venta en Asunción'], ['/comprar', 'Casas y oficinas en venta'], ['/desarrollos', 'Departamentos en pozo'], ['/terrenos/aregua-forest', 'Lotes en Areguá Forest']] },
+  fr: { h: 'Biens à vendre avec CALISTA', l: [['/departamentos-en-venta', 'Appartements à vendre à Asunción'], ['/comprar', 'Maisons et bureaux à vendre'], ['/desarrollos', 'Appartements sur plan'], ['/terrenos/aregua-forest', 'Lots à Areguá Forest']] },
+  en: { h: 'Properties for sale with CALISTA', l: [['/departamentos-en-venta', 'Apartments for sale in Asunción'], ['/comprar', 'Houses and offices for sale'], ['/desarrollos', 'Off-plan apartments'], ['/terrenos/aregua-forest', 'Plots at Areguá Forest']] },
+  pt: { h: 'Imóveis à venda com a CALISTA', l: [['/departamentos-en-venta', 'Apartamentos à venda em Assunção'], ['/comprar', 'Casas e escritórios à venda'], ['/desarrollos', 'Apartamentos na planta'], ['/terrenos/aregua-forest', 'Lotes no Areguá Forest']] },
+}[lang as 'es' | 'fr' | 'en' | 'pt'] : undefined;
 const url = new URL(Astro.url.pathname, Astro.site).toString();
 // Auteure des articles (signature visible + données structurées)
 const AUTORA = 'Hélène Montourcy';
@@ -90,6 +97,12 @@ const fmt = (f: Date) => f.toLocaleDateString(locale, { day: 'numeric', month: '
       <div class="prose">
         {html ? <Fragment set:html={html} /> : <Content />}
       </div>
+      {enVenta && (
+        <nav class="en-venta" aria-label={enVenta.h}>
+          <h2>{enVenta.h}</h2>
+          <ul>{enVenta.l.map(([href, label]) => <li><a href={L(href)}>{label} →</a></li>)}</ul>
+        </nav>
+      )}
       <aside class="autora" aria-label={bioTxt}>
         <img src="/equipo/helene-montourcy.jpg" alt={AUTORA} width="72" height="72" loading="lazy" />
         <div>
@@ -135,6 +148,10 @@ const fmt = (f: Date) => f.toLocaleDateString(locale, { day: 'numeric', month: '
 </Layout>
 
 <style>
+  .en-venta { margin: 2rem 0; padding: 1.2rem 1.4rem; background: var(--violet-soft); border: 1px solid var(--line); border-left: 4px solid var(--violet); border-radius: var(--radius); }
+  .en-venta h2 { margin: 0 0 0.6rem; font-size: 1.5rem; }
+  .en-venta ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 0.3rem 1.2rem; }
+  .en-venta a { font-weight: 600; }
   .art > * { max-width: 780px; } /* colonne de lecture alignée à gauche */
   .migas { margin: 0 0 1rem; font-size: 0.92rem; }
   .migas { display: flex; align-items: center; gap: 0.8rem; }

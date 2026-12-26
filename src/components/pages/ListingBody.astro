@@ -8,13 +8,16 @@ import PanelDestacados from '../temporal/PanelDestacados.astro';
 import { hayPanel } from '../temporal/datos';
 import BannerKalypso from '../BannerKalypso.astro';
 import GuiaPozo from './GuiaPozo.astro';
+import RubricaExtra from './RubricaExtra.astro';
+import PropertyCard from '../PropertyCard.astro';
+import { RUBRICAS, type RubricaGuia } from '../../i18n/rubricas';
 import { POZO } from '../../i18n/pozo';
 import { precioUsd } from '../../lib/euros';
 import { esKalypso } from '../../lib/desarrollos';
 import { getLangFromUrl, useTranslations, localizePath } from '../../i18n/utils';
 
 interface Props {
-  kind: 'comprar' | 'alquilar' | 'terrenos' | 'desarrollos' | 'kalypso';
+  kind: 'comprar' | 'departamentos' | 'alquilar' | 'terrenos' | 'desarrollos' | 'kalypso';
 }
 const { kind } = Astro.props;
 
@@ -28,6 +31,9 @@ if (kind === 'comprar') {
   biens = todos.filter(
     (b) => b.data.operacion === 'venta' && b.data.tipo !== 'terreno' && !b.data.desarrollo
   );
+} else if (kind === 'departamentos') {
+  // Departamentos en venta : terminés d'abord ; ceux « en pozo » dans une deuxième liste, plus bas
+  biens = todos.filter((b) => b.data.operacion === 'venta' && b.data.tipo === 'departamento' && !b.data.desarrollo);
 } else if (kind === 'alquilar') {
   biens = todos.filter((b) => b.data.operacion === 'alquiler');
 } else if (kind === 'terrenos') {
@@ -46,27 +52,55 @@ if (kind === 'comprar') {
     a.data.precio - b.data.precio || (a.data.superficie_construida ?? 0) - (b.data.superficie_construida ?? 0));
 }
 if (kind !== 'desarrollos' && kind !== 'kalypso') biens = biens.sort((a, b) => +b.data.fecha - +a.data.fecha);
+// Alquilar : les biens déjà loués passent dans une liste à part, sous les disponibles
+const yaAlquilados = kind === 'alquilar' ? biens.filter((b) => b.data.estado === 'alquilado') : [];
+if (yaAlquilados.length > 0 && yaAlquilados.length < biens.length) biens = biens.filter((b) => b.data.estado !== 'alquilado');
+const segunda = kind === 'departamentos'
+  ? todos.filter((b) => b.data.desarrollo && b.data.tipo === 'departamento' && !esKalypso(b.data)).sort((a, b) => a.data.precio - b.data.precio)
+  : biens.some((b) => b.data.estado === 'alquilado') ? [] : yaAlquilados;
 const enPozo = kind === 'desarrollos' || kind === 'kalypso';
 
 const mostrarDormitorios = kind !== 'terrenos';
 const mostrarBanos = kind !== 'terrenos' && !enPozo;
 
-// Bande « Destacados » sous les filtres (rien du tout s'il n'y en a pas)
-const conPanel = kind === 'kalypso' ? false : await hayPanel(kind);
+// Bande « Destacados » sous les filtres (rien s'il n'y en a pas, ou si la liste est si courte que le bandeau la répéterait)
+const conPanel = kind === 'kalypso' ? false : kind === 'departamentos' || biens.length <= 3 ? false : await hayPanel(kind);
 
-const eyebrow = t(`lista.${kind}_eyebrow`);
+// Textes des pages Comprar, Departamentos en venta, Alquilar et Terrenos (src/i18n/rubricas.ts)
+const x = kind in RUBRICAS[lang] ? RUBRICAS[lang][kind as RubricaGuia] : undefined;
+const masBajo = (f: (d: (typeof todos)[number]['data']) => boolean) => {
+  const p = todos.filter((b) => b.data.operacion === 'venta' && b.data.estado === 'disponible' && b.data.moneda === 'USD' && b.data.precio > 0 && f(b.data)).map((b) => b.data.precio);
+  return p.length ? precioUsd(Math.min(...p), lang) : t('tar.consultar');
+};
+const precios = {
+  pozo: masBajo((d) => !!d.desarrollo && !esKalypso(d)),
+  terreno: masBajo((d) => d.tipo === 'terreno'),
+  terminado: masBajo((d) => d.tipo === 'departamento' && !d.desarrollo),
+};
+const conPrecio = (s: string) => s.replace(/\{(\w+)\}/g, (todo, k) => precios[k as keyof typeof precios] ?? todo);
+// Description Google : prix en dollars seulement (la conversion en euros l'allongerait trop)
+const sinEuros = (s: string) => conPrecio(s).replace(/ \(environ [^)]*\)/g, '');
+const TX2 = {
+  es: { terminados: 'Terminados, para visitar ahora', pozo: 'En pozo, con pago durante la obra', alquilados: 'Ya alquilados' },
+  fr: { terminados: 'Terminés, à visiter maintenant', pozo: 'Sur plan, avec paiement pendant les travaux', alquilados: 'Déjà loués' },
+  en: { terminados: 'Completed, ready to visit', pozo: 'Off-plan, paid during construction', alquilados: 'Already rented' },
+  pt: { terminados: 'Prontos, para visitar agora', pozo: 'Na planta, com pagamento durante a obra', alquilados: 'Já alugados' },
+}[lang];
+
+const eyebrow = x?.eyebrow ?? t(`lista.${kind}_eyebrow`);
 
 // /desarrollos/ : page guide « Comprar en pozo » (prix, étapes, risques, FAQ) sous les programmes
 const enUsd = biens.filter((b) => b.data.moneda === 'USD' && b.data.precio > 0);
 const guia = kind === 'desarrollos' && enUsd.length > 0 ? POZO[lang] : undefined;
 const desde = guia ? precioUsd(Math.min(...enUsd.map((b) => b.data.precio)), lang) : '';
-const titulo = guia?.titulo ?? t(`lista.${kind}_title`);
-const intro = guia?.intro.replace('{desde}', desde) ?? t(`lista.${kind}_intro`);
-const seoTitulo = guia?.seoTitulo ?? titulo;
-const seoDesc = guia?.seoDesc ?? intro;
+const titulo = guia?.titulo ?? x?.titulo ?? t(`lista.${kind}_title`);
+const intro = guia?.intro.replace('{desde}', desde) ?? (x ? conPrecio(x.intro) : t(`lista.${kind}_intro`));
+const seoTitulo = guia?.seoTitulo ?? x?.seoTitulo ?? titulo;
+const seoDesc = guia?.seoDesc ?? (x ? sinEuros(x.seoDesc) : intro);
+const zona = !guia && !x;
 ---
 
-<Layout zona={!guia} tituloCompleto={!!guia} title={seoTitulo} description={seoDesc}>
+<Layout zona={zona} tituloCompleto={!!guia} title={seoTitulo} description={seoDesc}>
   <ListadoBiens
     eyebrow={eyebrow}
     titulo={titulo}
@@ -77,7 +111,7 @@ const seoDesc = guia?.seoDesc ?? intro;
     sinFiltros={enPozo}
     ocultarVacia={kind === 'desarrollos'}
     volver={kind === 'kalypso' ? { href: localizePath('/desarrollos', lang), label: t('nav.desarrollos') } : undefined}
-    tituloLista={kind === 'kalypso' ? t('des.modelos') : guia ? guia.lista : kind === 'desarrollos' && biens.length > 0 ? t('des.otros') : undefined}
+    tituloLista={kind === 'departamentos' ? TX2.terminados : kind === 'kalypso' ? t('des.modelos') : guia ? guia.lista : kind === 'desarrollos' && biens.length > 0 ? t('des.otros') : undefined}
   >
     {guia && <p class="lead" style="max-width:none">{guia.lead}</p>}
     {conPanel && <PanelDestacados slot="destacados" rubrica={kind} />}
@@ -87,7 +121,18 @@ const seoDesc = guia?.seoDesc ?? intro;
       : kind === 'kalypso' ? <PresentacionEdificio slot="intro" />
       : kind === 'terrenos' ? <BannerAregua slot="intro" /> : null}
   </ListadoBiens>
+  {segunda.length > 0 && (
+    <section class="section pegada">
+      <div class="container">
+        <h2 class="titulo-lista">{kind === 'departamentos' ? TX2.pozo : TX2.alquilados}</h2>
+        <div class="grid-biens">{segunda.map((bien) => <PropertyCard bien={bien} />)}</div>
+      </div>
+    </section>
+  )}
+  {x && <RubricaExtra rubrica={kind as RubricaGuia} precios={precios} biens={[...biens, ...(kind === 'departamentos' ? segunda : [])].filter((b) => b.data.estado === 'disponible')} />}
   {guia && <GuiaPozo biens={enUsd} desde={desde} />}
 </Layout>
 
-
+<style>
+  .titulo-lista { margin: 0 0 1.3rem; padding-left: 0.9rem; border-left: 4px solid var(--violet); }
+</style>

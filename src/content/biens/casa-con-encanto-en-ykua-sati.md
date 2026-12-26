@@ -1,5 +1,5 @@
 ---
-titulo: "Casa 3 dorm · 270 m² – Ykuá Satí"
+titulo: "Casa 3 dorm · 270 m² – Ycuá Satí"
 operacion: venta
 tipo: casa
 estado: disponible
@@ -10,7 +10,7 @@ precio: 550000
 moneda: USD
 periodo: total
 ciudad: Asunción
-barrio: Ykua Sati
+barrio: Ycuá Satí
 dormitorios: 3
 banos: 3
 cocheras: 2
@@ -49,15 +49,15 @@ imagenes:
   - /uploads/b828aa6e-49be-4acb-bf8a-55774ed89725.JPG
   - /uploads/c6e852d2-0e52-4b40-97c6-09de8c57f496.JPG
 descripcion: |-
-  Casa con encanto en Ycua Satí 
+  Casa con encanto en Ycuá Satí 
 
   Una propiedad excepcional que combina la calidez de la arquitectura tradicional con una vida orientada al jardín. Construida en 1998 y mantenida en perfecto estado, ofrece 270 m² construidos sobre un terreno de 531 m².
 fecha: 2026-07-09T14:01
 fr:
-  titulo: "Maison 3 ch. · 270 m² – Ykuá Satí"
+  titulo: "Maison 3 ch. · 270 m² – Ycuá Satí"
   descripcion: 'Une propriété exceptionnelle qui allie la chaleur de l''architecture traditionnelle à une vie tournée vers le jardin. Construite en 1998 et parfaitement entretenue : 270 m² construits sur un terrain de 531 m².'
   cuerpo: |-
-    Maison de charme à Ycua Satí
+    Maison de charme à Ycuá Satí
 
     Une propriété exceptionnelle qui allie la chaleur de l'architecture traditionnelle à une vie tournée vers le jardin. Construite en 1998 et parfaitement entretenue, elle offre 270 m² construits sur un terrain de 531 m².
 
@@ -67,16 +67,16 @@ fr:
 
     🏡 270 m² · Terrain 531 m² · 3 chambres · 3 salles de bain · Piscine
 
-    📍 Quartier Ykua Satí, Asunción
+    📍 Quartier Ycuá Satí, Asunción
 
     💵 USD 550 000
 
     📩 Prenez rendez-vous pour une visite.
 en:
-  titulo: "3-bed house · 270 m² – Ykuá Satí"
+  titulo: "3-bed house · 270 m² – Ycuá Satí"
   descripcion: 'An exceptional property combining the warmth of traditional architecture with garden-oriented living. Built in 1998 and kept in perfect condition: 270 m² built on a 531 m² plot.'
   cuerpo: |-
-    Charming house in Ycua Satí
+    Charming house in Ycuá Satí
 
     An exceptional property combining the warmth of traditional architecture with garden-oriented living. Built in 1998 and kept in perfect condition, it offers 270 m² built on a 531 m² plot.
 
@@ -86,16 +86,16 @@ en:
 
     🏡 270 m² · Plot 531 m² · 3 bed · 3 bath · Pool
 
-    📍 Ykua Satí, Asunción
+    📍 Ycuá Satí, Asunción
 
     💵 USD 550,000
 
     📩 Book your visit.
 pt:
-  titulo: "Casa 3 quartos · 270 m² – Ykuá Satí"
+  titulo: "Casa 3 quartos · 270 m² – Ycuá Satí"
   descripcion: 'Um imóvel excepcional que une o aconchego da arquitetura tradicional a uma vida voltada para o jardim. Construída em 1998 e em perfeito estado: 270 m² construídos em um terreno de 531 m².'
   cuerpo: |-
-    Casa charmosa em Ycua Satí
+    Casa charmosa em Ycuá Satí
 
     Um imóvel excepcional que une o aconchego da arquitetura tradicional a uma vida voltada para o jardim. Construída em 1998 e mantida em perfeito estado, oferece 270 m² construídos em um terreno de 531 m².
 
@@ -105,14 +105,14 @@ pt:
 
     🏡 270 m² · Terreno 531 m² · 3 quartos · 3 banheiros · Piscina
 
-    📍 Bairro Ykua Satí, Assunção
+    📍 Bairro Ycuá Satí, Assunção
 
     💵 USD 550.000
 
     📩 Agende a sua visita.
 ---
 
-Casa con encanto en Ycua Satí 
+Casa con encanto en Ycuá Satí 
 
 Una propiedad excepcional que combina la calidez de la arquitectura tradicional con una vida orientada al jardín. Construida en 1998 y mantenida en perfecto estado, ofrece 270 m² construidos sobre un terreno de 531 m².
 
@@ -122,7 +122,7 @@ En planta alta, 3 dormitorios (1 en suite), estar privado y una amplia terraza c
 
 🏡 270 m² · Terreno 531 m² · 3 dorm · 3 baños · Piscina
 
-📍 Barrio Ykua Satí, Asunción
+📍 Barrio Ycuá Satí, Asunción
 
 💵 USD 550.000
 

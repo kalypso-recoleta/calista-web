@@ -19,11 +19,13 @@ const { alternos } = Astro.props as { alternos?: Partial<Record<string, string>>
 // Le Podcast est sous « Blog ». Reseñas, Historia et FAQ sont dans le menu mobile et le pied de page.
 const PROPIETARIOS = { es: 'Propietarios', fr: 'Propriétaires', en: 'Owners', pt: 'Proprietários' }[lang as 'es' | 'fr' | 'en' | 'pt'];
 const CASAS = { es: 'Casas, departamentos y oficinas', fr: 'Maisons, appartements et bureaux', en: 'Houses, apartments and offices', pt: 'Casas, apartamentos e escritórios' }[lang as 'es' | 'fr' | 'en' | 'pt'];
+const DEPTOS = { es: 'Departamentos en venta', fr: 'Appartements à vendre', en: 'Apartments for sale', pt: 'Apartamentos à venda' }[lang as 'es' | 'fr' | 'en' | 'pt'];
 const nav = [
   {
-    href: '/comprar', label: t('nav.comprar'), tambien: ['/terrenos', '/terrenos/aregua-forest'],
+    href: '/comprar', label: t('nav.comprar'), tambien: ['/departamentos-en-venta', '/terrenos', '/terrenos/aregua-forest'],
     sub: [
       { href: '/comprar', label: CASAS },
+      { href: '/departamentos-en-venta', label: DEPTOS },
       { href: '/terrenos', label: t('nav.terrenos') },
       { href: '/terrenos/aregua-forest', label: 'Areguá Forest' },
     ],
@@ -51,6 +53,7 @@ const nav = [
 // Menu mobile : toutes les rubriques
 const navMovil = [
   { href: '/comprar', label: t('nav.comprar') },
+  { href: '/departamentos-en-venta', label: `— ${DEPTOS}` },
   { href: '/alquilar', label: t('nav.alquilar') },
   { href: '/alquiler-temporal', label: t('nav.temporal') },
   { href: '/desarrollos', label: t('nav.desarrollos') },

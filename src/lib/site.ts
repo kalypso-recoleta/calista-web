@@ -135,7 +135,6 @@ export const ciudades = [
  */
 export const barriosPorCiudad: Record<string, readonly string[]> = {
   Asunción: [
-    'Barrio Jara',
     'Bella Vista',
     'Botánico',
     'Carmelitas',
@@ -146,6 +145,7 @@ export const barriosPorCiudad: Record<string, readonly string[]> = {
     'Hipódromo',
     'Ita Enramada',
     'Itá Pytã Punta',
+    'Jara',
     'Jukyty',
     'La Catedral',
     'La Encarnación',

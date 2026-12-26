@@ -10,9 +10,10 @@ precio: 25133
 moneda: USD
 periodo: total
 ciudad: Areguá
-barrio: Aregua
+proyecto: Areguá Forest
+barrio: Areguá
 ubicacion: https://maps.app.goo.gl/jKm8qMHhwfoQW7U79
-superficie_terreno: 360
+superficie_terreno: 370
 entrega: Inmediata a dic. 2028 (según etapa)
 financiacion: true
 imagenes:
