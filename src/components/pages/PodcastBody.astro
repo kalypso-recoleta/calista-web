@@ -7,7 +7,7 @@ import { getLangFromUrl, localizePath } from '../../i18n/utils';
 const lang = getLangFromUrl(Astro.url) as 'es' | 'fr' | 'en' | 'pt';
 const x = {
   es: {
-    title: 'Metria Podcast', eyebrow: 'Podcast',
+    title: 'Metria Podcast', seo: 'Metria Podcast: mercado inmobiliario en Paraguay', eyebrow: 'Podcast',
     lead: 'El podcast de GRUPO METRIA, la empresa detrás de CALISTA, sobre el mercado inmobiliario en Paraguay.',
     episodio: 'Episodio', invitado: 'Invitado', capitulos: 'Ver los capítulos en YouTube',
     presentacion: 'Video de presentación', video: 'Video de presentación de Metria Podcast',
@@ -15,7 +15,7 @@ const x = {
     sub: 'Suscribirse en YouTube', blog: 'Leer el blog',
   },
   fr: {
-    title: 'Metria Podcast', eyebrow: 'Podcast',
+    title: 'Metria Podcast', seo: 'Metria Podcast : l’immobilier au Paraguay', eyebrow: 'Podcast',
     lead: 'Le podcast de GRUPO METRIA, la société derrière CALISTA, sur le marché immobilier au Paraguay.',
     episodio: 'Épisode', invitado: 'Invité', capitulos: 'Voir les chapitres sur YouTube',
     presentacion: 'Vidéo de présentation', video: 'Vidéo de présentation de Metria Podcast',
@@ -23,7 +23,7 @@ const x = {
     sub: 'S’abonner sur YouTube', blog: 'Lire le blog',
   },
   en: {
-    title: 'Metria Podcast', eyebrow: 'Podcast',
+    title: 'Metria Podcast', seo: 'Metria Podcast: real estate in Paraguay', eyebrow: 'Podcast',
     lead: 'The podcast of GRUPO METRIA, the company behind CALISTA, about the real estate market in Paraguay.',
     episodio: 'Episode', invitado: 'Guest', capitulos: 'See the chapters on YouTube',
     presentacion: 'Introduction video', video: 'Metria Podcast introduction video',
@@ -31,7 +31,7 @@ const x = {
     sub: 'Subscribe on YouTube', blog: 'Read the blog',
   },
   pt: {
-    title: 'Metria Podcast', eyebrow: 'Podcast',
+    title: 'Metria Podcast', seo: 'Metria Podcast: mercado imobiliário no Paraguai', eyebrow: 'Podcast',
     lead: 'O podcast da GRUPO METRIA, a empresa por trás da CALISTA, sobre o mercado imobiliário no Paraguai.',
     episodio: 'Episódio', invitado: 'Convidado', capitulos: 'Ver os capítulos no YouTube',
     presentacion: 'Vídeo de apresentação', video: 'Vídeo de apresentação do Metria Podcast',
@@ -90,7 +90,7 @@ const ld = {
 };
 ---
 
-<Layout title={x.title} description={x.lead}>
+<Layout title={x.seo} description={x.lead}>
   <section class="section">
     <div class="container narrow">
       <p class="eyebrow">{x.eyebrow}</p>
