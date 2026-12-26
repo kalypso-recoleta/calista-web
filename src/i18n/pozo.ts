@@ -7,7 +7,7 @@
 import type { Lang } from './utils';
 
 /** Date de la dernière mise à jour de la page (affichée sur la page). À changer à chaque mise à jour. */
-export const ACTUALIZADO = '2026-12-23';
+export const ACTUALIZADO = '2026-12-26';
 
 /** Articles du blog reliés à la page (nom du fichier dans src/content/guias) */
 export const ARTICULOS = {
@@ -32,7 +32,7 @@ interface TextoPozo {
   pasosH: string; pasos: string[][];
   riesgosH: string; riesgos: string[][]; riesgosFin: string;
   rentaH: string; renta: string[];
-  razonesH: string; razones: string[][]; vinculo: string[]; video: string[];
+  razonesH: string; razones: string[][]; vinculo: string[]; opinion: string; video: string[];
   faqH: string; faq: { q: string; a: string; link?: { guia: Articulo; label: string } }[];
   ctaH: string; cta: string; ctaBtn: string; wa: string;
 }
@@ -110,12 +110,14 @@ export const POZO: Record<Lang, TextoPozo> = {
       ['Du choix.', 'Nous vendons les programmes de plusieurs promoteurs, à plusieurs prix.'],
       ['Une équipe sur place.', 'Nous vous suivons en français, de la visite vidéo à la remise des clés.'],
       ['Un suivi après l’achat.', 'Nous cherchons le locataire et gérons la location pour 5,5 % des loyers encaissés, TVA comprise. La recherche du premier locataire est offerte si vous avez acheté avec nous.'],
-      ['Des avis vérifiables.', '5,0 sur 5 sur Google, avec 25 avis au 22 décembre 2026.'],
+      ['Des avis vérifiables.', '5,0 sur 5 sur Google, avec {resenas} avis au {hoy}.'],
     ],
     vinculo: ['Nos liens avec Kalypso Recoleta.', 'Ce programme est construit par El Solar SRL, société fondée par Hélène Montourcy, qui dirige aussi CALISTA. Nous vous le disons pour que vous puissiez comparer librement avec les autres programmes.'],
+    opinion: 'Avis Google',
     video: ['En vidéo.', 'Le podcast Metria', ' parle de l’immobilier au Paraguay avec des spécialistes. Le premier épisode reçoit l’avocat Carlos Espínola. Metria et CALISTA font partie du même groupe.'],
     faqH: 'Questions fréquentes',
     faq: [
+      { q: 'Quelle agence francophone choisir pour acheter sur plan à Asunción ?', a: 'Vérifiez quatre points : une équipe qui vit sur place, des programmes de plusieurs promoteurs, des avis clients vérifiables et un suivi après la livraison. CALISTA a été fondée par une Française, Hélène Montourcy, installée au Paraguay depuis 2015. L’agence vend les programmes de plusieurs promoteurs, compte {resenas} avis Google (5,0 sur 5) et gère aussi la location.' },
       { q: 'Quel budget faut-il pour acheter sur plan à Asunción ?', a: 'Nos programmes commencent à {desde}. Ajoutez les frais d’acte et, si besoin, le parking et les meubles.' },
       { q: 'Un étranger peut-il acheter un appartement à Asunción ?', a: 'Oui. Une limite existe pour les biens ruraux proches des frontières et les acheteurs des pays voisins. Elle ne concerne pas un appartement en ville à Asunción.' },
       { q: 'Peut-on acheter sans venir au Paraguay ?', a: 'Oui. Vous visitez en vidéo, et une personne de confiance signe l’acte avec une procuration spéciale.', link: { guia: 'distancia', label: 'Notre guide de l’achat à distance' } },
@@ -203,9 +205,10 @@ export const POZO: Record<Lang, TextoPozo> = {
       ['Opciones.', 'Vendemos proyectos de varios desarrolladores, con distintos precios.'],
       ['Un equipo en Asunción.', 'Te acompañamos desde la primera visita hasta la entrega de llaves.'],
       ['Seguimiento después de la compra.', 'Buscamos al inquilino y administramos el alquiler por el 5,5 % de los alquileres cobrados, IVA incluido. La búsqueda del primer inquilino es gratis si compraste con nosotros.'],
-      ['Reseñas verificables.', '5,0 sobre 5 en Google, con 25 reseñas al 22 de diciembre de 2026.'],
+      ['Reseñas verificables.', '5,0 sobre 5 en Google, con {resenas} reseñas al {hoy}.'],
     ],
     vinculo: ['Nuestro vínculo con Kalypso Recoleta.', 'Este proyecto lo construye El Solar SRL, empresa fundada por Hélène Montourcy, que también dirige CALISTA. Te lo decimos para que puedas compararlo libremente con los demás proyectos.'],
+    opinion: 'Reseña de Google',
     video: ['En video.', 'El podcast Metria', ' habla del mercado inmobiliario de Paraguay con especialistas. El primer episodio recibe al abogado Carlos Espínola. Metria y CALISTA son parte del mismo grupo.'],
     faqH: 'Preguntas frecuentes',
     faq: [
@@ -296,9 +299,10 @@ export const POZO: Record<Lang, TextoPozo> = {
       ['Choice.', 'We sell developments by several developers, at different prices.'],
       ['A local team.', 'We support you in English, from the video tour to the handover of the keys.'],
       ['Support after you buy.', 'We find the tenant and manage the rental for 5.5% of the rent collected, VAT included. Finding the first tenant is free if you bought with us.'],
-      ['Reviews you can check.', '5.0 out of 5 on Google, with 25 reviews as of December 22, 2026.'],
+      ['Reviews you can check.', '5.0 out of 5 on Google, with {resenas} reviews as of {hoy}.'],
     ],
     vinculo: ['Our link with Kalypso Recoleta.', 'This development is built by El Solar SRL, a company founded by Hélène Montourcy, who also runs CALISTA. We tell you so that you can compare it freely with the other developments.'],
+    opinion: 'Google review',
     video: ['On video.', 'The Metria podcast', ' covers real estate in Paraguay with specialists. The guest of the first episode is lawyer Carlos Espínola. Metria and CALISTA belong to the same group.'],
     faqH: 'Frequently asked questions',
     faq: [
@@ -389,9 +393,10 @@ export const POZO: Record<Lang, TextoPozo> = {
       ['Opções.', 'Vendemos empreendimentos de várias incorporadoras, com preços diferentes.'],
       ['Uma equipe no local.', 'Acompanhamos você em português, da visita por vídeo à entrega das chaves.'],
       ['Acompanhamento depois da compra.', 'Buscamos o inquilino e administramos o aluguel por 5,5% dos aluguéis recebidos, IVA incluído. A busca do primeiro inquilino é gratuita se você comprou conosco.'],
-      ['Avaliações verificáveis.', '5,0 de 5 no Google, com 25 avaliações em 22 de dezembro de 2026.'],
+      ['Avaliações verificáveis.', '5,0 de 5 no Google, com {resenas} avaliações em {hoy}.'],
     ],
     vinculo: ['Nossa ligação com o Kalypso Recoleta.', 'Este empreendimento é construído pela El Solar SRL, empresa fundada por Hélène Montourcy, que também dirige a CALISTA. Informamos isso para que você possa compará-lo livremente com os outros empreendimentos.'],
+    opinion: 'Avaliação do Google',
     video: ['Em vídeo.', 'O podcast Metria', ' fala do mercado imobiliário do Paraguai com especialistas. O primeiro episódio recebe o advogado Carlos Espínola. A Metria e a CALISTA fazem parte do mesmo grupo.'],
     faqH: 'Perguntas frequentes',
     faq: [

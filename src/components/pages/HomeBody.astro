@@ -15,6 +15,7 @@ import { formatPrecio, formatUbicacion } from '../../lib/format';
 import { getLangFromUrl, useTranslations, localizePath } from '../../i18n/utils';
 import { zonasConBienes } from '../../lib/barrios';
 import { localizar } from '../../lib/traduccion';
+import { precioUsd } from '../../lib/euros';
 import { PUERTAS } from '../../i18n/rubricas';
 
 const lang = getLangFromUrl(Astro.url);
@@ -43,6 +44,9 @@ const resenas = (await getCollection('resenas'))
 
 // « ¿Qué necesitás? » : acheter, louer, faire gérer (textes dans src/i18n/rubricas.ts)
 const p = PUERTAS[lang as 'es' | 'fr' | 'en' | 'pt'];
+// Prix de départ des programmes sur plan, pour la question « Vendez-vous des appartements sur plan ? »
+const enPozo = activos.filter((b) => b.data.desarrollo && b.data.operacion === 'venta' && b.data.moneda === 'USD' && b.data.precio > 0);
+const desdePozo = enPozo.length ? precioUsd(Math.min(...enPozo.map((b) => b.data.precio)), lang) : '';
 const recientes = [...activos].sort((a, b) => +b.data.fecha - +a.data.fecha);
 // À vendre : les biens cochés « página de inicio » dans l'admin (projets compris), puis les plus récents déjà construits.
 // Toujours avec un prix affiché, et sans répéter l'annonce de la grande photo.
@@ -113,7 +117,7 @@ const H = {
     wa_prop: 'Hola Calista, tengo una propiedad para alquilar.',
   },
   fr: {
-    eyebrow: 'Agence immobilière à Asunción',
+    eyebrow: 'Agence immobilière francophone à Asunción',
     h1: 'Trouvez votre lieu à Asunción. Ou louez le vôtre sans être sur place.',
     lead: `${anosPy} ans sur le marché paraguayen. Nous vous accompagnons en français, espagnol, anglais et portugais, et gérons votre location pour 5,5 % des loyers encaissés, TVA comprise.`,
     busco: 'Je cherche un bien',
@@ -484,7 +488,7 @@ const waProp = whatsappLink(x.wa_prop, site.whatsappTemporal);
         <h2>{p.faqH}</h2>
       </div>
       <div class="faq">
-        {p.faq.map(([q, a]) => <details><summary>{q}</summary><p>{a}</p></details>)}
+        {p.faq.map(([q, a]) => <details><summary>{q}</summary><p>{a.replace('{desdePozo}', desdePozo)}</p></details>)}
       </div>
     </div>
   </section>

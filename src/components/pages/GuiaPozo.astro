@@ -12,6 +12,7 @@ import { slugify } from '../../lib/slug';
 import { hrefGuia } from '../../lib/guias';
 import { precioUsd, fechaCambio } from '../../lib/euros';
 import { POZO, ARTICULOS, ACTUALIZADO, type Articulo } from '../../i18n/pozo';
+import { idiomaDe } from '../../lib/idioma';
 import { getLangFromUrl, localizePath } from '../../i18n/utils';
 
 interface Props { biens: CollectionEntry<'biens'>[]; desde: string }
@@ -62,13 +63,24 @@ const primero = biens.reduce((a, b) => (plazo(b.data.entrega) < plazo(a.data.ent
 const grande = Object.entries(DATOS).filter(([p]) => p === 'Kalypso Recoleta' || biens.some((b) => nombre(b) === p)).reduce((a, b) => (b[1].m2[1] > a[1].m2[1] ? b : a));
 const fechaPrimero = entrega(primero.data.entrega);
 const VALORES: Record<string, string> = {
-  desde, barato: nombre(barato), primero: nombre(primero), grande: grande[0], m2: String(grande[1].m2[1]),
+  desde, resenas: String(site.googleCantidad), barato: nombre(barato), primero: nombre(primero), grande: grande[0], m2: String(grande[1].m2[1]),
   fecha: lang === 'en' ? fechaPrimero : fechaPrimero.toLowerCase().replace(/ (?=\d{4}$)/, lang === 'fr' ? ' ' : ' de '),
   hoy: new Date(`${ACTUALIZADO}T12:00:00Z`).toLocaleDateString({ es: 'es-PY', fr: 'fr-FR', en: 'en-US', pt: 'pt-BR' }[lang], { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }),
 };
 const rellenar = (s: string) => s.replace(/\{(\w+)\}/g, (todo, k) => VALORES[k] ?? todo);
 
 const faq = x.faq.map((i) => ({ ...i, a: rellenar(i.a) }));
+// Avis Google d'acheteurs sur plan : nom et texte tels que publiés, dans leur langue d'origine
+const gave = (await getCollection('resenas')).find((r) => r.id === 'philippe-gave-202612');
+const opiniones = [
+  ...(gave ? [{ nombre: gave.data.nombre, texto: gave.data.texto.trim(), ficha: 'Calista Inmobiliaria', href: site.googleResenas }] : []),
+  {
+    nombre: 'Ab Ab',
+    texto: "Super projet, le quartier change à toute allure et s'améliore a chaque projet. Un grand merci à toute l'équipe, très professionnelle et très compréhensive. J'ai hâte de vivre dans l'appartement que je viens de m'offrir",
+    ficha: 'Kalypso Recoleta',
+    href: 'https://www.google.com/maps/search/?api=1&query=Kalypso%20Recoleta&query_place_id=ChIJC_X2EwCpXZQRn6U6A6xZZ6g',
+  },
+];
 const abs = (p: string) => new URL(p, Astro.site ?? Astro.url).href;
 const pagina = abs(localizePath('/desarrollos', lang) + '/');
 const ld = [{
@@ -162,7 +174,25 @@ const ld = [{
 
     <div class="bloque">
       <h2>{x.razonesH}</h2>
-      <ul>{x.razones.map(([h, p]) => <li><strong>{h}</strong> {p}</li>)}</ul>
+      <ul>{x.razones.map(([h, p]) => <li><strong>{h}</strong> {rellenar(p)}</li>)}</ul>
+      <div class="opiniones">
+        {opiniones.map((o) => (
+          <figure class="testi">
+            <div class="estrellas" role="img" aria-label="5 / 5">
+              {Array.from({ length: 5 }).map(() => (
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                  <path d="M12 2l2.9 6.3 6.9.7-5.1 4.6 1.4 6.7L12 17.8 5.9 20.3l1.4-6.7L2.2 9l6.9-.7z" />
+                </svg>
+              ))}
+            </div>
+            <blockquote lang={idiomaDe(o.texto)}>{o.texto}</blockquote>
+            <figcaption>
+              <span class="nombre">{o.nombre}</span>
+              <a class="contexto" href={o.href} target="_blank" rel="noopener">{x.opinion}, {o.ficha}</a>
+            </figcaption>
+          </figure>
+        ))}
+      </div>
       <p><strong>{x.vinculo[0]}</strong> {x.vinculo[1]}</p>
       <p><strong>{x.video[0]}</strong> <a href={site.podcastCanal}>{x.video[1]}</a>{x.video[2]}</p>
     </div>
@@ -205,6 +235,16 @@ const ld = [{
   .etapas li::before { content: counter(e); font-family: var(--display); font-size: 1.9rem; font-weight: 600; line-height: 1; color: var(--violet); }
   .etapas h3 { margin: 0.4rem 0 0.3rem; }
   .etapas p { margin: 0; color: var(--muted); font-size: 0.97rem; }
+  /* Même carte que les avis de l'accueil (Testimonios.astro) */
+  .opiniones { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 1.2rem; margin: 1.6rem 0; }
+  .testi { margin: 0; background: var(--surface); border: 1px solid var(--line); border-top: 2px solid var(--violet); border-radius: var(--radius); padding: 1.6rem; box-shadow: var(--shadow); display: flex; flex-direction: column; gap: 0.9rem; }
+  .estrellas { display: flex; gap: 2px; color: var(--gold); }
+  .testi blockquote { margin: 0; font-family: var(--display); font-size: 1.15rem; line-height: 1.5; color: var(--ink); font-weight: 400; }
+  .testi blockquote::before { content: '“'; color: var(--violet); }
+  .testi blockquote::after { content: '”'; color: var(--violet); }
+  .testi figcaption { display: flex; flex-direction: column; margin-top: auto; padding-top: 0.5rem; border-top: 1px solid var(--line); }
+  .nombre { font-weight: 700; font-size: 0.95rem; }
+  .contexto { font-size: 0.83rem; color: var(--muted); }
   .faq { margin-top: 1.2rem; display: grid; gap: 0.8rem; }
   details { background: #fff; border: 1px solid var(--line); border-left: 4px solid var(--violet); border-radius: var(--radius); box-shadow: var(--shadow); }
   summary { cursor: pointer; list-style: none; padding: 1.1rem 3rem 1.1rem 1.3rem; font-weight: 700; position: relative; }

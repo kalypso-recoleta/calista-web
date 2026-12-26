@@ -755,10 +755,11 @@ export const PUERTAS: Record<Lang, {
     ],
     venta_e: 'À vendre', venta_h: 'Biens à vendre', venta_todas: 'Tout voir',
     alq_e: 'À louer', alq_h: 'Appartements à louer', alq_todas: 'Tout voir', alq_temporal: 'Vous le voulez meublé, à la semaine ou au mois ? Voir la location meublée temporaire',
-    invertir: { h: 'Investir au Paraguay depuis l’étranger', d: 'Vous voulez acheter un appartement à Asunción pour le louer ou pour y vivre ? Nous vous aidons à le choisir, nous relisons le contrat avec vous, puis nous pouvons le louer et le gérer.', links: [['/blog/invertir-en-inmuebles-en-paraguay-la-guia', 'Guide pour investir au Paraguay'], ['/departamentos-en-venta', 'Appartements à vendre à Asunción'], ['/blog/que-barrio-elegir-para-invertir-en-asuncion', 'Prix et rendement par quartier'], ['/blog/comprar-un-departamento-en-paraguay-a-distancia', 'Acheter sans être sur place']] },
+    invertir: { h: 'Investir au Paraguay depuis l’étranger', d: 'Vous voulez acheter un appartement à Asunción, sur plan ou déjà livré, pour le louer ou pour y vivre ? Nous vous aidons à le choisir, nous relisons le contrat avec vous, puis nous pouvons le louer et le gérer.', links: [['/desarrollos', 'Acheter sur plan à Asunción'], ['/blog/invertir-en-inmuebles-en-paraguay-la-guia', 'Guide pour investir au Paraguay'], ['/blog/que-barrio-elegir-para-invertir-en-asuncion', 'Prix et rendement par quartier'], ['/blog/comprar-un-departamento-en-paraguay-a-distancia', 'Acheter sans être sur place']] },
     faqH: 'Les questions des acheteurs et des locataires',
     faq: [
       ['Un étranger peut-il acheter un appartement à Asunción ?', 'Oui. Il existe une limite pour les biens ruraux proches des frontières et les acheteurs des pays voisins. Elle ne concerne pas un appartement dans la ville d’Asunción.'],
+      ['Vendez-vous des appartements sur plan ?', 'Oui, de plusieurs promoteurs à Asunción, à partir de {desdePozo}. Nous comparons les programmes avec vous, relisons le contrat, suivons la livraison, puis pouvons louer et gérer l’appartement.'],
       ['Peut-on acheter sans être au Paraguay ?', 'Oui. Vous visitez en vidéo et une personne de confiance signe l’acte avec un pouvoir spécial.'],
       ['L’acheteur paie-t-il une commission à CALISTA ?', 'Non. C’est le vendeur qui paie la commission.'],
       ['Que paie-t-on à l’entrée dans une location ?', 'Le premier mois, le dépôt de garantie, qui varie selon le bien, et les honoraires de CALISTA, d’un demi-mois de loyer.'],
