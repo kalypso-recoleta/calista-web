@@ -72,7 +72,7 @@ const ld = {
       <div class="bloque">
         <h2>{x.costos.h}</h2>
         <p>{x.costos.intro}</p>
-        <ul class="lista">{x.costos.items.map(([h, p]) => <li><strong>{h}</strong> {p}</li>)}</ul>
+        <ul class="lista">{x.costos.items.map(([h, p]) => <li><strong>{h}</strong> {conPrecio(p)}</li>)}</ul>
         <p class="ejemplo">{x.costos.ejemplo}</p>
         <p>{x.costos.nota}</p>
       </div>

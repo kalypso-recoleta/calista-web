@@ -9,6 +9,7 @@
  *    - une redirection 301 ancienne → nouvelle adresse est ajoutée dans dist/_redirects.
  * 3. Sitemap : chaque adresse reçoit ses variantes de langue (hreflang) lues dans la page elle-même,
  *    ce qui reste juste quand l'adresse change d'une langue à l'autre.
+ * 4. Photos insérées dans le texte des articles : servies en WebP à 1200 px (Netlify Image CDN).
  *
  * Doit être déclarée APRÈS l'intégration sitemap dans astro.config.mjs.
  */
@@ -75,6 +76,7 @@ export default function seoPostbuild({ site }) {
           return ruta;
         };
         let cambios = 0;
+        let fotos = 0;
         for (const f of files) {
           const html = readFileSync(f, 'utf8');
           const nuevo = html.replace(/href="((?:https:\/\/calista\.com\.py)?)(\/(?!\/)[^"?#]*)([^"]*)"/g, (todo, dom, ruta, resto) => {
@@ -83,7 +85,13 @@ export default function seoPostbuild({ site }) {
             cambios++;
             return `href="${dom}${r}${resto}"`;
           });
-          if (nuevo !== html) writeFileSync(f, nuevo);
+          const optimo = nuevo.replace(/<img ([^>]*?)src="(\/uploads\/[^"]+\.(?:jpe?g|png))"/gi, (todo, antes, ruta) => {
+            if (!/[\\/]blog[\\/]/.test(f)) return todo;
+            fotos++;
+            const carga = /loading=/.test(antes) ? '' : 'loading="lazy" ';
+            return `<img ${antes}${carga}src="/.netlify/images?url=${encodeURIComponent(decodeURI(ruta))}&amp;w=1200&amp;fm=webp&amp;q=75"`;
+          });
+          if (optimo !== html) writeFileSync(f, optimo);
         }
 
         // ── Sitemap : variantes de langue lues dans chaque page
@@ -133,7 +141,7 @@ export default function seoPostbuild({ site }) {
           if (lineas.length) appendFileSync(join(dist, '_redirects'), `\n# Biens hors ligne → rubrique (généré au build)\n${lineas.join('\n')}\n`);
         }
         logger.info(`${nFdl} biens hors ligne redirigés`);
-        logger.info(`${cambios} liens corrigés, ${redirecciones.length} redirections d'articles, ${urls} adresses du sitemap avec hreflang`);
+        logger.info(`${fotos} photos d'articles allégées, ${cambios} liens corrigés, ${redirecciones.length} redirections d'articles, ${urls} adresses du sitemap avec hreflang`);
       },
     },
   };

@@ -9,6 +9,7 @@ import ListadoBiens from '../ListadoBiens.astro';
 import { marked } from 'marked';
 import { estaActivo, formatPrecio } from '../../lib/format';
 import { zonasConBienes, type Zona } from '../../lib/barrios';
+import { PRECIOS_BARRIO, ESTUDIO } from '../../lib/preciosBarrios';
 import { getLangFromUrl, localizePath } from '../../i18n/utils';
 
 interface Props { zona: Zona }
@@ -59,9 +60,35 @@ const cifras = (['venta', 'alquiler'] as const)
   })
   .filter(Boolean) as { etiqueta: string; n: string; rangos: string[] }[];
 const description = `${x.meta}. ${intro}`.trim();
+
+// Prix et loyers du quartier (étude CALISTA sur les annonces InfoCasas) : voir src/lib/preciosBarrios.ts
+const precios = PRECIOS_BARRIO[zona.slug];
+const locale = { es: 'es-PY', fr: 'fr-FR', en: 'en-US', pt: 'pt-BR' }[lang as 'es' | 'fr' | 'en' | 'pt'];
+const n = (v: number, dec = 0) => v.toLocaleString(locale, { minimumFractionDigits: dec, maximumFractionDigits: dec });
+const fechaEstudio = new Date(`${ESTUDIO.fecha}T12:00:00Z`).toLocaleDateString(locale, { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+const P = precios && {
+  es: { h: `Precios y alquileres en ${zona.nombre}`, venta: 'Precio de venta mediano', a1: 'Alquiler, monoambiente o 1 dormitorio', a2: 'Alquiler, 2 dormitorios', renta: 'Rentabilidad bruta publicada', mill: 'millones de Gs por mes', a: 'a', nota: `Medianas de los precios pedidos en los avisos de departamentos de InfoCasas, relevados por CALISTA el ${fechaEstudio} (${n(ESTUDIO.avisos)} avisos en 12 barrios). Los precios firmados suelen ser más bajos.`, link: 'Comparar los 12 barrios' },
+  fr: { h: `Prix et loyers à ${zona.nombre}`, venta: 'Prix de vente médian', a1: 'Loyer, studio ou 1 chambre', a2: 'Loyer, 2 chambres', renta: 'Rendement brut affiché', mill: 'millions de Gs par mois', a: 'à', nota: `Médianes des prix demandés dans les annonces d’appartements d’InfoCasas, relevées par CALISTA le ${fechaEstudio} (${n(ESTUDIO.avisos)} annonces dans 12 quartiers). Les prix signés sont souvent plus bas.`, link: 'Comparer les 12 quartiers' },
+  en: { h: `Prices and rents in ${zona.nombre}`, venta: 'Median asking price', a1: 'Rent, studio or 1 bedroom', a2: 'Rent, 2 bedrooms', renta: 'Advertised gross yield', mill: 'million Gs per month', a: 'to', nota: `Median asking prices in InfoCasas apartment listings, collected by CALISTA on ${fechaEstudio} (${n(ESTUDIO.avisos)} listings in 12 neighborhoods). Signed prices are often lower.`, link: 'Compare the 12 neighborhoods' },
+  pt: { h: `Preços e aluguéis em ${zona.nombre}`, venta: 'Preço de venda mediano', a1: 'Aluguel, studio ou 1 quarto', a2: 'Aluguel, 2 quartos', renta: 'Rentabilidade bruta anunciada', mill: 'milhões de Gs por mês', a: 'a', nota: `Medianas dos preços pedidos nos anúncios de apartamentos da InfoCasas, levantados pela CALISTA em ${fechaEstudio} (${n(ESTUDIO.avisos)} anúncios em 12 bairros). Os preços assinados costumam ser mais baixos.`, link: 'Comparar os 12 bairros' },
+}[lang as 'es' | 'fr' | 'en' | 'pt'];
+const rentaTxt = precios && (precios.renta[0] === precios.renta[1] ? `${n(precios.renta[0], 1)} %` : `${n(precios.renta[0], 1)} ${P!.a} ${n(precios.renta[1], 1)} %`);
+
+// Données structurées : fil d'Ariane (Accueil › Quartiers › quartier)
+const abs = (p: string) => new URL(L(p).replace(/\/?$/, '/'), Astro.site).toString();
+const migasLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'CALISTA', item: abs('/') },
+    { '@type': 'ListItem', position: 2, name: x.eyebrow, item: abs('/barrios') },
+    { '@type': 'ListItem', position: 3, name: zona.nombre, item: abs(`/barrios/${zona.slug}`) },
+  ],
+};
 ---
 
 <Layout title={x.meta} description={description}>
+  <script type="application/ld+json" set:html={JSON.stringify(migasLd)} />
   <ListadoBiens eyebrow={`${x.eyebrow} · ${ciudadTxt}`} titulo={x.h1} intro={intro} biens={biens} sinFiltros>
     {zona.slug === 'aregua' && <BannerAregua slot="intro" />}
   </ListadoBiens>
@@ -86,6 +113,22 @@ const description = `${x.meta}. ${intro}`.trim();
       </div>
     </section>
   )}
+  {precios && P && (
+    <section class="section barrio-info">
+      <div class="container">
+        <div class="precios">
+          <h2>{P.h}</h2>
+          <dl>
+            <div><dt>{P.venta}</dt><dd>{n(precios.venta)} USD/m²</dd></div>
+            <div><dt>{P.a1}</dt><dd>{n(precios.a1, 1)} {P.mill}</dd></div>
+            <div><dt>{P.a2}</dt><dd>{n(precios.a2, 1)} {P.mill}</dd></div>
+            <div><dt>{P.renta}</dt><dd>{rentaTxt}</dd></div>
+          </dl>
+          <p class="nota">{P.nota} <a href={L(ESTUDIO.articulo)}>{P.link} →</a></p>
+        </div>
+      </div>
+    </section>
+  )}
   {otras.length > 0 && (
     <section class="section otras">
       <div class="container">
@@ -106,6 +149,13 @@ const description = `${x.meta}. ${intro}`.trim();
   .texto-barrio { max-width: 68ch; }
   .texto-barrio :global(h2) { margin: 0 0 0.8rem; padding-left: 0.9rem; border-left: 4px solid var(--violet); font-size: 1.3rem; }
   .texto-barrio :global(p) { margin: 0 0 1rem; line-height: 1.65; }
+  .precios { border: 1px solid var(--line); border-left: 4px solid var(--violet); border-radius: 12px; background: var(--violet-soft); padding: 1.4rem 1.6rem; }
+  .precios h2 { margin: 0 0 1rem; font-size: 1.5rem; }
+  .precios dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem 1.6rem; margin: 0 0 1rem; }
+  .precios dt { font-size: 0.88rem; color: var(--muted); }
+  .precios dd { margin: 0.15rem 0 0; font-weight: 700; color: var(--violet); }
+  .precios .nota { margin: 0; font-size: 0.85rem; color: var(--muted); }
+  .precios .nota a { color: var(--violet); font-weight: 600; }
   .cifras { border: 1px solid var(--line); border-radius: 12px; background: #fff; padding: 1.2rem 1.3rem; }
   .cifras h2 { margin: 0 0 0.9rem; font-size: 1.05rem; }
   .cifras dl { margin: 0; display: grid; gap: 0.9rem; }
