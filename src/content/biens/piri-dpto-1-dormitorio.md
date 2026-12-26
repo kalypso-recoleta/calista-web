@@ -59,12 +59,14 @@ incluye:
   - de una semana hasta 1 mes incluye Ande, limpieza semanal y wifi.
   - A partir de un mes solo incluye wifi.
 reservas:
-  - desde: 2027-01-01
+  - desde: 2026-12-26
     hasta: 2027-06-30
 fr:
   titulo: Pirí – Appartement meublé 1 ch. · 49 m², Mburucuyá
   descripcion: "Appartement meublé d'une chambre à Mburucuyá, Résidence Kalypso : séjour lumineux avec vue, grand balcon, cuisine équipée et climatisation. De 7 jours à 6 mois, en direct."
   cuerpo: |-
+    **Loué jusqu'en juin 2027.** S'il vous intéresse pour la suite, écrivez-nous.
+
     **Pirí, une Résidence Kalypso**
 
     Grandes baies vitrées, lumière naturelle et vue sur les tours d'Asunción : Pirí est l'appartement de la lumière.
@@ -86,6 +88,8 @@ en:
   titulo: Pirí – Furnished 1-bed apartment · 49 m², Mburucuyá
   descripcion: 'Furnished 1-bedroom apartment in Mburucuyá, a Kalypso Residence: bright living room with a view, large balcony, fitted kitchen and air conditioning. From 7 days to 6 months, booked directly with us.'
   cuerpo: |-
+    **Rented until June 2027.** If you are interested in a later stay, write to us.
+
     **Pirí, a Kalypso Residence**
 
     Large windows, natural light and a view of Asunción's towers: Pirí is the apartment of light.
@@ -107,6 +111,8 @@ pt:
   titulo: Pirí – Apto mobiliado 1 quarto · 49 m², Mburucuyá
   descripcion: 'Apartamento mobiliado de 1 quarto em Mburucuyá, Residência Kalypso: sala iluminada com vista, sacada ampla, cozinha equipada e ar-condicionado. De 7 dias a 6 meses, reservado diretamente conosco.'
   cuerpo: |-
+    **Alugado até junho de 2027.** Se tiver interesse para depois, escreva para nós.
+
     **Pirí, uma Residência Kalypso**
 
     Janelas amplas, luz natural e vista para as torres de Assunção: Pirí é o apartamento da luz.
@@ -126,6 +132,8 @@ pt:
     Veja a disponibilidade no calendário e envie as suas datas.
 fecha: 2026-11-28T16:23:00
 ---
+
+**Alquilado hasta junio de 2027.** Si te interesa para después, escribinos.
 
 **Pirí, una Residencia Kalypso**
 
