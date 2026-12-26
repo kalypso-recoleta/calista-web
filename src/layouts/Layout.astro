@@ -7,6 +7,7 @@ import Cursor from '../components/Cursor.astro';
 import BarraMovil from '../components/BarraMovil.astro';
 import { numeroPorRuta } from '../lib/whatsapp';
 import { recortar } from '../lib/seo';
+import { googleAds, regionesConConsentimiento } from '../lib/googleAds';
 import {
   getLangFromUrl,
   useTranslations,
@@ -188,6 +189,27 @@ const orgSchema = {
       plausible.init()
     </script>
 
+    <!-- Google Ads : mesure des contacts (seulement si src/lib/googleAds.ts est rempli) -->
+    {googleAds.id && (
+      <script is:inline define:vars={{ id: googleAds.id, conversiones: googleAds.conversiones, regiones: regionesConConsentimiento }}>
+        window.dataLayer = window.dataLayer || [];
+        window.gtag = function () { dataLayer.push(arguments); };
+        gtag('consent', 'default', { ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'denied', analytics_storage: 'denied' });
+        gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied', region: regiones });
+        gtag('js', new Date());
+        gtag('config', id);
+        // Compte une conversion, puis appelle « despues » (au plus tard après 0,5 s)
+        window.conversionAds = function (tipo, despues) {
+          let hecho = false;
+          const seguir = () => { if (!hecho) { hecho = true; despues?.(); } };
+          if (!conversiones[tipo]) return seguir();
+          gtag('event', 'conversion', { send_to: `${id}/${conversiones[tipo]}`, event_callback: seguir });
+          setTimeout(seguir, 500);
+        };
+      </script>
+    )}
+    {googleAds.id && <script is:inline async src={`https://www.googletagmanager.com/gtag/js?id=${googleAds.id}`}></script>}
+
     <!-- Données structurées : agence immobilière (toutes les pages) -->
     <script type="application/ld+json" set:html={JSON.stringify(orgSchema)} />
 
@@ -228,6 +250,7 @@ const orgSchema = {
           a.addEventListener('click', () => {
             const numero = u.pathname.replace('/', '');
             (window as any).plausible?.('WhatsApp', { props: { pagina: codigo, numero: numero.endsWith('333003') ? 'Hélène' : 'general' } });
+            (window as any).conversionAds?.('whatsapp');
           });
           const texto = u.searchParams.get('text') ?? '';
           if (texto.startsWith('[WEB-')) return;
@@ -284,7 +307,10 @@ const orgSchema = {
             // Copie à Netlify (sans attendre ; ignorée tant que la détection est désactivée)
             try { navigator.sendBeacon('/', new URLSearchParams(datos as any)); } catch {}
             (window as any).plausible?.('Formulario', { props: { pagina: codigo, formulario: form.getAttribute('name') ?? '' } });
-            location.href = `https://wa.me/${numero}?text=${encodeURIComponent(mensaje)}`;
+            const abrir = () => { location.href = `https://wa.me/${numero}?text=${encodeURIComponent(mensaje)}`; };
+            const conversionAds = (window as any).conversionAds;
+            if (conversionAds) conversionAds('formulario', abrir);
+            else abrir();
           });
         });
       } catch {
