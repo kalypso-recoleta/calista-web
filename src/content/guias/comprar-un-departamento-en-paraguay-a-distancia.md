@@ -127,7 +127,7 @@ en:
 
     Yes, a foreign buyer can purchase an urban apartment in Asunción. [Law No. 2532/2005](https://www.bacn.gov.py/leyes-paraguayas/4025/ley-n-2532) creates a 50-kilometre security zone along the land and river borders. In that zone, nationals of neighbouring countries may not own **rural** property unless authorised by decree (arts. 1 and 2). For your purchase, the escribano (the Paraguayan notary) will check how the property is classified in the official records.
 
-    → [Can foreigners buy property in Paraguay? Rules, costs and taxes](/en/blog/can-foreigners-buy-property-in-paraguay/)
+    → [Can foreigners buy property in Paraguay? Rules, taxes and residency](/en/blog/can-foreigners-buy-property-in-paraguay/)
 
     ## Choosing and viewing from a distance
 

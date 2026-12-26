@@ -145,7 +145,7 @@ en:
 
     Everything can also be arranged from abroad: video viewings, on-site checks and signing through a representative holding a special power of attorney.
 
-    → [Can foreigners buy property in Paraguay? Rules, costs and taxes](/en/blog/can-foreigners-buy-property-in-paraguay/)
+    → [Can foreigners buy property in Paraguay? Rules, taxes and residency](/en/blog/can-foreigners-buy-property-in-paraguay/)
 
     → [Buying an apartment in Paraguay without being there](/en/blog/comprar-un-departamento-en-paraguay-a-distancia/)
 

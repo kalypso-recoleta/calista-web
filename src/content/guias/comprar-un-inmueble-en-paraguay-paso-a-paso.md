@@ -177,7 +177,7 @@ en:
 
     ## If you are coming from abroad
 
-    → [Can foreigners buy property in Paraguay? Rules, costs and taxes](/en/blog/can-foreigners-buy-property-in-paraguay/)
+    → [Can foreigners buy property in Paraguay? Rules, taxes and residency](/en/blog/can-foreigners-buy-property-in-paraguay/)
 
     We support you in **Spanish, French and English** throughout the process, from the first viewing to signing before the notary and following up on registration.
 

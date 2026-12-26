@@ -1,6 +1,6 @@
 ---
 titulo: "¿Puede un extranjero comprar un inmueble en Paraguay?"
-titulo_seo: "¿Un extranjero puede comprar inmuebles en Paraguay?"
+titulo_seo: "¿Un extranjero puede comprar en Paraguay? Reglas e impuestos"
 descripcion: "Sí, a su nombre y sin ser residente. Lo que podés comprar, el límite de la zona de frontera, los documentos, los gastos, los impuestos y la residencia."
 categoria: guia
 tema: comprar
@@ -17,7 +17,7 @@ esencial:
 fr:
   titulo: "Un étranger peut-il acheter un bien immobilier au Paraguay ?"
   slug: un-etranger-peut-il-acheter-au-paraguay
-  titulo_seo: "Un étranger peut-il acheter au Paraguay ? Règles et frais"
+  titulo_seo: "Un étranger peut-il acheter au Paraguay ? Règles et impôts"
   descripcion: "Oui, à son nom et sans être résident. Ce que vous pouvez acheter, la limite près des frontières, les documents, les frais, les impôts et la résidence."
   esencial:
     - "Un étranger peut acheter un appartement ou une maison à Asunción, sans être résident."
@@ -72,21 +72,6 @@ fr:
 
     L'escribano chargé de la vente confirme la liste exacte, et si des traductions sont nécessaires.
 
-    ## Comment se passe l'achat ?
-
-    1. **Vérifications.** L'escribano demande au registre national (RUN) qui est propriétaire et si le bien est hypothéqué.
-    2. **Avant-contrat** (_boleto_) et arrhes. Si vous changez d'avis, vous perdez les arrhes. Si c'est le vendeur, il vous rend le double (Code civil, article 723).
-    3. **Acte de vente** (_escritura_), signé devant l'escribano.
-    4. **Inscription** au RUN, qui protège votre propriété vis-à-vis des tiers.
-
-    → [Chaque étape en détail, de l'avant-contrat à l'acte notarié](/fr/blog/acheter-un-bien-immobilier-au-paraguay-du-contrat-preliminaire-a-l-acte-notarie/)
-
-    ## Combien coûte un appartement à Asunción ?
-
-    Dans notre étude de novembre 2026, sur 1 489 annonces, le prix médian demandé pour un appartement va de **1 200 USD le m²** dans le Centro à **2 371 USD le m²** à Las Lomas. À Recoleta, il est de 2 058 USD le m², soit environ 103 000 USD pour 50 m². Ce sont des prix demandés : les prix signés sont souvent plus bas.
-
-    → [Prix, loyers et rendements dans 12 quartiers](/fr/blog/quel-quartier-choisir-pour-investir-a-asuncion/)
-
     ## Quels frais et quels impôts prévoir ?
 
     **À l'achat.** Prévoyez les honoraires de l'escribano, les certificats et la taxe d'inscription de 0,85 % de la base imposable (loi n° 7424/2025). Demandez un devis détaillé avant de signer, et vérifiez si le prix comprend la TVA (IVA). Chez CALISTA, c'est le vendeur qui paie la commission : **l'acheteur ne nous paie rien**.
@@ -102,13 +87,6 @@ fr:
 
     La TVA peut s'y ajouter, et votre pays peut aussi imposer ce revenu. Faites vérifier votre situation par un comptable.
 
-    ## Les erreurs que nous voyons le plus
-
-    - **Payer des arrhes avant les vérifications.** Demandez d'abord le titre et les certificats du registre.
-    - **Croire un rendement promis.** Faites vos calculs en location classique, avec un mois sans locataire.
-    - **Acheter dans un quartier que vous ne connaissez pas.** Demandez des biens comparables et une visite vidéo en direct.
-    - **Signer un contrat que vous ne pouvez pas lire.** Le contrat est en espagnol : faites-vous l'expliquer ligne par ligne avant de signer.
-
     ## Questions fréquentes
 
     ### Un étranger peut-il posséder un terrain au Paraguay ?
@@ -121,11 +99,12 @@ fr:
 
     → [Appartements sur plan à Asunción : prix et paiements](/fr/desarrollos/)
 
-    ### Qui gère l'appartement si je vis à l'étranger ?
+    ## Pour aller plus loin
 
-    Une agence peut trouver le locataire, encaisser le loyer et suivre les réparations. Chez CALISTA, la gestion d'une location classique coûte 5,5 % des loyers encaissés, TVA comprise.
-
-    → [Gestion locative à Asunción](/fr/administracion/)
+    - [Chaque étape de l'achat, de l'avant-contrat à l'acte notarié](/fr/blog/acheter-un-bien-immobilier-au-paraguay-du-contrat-preliminaire-a-l-acte-notarie/)
+    - [Prix, loyers et rendements dans 12 quartiers d'Asunción](/fr/blog/quel-quartier-choisir-pour-investir-a-asuncion/)
+    - [Investir dans l'immobilier au Paraguay : le guide](/fr/blog/investir-au-paraguay-dans-l-immobilier-le-guide/)
+    - [Gestion locative à Asunción](/fr/administracion/)
 
     **Vous voulez acheter à Asunción depuis l'étranger ?** Dites-nous votre budget et votre objectif : nous vous répondons en français, avec des biens à comparer. [Contacter CALISTA](/fr/contacto/)
 
@@ -136,12 +115,12 @@ fr:
     - [Loi n° 2532/2005](https://www.catastro.gov.py/public/439bc5_ley%202532-05%20seguridad%20fronteriza.pdf) sur la zone de sécurité frontalière, articles 1 et 2.
     - Ministère de l'Industrie et du Commerce, [Investor Pass, résolution n° 0283/2026](https://www.mic.gov.py/paraguay-fortalece-la-atraccion-de-inversiones-extranjeras-con-el-nuevo-investor-pass/), avril 2026 ; [IMI Daily](https://www.imidaily.com/latin-america/paraguays-investor-pass-the-fine-print-is-in-and-its-more-generous-than-expected/), 28 avril 2026.
     - DNIT (administration fiscale), [loi n° 6380/2019](https://www.dnit.gov.py/en/web/portal-institucional/w/d-ley-n-6380-19), articles 75 et 76.
-    - [Code civil, livre III](https://www.bacn.gov.py/leyes-paraguayas/522/ley-n-1183-codigo-civil-iii-parte-libro-tercero-br), article 723 · [loi n° 7424/2025](https://www.bacn.gov.py/leyes-paraguayas/12672/ley-n-74242025-que-crea-el-sistema-nacional-unificado) (RUN).
+    - [loi n° 7424/2025](https://www.bacn.gov.py/leyes-paraguayas/12672/ley-n-74242025-que-crea-el-sistema-nacional-unificado) (RUN).
     - [Résolution SEPRELAD n° 201/2020](https://www.seprelad.gov.py/resoluciones/resoluciones/res-n201-2020-reglamentacion-para-inmobiliarias.pdf).
 en:
   titulo: "Can foreigners buy property in Paraguay?"
   slug: can-foreigners-buy-property-in-paraguay
-  titulo_seo: "Can foreigners buy property in Paraguay? Rules and costs"
+  titulo_seo: "Can foreigners buy property in Paraguay? Rules and taxes"
   descripcion: "Yes, in your own name and without being a resident. What you can buy, the border zone limit, documents, costs, taxes and residency."
   esencial:
     - "A foreigner can buy an apartment or a house in Asunción without being a resident."
@@ -196,21 +175,6 @@ en:
 
     The escribano handling the sale confirms the exact list, and whether translations are needed.
 
-    ## How does the purchase work?
-
-    1. **Checks.** The escribano asks the national registry (RUN) who owns the property and whether it is mortgaged.
-    2. **Preliminary agreement** (_boleto_) and deposit. If you change your mind, you lose the deposit. If the seller does, they pay you back double (Civil Code, article 723).
-    3. **Deed** (_escritura_), signed before the escribano.
-    4. **Registration** with the RUN, which protects your ownership against third parties.
-
-    → [Each step in detail, from the preliminary agreement to the deed](/en/blog/buying-property-in-paraguay-from-the-preliminary-agreement-to-the-notarial-deed/)
-
-    ## How much does property cost in Asunción?
-
-    In our November 2026 study of 1,489 listings, the median asking price for apartments ranges from **USD 1,200 per m²** in the historic centre to **USD 2,371 per m²** in Las Lomas. In Recoleta it is USD 2,058 per m², or about USD 103,000 for 50 m². These are asking prices: signed prices are often lower.
-
-    → [Prices, rents and yields in 12 neighborhoods](/en/blog/which-neighborhood-to-invest-in-asuncion/)
-
     ## What costs and taxes should you plan for?
 
     **When you buy.** Allow for the escribano's fees, the certificates and the registration levy of 0.85% of the taxable base (Law No. 7424/2025). Ask for an itemised quote before you sign, and check whether the price includes VAT. At CALISTA, the seller pays the commission: **the buyer pays us nothing**.
@@ -226,13 +190,6 @@ en:
 
     VAT may be added, and your own country may tax this income too. Have an accountant check your situation.
 
-    ## The mistakes we see most often
-
-    - **Paying a deposit before the checks.** Ask for the title and the registry certificates first.
-    - **Trusting a promised yield.** Run your numbers on a long-term rental, with a month without a tenant.
-    - **Buying in a neighborhood you do not know.** Ask for comparable properties and a live video tour.
-    - **Signing a contract you cannot read.** The contract is in Spanish: have it explained to you line by line before you sign.
-
     ## Frequently asked questions
 
     ### Can I own land in Paraguay as a foreigner?
@@ -245,11 +202,12 @@ en:
 
     → [Off-plan apartments in Asunción: prices and payment plans](/en/desarrollos/)
 
-    ### Who manages the apartment if I live abroad?
+    ## Further reading
 
-    An agency can find the tenant, collect the rent and look after repairs. At CALISTA, managing a long-term rental costs 5.5% of the rent collected, VAT included.
-
-    → [Property management in Asunción](/en/administracion/)
+    - [Each step of the purchase, from the preliminary agreement to the deed](/en/blog/buying-property-in-paraguay-from-the-preliminary-agreement-to-the-notarial-deed/)
+    - [Prices, rents and yields in 12 Asunción neighborhoods](/en/blog/which-neighborhood-to-invest-in-asuncion/)
+    - [Investing in real estate in Paraguay: the guide](/en/blog/investing-in-paraguay-real-estate-guide/)
+    - [Property management in Asunción](/en/administracion/)
 
     **Planning to buy in Asunción from abroad?** Tell us your budget and your goal: we reply in English and send you properties to compare. [Contact CALISTA](/en/contacto/)
 
@@ -260,12 +218,12 @@ en:
     - [Law No. 2532/2005](https://www.catastro.gov.py/public/439bc5_ley%202532-05%20seguridad%20fronteriza.pdf) on the border security zone, articles 1 and 2.
     - Ministry of Industry and Commerce, [Investor Pass, Resolution No. 0283/2026](https://www.mic.gov.py/paraguay-fortalece-la-atraccion-de-inversiones-extranjeras-con-el-nuevo-investor-pass/), April 2026; [IMI Daily](https://www.imidaily.com/latin-america/paraguays-investor-pass-the-fine-print-is-in-and-its-more-generous-than-expected/), 28 April 2026.
     - DNIT (tax authority), [Law No. 6380/2019](https://www.dnit.gov.py/en/web/portal-institucional/w/d-ley-n-6380-19), articles 75 and 76.
-    - [Civil Code, Book III](https://www.bacn.gov.py/leyes-paraguayas/522/ley-n-1183-codigo-civil-iii-parte-libro-tercero-br), article 723 · [Law No. 7424/2025](https://www.bacn.gov.py/leyes-paraguayas/12672/ley-n-74242025-que-crea-el-sistema-nacional-unificado) (RUN).
+    - [Law No. 7424/2025](https://www.bacn.gov.py/leyes-paraguayas/12672/ley-n-74242025-que-crea-el-sistema-nacional-unificado) (RUN).
     - [SEPRELAD Resolution No. 201/2020](https://www.seprelad.gov.py/resoluciones/resoluciones/res-n201-2020-reglamentacion-para-inmobiliarias.pdf).
 pt:
   titulo: "Um estrangeiro pode comprar imóvel no Paraguai?"
   slug: estrangeiro-pode-comprar-imovel-no-paraguai
-  titulo_seo: "Estrangeiro pode comprar imóvel no Paraguai? Regras e custos"
+  titulo_seo: "Estrangeiro pode comprar imóvel no Paraguai? Regras e impostos"
   descripcion: "Sim, em seu nome e sem ser residente. O que você pode comprar, o limite perto das fronteiras, os documentos, os custos, os impostos e a residência."
   esencial:
     - "Um estrangeiro pode comprar um apartamento ou uma casa em Assunção sem ser residente."
@@ -318,21 +276,6 @@ pt:
 
     O escribano responsável pela venda confirma a lista exata e se são necessárias traduções.
 
-    ## Como funciona a compra?
-
-    1. **Verificações.** O escribano consulta no registro nacional (RUN) quem é o dono e se há hipoteca.
-    2. **Contrato preliminar** (_boleto_) e sinal. Se você desistir, perde o sinal. Se o vendedor desistir, ele devolve o dobro (Código Civil, artigo 723).
-    3. **Escritura**, assinada diante do escribano.
-    4. **Registro** no RUN, que protege a sua propriedade perante terceiros.
-
-    → [Cada etapa em detalhe, do boleto à escritura](/pt/blog/comprar-um-imovel-no-paraguai-do-boleto-a-escritura/)
-
-    ## Quanto custa um apartamento em Assunção?
-
-    No nosso estudo de novembro de 2026, com 1.489 anúncios, o preço mediano pedido por um apartamento vai de **USD 1.200 por m²** no Centro a **USD 2.371 por m²** em Las Lomas. Em Recoleta é de USD 2.058 por m², cerca de USD 103.000 por 50 m². São preços pedidos: os preços assinados costumam ser mais baixos.
-
-    → [Preços, aluguéis e rentabilidade em 12 bairros](/pt/blog/qual-bairro-escolher-para-investir-em-assuncao/)
-
     ## Quais custos e impostos prever?
 
     **Na compra.** Preveja os honorários do escribano, os certificados e a taxa de registro de 0,85% sobre a base de cálculo (Lei n.º 7424/2025). Peça um orçamento detalhado antes de assinar e pergunte se o preço inclui o IVA. Na CALISTA, a comissão é paga pelo vendedor: **o comprador não nos paga nada**.
@@ -348,13 +291,6 @@ pt:
 
     O IVA pode ser somado, e o seu país também pode tributar essa renda. Consulte um contador sobre a sua situação.
 
-    ## Os erros que mais vemos
-
-    - **Pagar um sinal antes das verificações.** Peça primeiro o título e os certificados do registro.
-    - **Confiar em uma rentabilidade prometida.** Faça as contas com um aluguel tradicional e um mês sem inquilino.
-    - **Comprar em um bairro que você não conhece.** Peça imóveis comparáveis e uma visita por vídeo ao vivo.
-    - **Assinar um contrato que você não entende.** O contrato é em espanhol: peça que expliquem linha por linha antes de assinar.
-
     ## Perguntas frequentes
 
     ### Um estrangeiro pode ter um terreno no Paraguai?
@@ -367,11 +303,12 @@ pt:
 
     → [Apartamentos na planta em Assunção: preços e formas de pagamento](/pt/desarrollos/)
 
-    ### Quem administra o apartamento se eu moro no exterior?
+    ## Para saber mais
 
-    Uma imobiliária pode encontrar o inquilino, receber o aluguel e cuidar dos consertos. Na CALISTA, administrar um aluguel tradicional custa 5,5% do aluguel recebido, IVA incluído.
-
-    → [Administração de aluguéis em Assunção](/pt/administracion/)
+    - [Cada etapa da compra, do boleto à escritura](/pt/blog/comprar-um-imovel-no-paraguai-do-boleto-a-escritura/)
+    - [Preços, aluguéis e rentabilidade em 12 bairros de Assunção](/pt/blog/qual-bairro-escolher-para-investir-em-assuncao/)
+    - [Investir em imóveis no Paraguai: o guia](/pt/blog/investir-no-paraguai-em-imoveis-o-guia/)
+    - [Administração de aluguéis em Assunção](/pt/administracion/)
 
     **Quer comprar em Assunção morando no exterior?** Conte o seu orçamento e o seu objetivo: respondemos em português, com imóveis para comparar. [Falar com a CALISTA](/pt/contacto/)
 
@@ -382,7 +319,7 @@ pt:
     - [Lei n.º 2532/2005](https://www.catastro.gov.py/public/439bc5_ley%202532-05%20seguridad%20fronteriza.pdf) da zona de segurança de fronteira, artigos 1 e 2.
     - Ministério da Indústria e Comércio, [Investor Pass, Resolução n.º 0283/2026](https://www.mic.gov.py/paraguay-fortalece-la-atraccion-de-inversiones-extranjeras-con-el-nuevo-investor-pass/), abril de 2026; [IMI Daily](https://www.imidaily.com/latin-america/paraguays-investor-pass-the-fine-print-is-in-and-its-more-generous-than-expected/), 28 de abril de 2026.
     - DNIT (receita paraguaia), [Lei n.º 6380/2019](https://www.dnit.gov.py/en/web/portal-institucional/w/d-ley-n-6380-19), artigos 75 e 76.
-    - [Código Civil, Livro III](https://www.bacn.gov.py/leyes-paraguayas/522/ley-n-1183-codigo-civil-iii-parte-libro-tercero-br), artigo 723 · [Lei n.º 7424/2025](https://www.bacn.gov.py/leyes-paraguayas/12672/ley-n-74242025-que-crea-el-sistema-nacional-unificado) (RUN).
+    - [Lei n.º 7424/2025](https://www.bacn.gov.py/leyes-paraguayas/12672/ley-n-74242025-que-crea-el-sistema-nacional-unificado) (RUN).
     - [Resolução SEPRELAD n.º 201/2020](https://www.seprelad.gov.py/resoluciones/resoluciones/res-n201-2020-reglamentacion-para-inmobiliarias.pdf).
 ---
 
@@ -431,21 +368,6 @@ La inversión puede estar terminada o en ejecución, siempre que se acredite el 
 
 El escribano a cargo de la venta confirma la lista exacta y si hacen falta traducciones.
 
-## ¿Cómo es la compra?
-
-1. **Verificaciones.** El escribano consulta en el Registro Unificado Nacional (RUN) quién es el dueño y si hay hipotecas.
-2. **Boleto** y seña. Si te arrepentís, perdés la seña. Si se arrepiente el vendedor, te devuelve el doble (Código Civil, artículo 723).
-3. **Escritura**, firmada ante el escribano.
-4. **Inscripción** en el RUN, que protege tu propiedad frente a terceros.
-
-→ [Cada etapa en detalle, del boleto a la escritura](/blog/comprar-un-inmueble-en-paraguay-paso-a-paso/)
-
-## ¿Cuánto cuesta un departamento en Asunción?
-
-En nuestro estudio de noviembre de 2026, sobre 1.489 avisos, el precio pedido mediano de los departamentos va de **USD 1.200 por m²** en el Centro a **USD 2.371 por m²** en Las Lomas. En Recoleta es de USD 2.058 por m², unos USD 103.000 por 50 m². Son precios pedidos: los precios firmados suelen ser más bajos.
-
-→ [Precios, alquileres y rentabilidad en 12 barrios](/blog/que-barrio-elegir-para-invertir-en-asuncion/)
-
 ## ¿Qué gastos e impuestos hay que prever?
 
 **Al comprar.** Prevé los honorarios del escribano, los certificados y la tasa de inscripción del 0,85 % sobre la base imponible (Ley N.º 7424/2025). Pedí un presupuesto detallado antes de firmar y preguntá si el precio incluye el IVA. En CALISTA, la comisión la paga el vendedor: **el comprador no nos paga nada**.
@@ -461,13 +383,6 @@ En nuestro estudio de noviembre de 2026, sobre 1.489 avisos, el precio pedido me
 
 Puede sumarse el IVA, y tu país también puede gravar esa renta. Consultá tu situación con un contador.
 
-## Los errores que más vemos
-
-- **Pagar una seña antes de las verificaciones.** Pedí primero el título y los certificados del registro.
-- **Confiar en una rentabilidad prometida.** Calculá con un alquiler tradicional y un mes sin inquilino.
-- **Comprar en un barrio que no conocés.** Pedí propiedades comparables y una visita por video en vivo.
-- **Firmar un contrato que no entendés.** Si el español no es tu idioma, pedí que te lo expliquen línea por línea antes de firmar.
-
 ## Preguntas frecuentes
 
 ### ¿Un extranjero puede tener un terreno en Paraguay?
@@ -480,11 +395,12 @@ Depende del banco, de tus ingresos y de tu situación de residencia. No cuentes 
 
 → [Departamentos en pozo en Asunción: precios y formas de pago](/desarrollos/)
 
-### ¿Quién administra el departamento si vivo en el exterior?
+## Para ir más lejos
 
-Una inmobiliaria puede buscar al inquilino, cobrar el alquiler y ocuparse de las reparaciones. En CALISTA, administrar un alquiler tradicional cuesta el 5,5 % del alquiler cobrado, IVA incluido.
-
-→ [Administración de alquileres en Asunción](/administracion/)
+- [Cada etapa de la compra, del boleto a la escritura](/blog/comprar-un-inmueble-en-paraguay-paso-a-paso/)
+- [Precios, alquileres y rentabilidad en 12 barrios de Asunción](/blog/que-barrio-elegir-para-invertir-en-asuncion/)
+- [Invertir en inmuebles en Paraguay: la guía](/blog/invertir-en-inmuebles-en-paraguay-la-guia/)
+- [Administración de alquileres en Asunción](/administracion/)
 
 **¿Querés comprar en Asunción desde el exterior?** Contanos tu presupuesto y tu objetivo: te respondemos con propiedades para comparar. [Contactar a CALISTA](/contacto/)
 
@@ -495,5 +411,5 @@ _Este artículo es información general, revisada el 26 de diciembre de 2026. No
 - [Ley N.º 2532/2005](https://www.catastro.gov.py/public/439bc5_ley%202532-05%20seguridad%20fronteriza.pdf) de la zona de seguridad fronteriza, artículos 1 y 2.
 - Ministerio de Industria y Comercio, [Investor Pass, Resolución N.º 0283/2026](https://www.mic.gov.py/paraguay-fortalece-la-atraccion-de-inversiones-extranjeras-con-el-nuevo-investor-pass/), abril de 2026; [IMI Daily](https://www.imidaily.com/latin-america/paraguays-investor-pass-the-fine-print-is-in-and-its-more-generous-than-expected/), 28 de abril de 2026.
 - DNIT, [Ley N.º 6380/2019](https://www.dnit.gov.py/en/web/portal-institucional/w/d-ley-n-6380-19), artículos 75 y 76.
-- [Código Civil, Libro III](https://www.bacn.gov.py/leyes-paraguayas/522/ley-n-1183-codigo-civil-iii-parte-libro-tercero-br), artículo 723 · [Ley N.º 7424/2025](https://www.bacn.gov.py/leyes-paraguayas/12672/ley-n-74242025-que-crea-el-sistema-nacional-unificado) (RUN).
+- [Ley N.º 7424/2025](https://www.bacn.gov.py/leyes-paraguayas/12672/ley-n-74242025-que-crea-el-sistema-nacional-unificado) (RUN).
 - [Resolución SEPRELAD N.º 201/2020](https://www.seprelad.gov.py/resoluciones/resoluciones/res-n201-2020-reglamentacion-para-inmobiliarias.pdf).
