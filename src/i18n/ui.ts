@@ -611,11 +611,11 @@ export const ui: Record<Lang, Record<string, string>> = {
     'home.hero_lead':
       `${ANOS_PY} ans d'expérience sur le marché immobilier paraguayen, à accompagner familles et investisseurs à Asunción et ses environs. Un conseil honnête, un vrai discernement et aucune pression. Agence francophone : nous vous accompagnons en français, en espagnol, en anglais et en portugais.`,
     'home.ver_propiedades': 'Voir les biens',
-    'seo.home_title': 'Agence immobilière à Asunción — Achat, vente et location',
+    'seo.home_title': 'Agence immobilière francophone à Asunción, Paraguay',
     'seo.prop_title': "Vendre votre bien à Asunción",
     'seo.tas_title': "Estimation immobilière à Asunción",
     'seo.home_desc':
-      `Agence immobilière à Asunción, ${ANOS_PY} ans d'expérience : achat, vente, location et gestion de biens. Agence francophone, suivi personnel en français.`,
+      `Agence immobilière francophone à Asunción, au Paraguay depuis ${ANOS_PY} ans : appartements sur plan ou livrés, achat à distance, location et gestion.`,
     'home.hablar_wa': 'Discuter sur WhatsApp',
     'home.cat_comprar': 'Acheter',
     'home.cat_comprar_d': 'Maisons, appartements et bureaux à vendre',
