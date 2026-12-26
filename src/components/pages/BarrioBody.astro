@@ -11,6 +11,7 @@ import { estaActivo, formatPrecio } from '../../lib/format';
 import { zonasConBienes, type Zona } from '../../lib/barrios';
 import { PRECIOS_BARRIO, ESTUDIO } from '../../lib/preciosBarrios';
 import { getLangFromUrl, localizePath } from '../../i18n/utils';
+import { POZO } from '../../i18n/pozo';
 
 interface Props { zona: Zona }
 const { zona } = Astro.props;
@@ -108,6 +109,7 @@ const migasLd = {
               ))}
             </dl>
             <p class="nota">{x.nota}</p>
+            {zona.bienes.some((b) => b.data.desarrollo) && <p class="nota"><a href={L('/desarrollos') + '/'}>{POZO[lang].titulo} →</a></p>}
           </aside>
         )}
       </div>

@@ -10,5 +10,5 @@ const LOCALE: Record<Lang, string> = { es: 'es-PY', fr: 'fr-FR', en: 'en-US', pt
 export const precioUsd = (usd: number, lang: Lang) => {
   const n = (v: number) => new Intl.NumberFormat(LOCALE[lang], { maximumFractionDigits: 0 }).format(v);
   if (lang !== 'fr') return `USD ${n(usd)}`;
-  return `${n(usd)} USD (environ ${n(Math.round(usd / USD_POR_EUR / 100) * 100)} €)`;
+  return `${n(usd)} USD (environ ${n(Math.round(usd / USD_POR_EUR / 100) * 100)} €)`;
 };
