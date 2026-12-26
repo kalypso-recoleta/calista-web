@@ -34,6 +34,8 @@ fr:
 
     Tout peut aussi s’organiser depuis l’étranger : visites vidéo, vérifications sur place et signature par un mandataire muni d’un pouvoir spécial.
 
+    → [Un étranger peut-il acheter un bien immobilier au Paraguay ?](/fr/blog/un-etranger-peut-il-acheter-au-paraguay/)
+
     → [Acheter un appartement au Paraguay sans être sur place](/fr/blog/comprar-un-departamento-en-paraguay-a-distancia/)
 
     ## 2. Un marché attractif, mais qui a changé
@@ -126,7 +128,7 @@ fr:
   slug: investir-au-paraguay-dans-l-immobilier-le-guide
 en:
   titulo: 'Investing in real estate in Paraguay: a guide to getting started'
-  titulo_seo: 'Investing in Paraguay real estate: the complete guide'
+  titulo_seo: 'Paraguay real estate investment: guide, yields and costs'
   descripcion: 'What foreigners can buy, real rental yields, short- or long-term rentals, exchange rate, buying steps and costs: the essentials for investing in Paraguay.'
   esencial:
     - "A foreigner can buy an urban apartment in Asunción: the restriction in Law No. 2532/2005 concerns rural property in the border security zone."
@@ -142,6 +144,8 @@ en:
     Yes. A foreign buyer can purchase an urban apartment in Asunción. [Law No. 2532/2005](https://www.bacn.gov.py/leyes-paraguayas/4025/ley-n-2532) sets up a 50 km security zone along the borders, where nationals of neighbouring countries cannot own **rural** property unless authorised by decree. The escribano, Paraguay’s notary, checks how the property is classified.
 
     Everything can also be arranged from abroad: video viewings, on-site checks and signing through a representative holding a special power of attorney.
+
+    → [Can foreigners buy property in Paraguay? Rules, taxes and residency](/en/blog/can-foreigners-buy-property-in-paraguay/)
 
     → [Buying an apartment in Paraguay without being there](/en/blog/comprar-un-departamento-en-paraguay-a-distancia/)
 
@@ -252,6 +256,8 @@ pt:
 
     Tudo também pode ser organizado do exterior: visitas por vídeo, verificações no local e assinatura por meio de um procurador com poder especial.
 
+    → [Um estrangeiro pode comprar imóvel no Paraguai?](/pt/blog/estrangeiro-pode-comprar-imovel-no-paraguai/)
+
     → [Comprar um apartamento no Paraguai sem estar no país](/pt/blog/comprar-un-departamento-en-paraguay-a-distancia/)
 
     ## 2. Um mercado atrativo, mas que mudou
@@ -353,6 +359,8 @@ descripcion_seo: 'Qué puede comprar un extranjero, la rentabilidad real, alquil
 Sí. Un comprador extranjero puede adquirir un departamento urbano en Asunción. La [Ley N.º 2532/2005](https://www.bacn.gov.py/leyes-paraguayas/4025/ley-n-2532) establece una zona de seguridad de 50 km a lo largo de las fronteras, donde los nacionales de los países limítrofes no pueden ser propietarios de inmuebles **rurales**, salvo autorización por decreto. El escribano verifica la calificación del inmueble.
 
 Todo puede organizarse también desde el exterior: visitas por video, verificaciones en el lugar y firma por medio de un apoderado con poder especial.
+
+→ [¿Puede un extranjero comprar un inmueble en Paraguay?](/blog/puede-un-extranjero-comprar-un-inmueble-en-paraguay/)
 
 → [Comprar un departamento en Paraguay sin estar en el país](/blog/comprar-un-departamento-en-paraguay-a-distancia/)
 

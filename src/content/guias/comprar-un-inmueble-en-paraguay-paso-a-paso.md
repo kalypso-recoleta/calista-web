@@ -84,6 +84,8 @@ fr:
 
     ## Si vous venez de l’étranger
 
+    → [Un étranger peut-il acheter un bien immobilier au Paraguay ?](/fr/blog/un-etranger-peut-il-acheter-au-paraguay/)
+
     Nous vous accompagnons en **espagnol, français et anglais** tout au long du processus, de la première visite à la signature devant l’escribano, puis au suivi de l’inscription.
 
     **Vous envisagez d’acheter au Paraguay ? Parlez-nous de ce que vous recherchez : nous vous aiderons à préparer votre projet, à connaître les frais et à avancer en comprenant chaque étape.**
@@ -102,7 +104,7 @@ fr:
 en:
   titulo: 'Buying Property in Paraguay: From the Preliminary Agreement to the Notarial Deed'
   slug: buying-property-in-paraguay-from-the-preliminary-agreement-to-the-notarial-deed
-  titulo_seo: "Buying property in Paraguay: from agreement to deed"
+  titulo_seo: "Buying property in Paraguay: steps, costs and deed"
   descripcion: 'Buying Property in Paraguay: Steps, Costs and Documents'
   descripcion_seo: "RUN checks, preliminary agreement and deposit, deed, registration, transfer costs and source of funds: the steps to buying property in Paraguay."
   cuerpo: |-
@@ -174,6 +176,8 @@ en:
     **The buyer pays no commission to CALISTA.** Any transfer costs payable by the buyer are quoted separately.
 
     ## If you are coming from abroad
+
+    → [Can foreigners buy property in Paraguay? Rules, taxes and residency](/en/blog/can-foreigners-buy-property-in-paraguay/)
 
     We support you in **Spanish, French and English** throughout the process, from the first viewing to signing before the notary and following up on registration.
 
@@ -265,6 +269,8 @@ pt:
 
     ## Se você vem do exterior
 
+    → [Um estrangeiro pode comprar imóvel no Paraguai?](/pt/blog/estrangeiro-pode-comprar-imovel-no-paraguai/)
+
     Acompanhamos você em **português, espanhol, francês e inglês** durante todo o processo, desde a primeira visita até a assinatura perante o escribano e o acompanhamento do registro.
 
     **Está pensando em comprar no Paraguai? Conte-nos o que você procura e ajudamos a preparar seu projeto, conhecer os custos e avançar com clareza em cada etapa.**
@@ -350,6 +356,8 @@ En **CALISTA**, la comisión de venta es del **5 % del precio, IVA incluido**,
 **El comprador no paga comisión a CALISTA.** Los gastos de transferencia que le correspondan se presupuestan por separado.
 
 ## Si venís del exterior
+
+→ [¿Puede un extranjero comprar un inmueble en Paraguay?](/blog/puede-un-extranjero-comprar-un-inmueble-en-paraguay/)
 
 Te acompañamos en **español, francés e inglés** durante todo el proceso, desde la primera visita hasta la firma ante el escribano y el seguimiento de la inscripción.
 
