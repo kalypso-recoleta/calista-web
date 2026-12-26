@@ -10,18 +10,18 @@ import { site } from './site';
  */
 export function img(
   url: string | undefined,
-  opts: { w?: number; h?: number; crop?: 'fill' | 'fit' } = {}
+  opts: { w?: number; h?: number; crop?: 'fill' | 'fit'; q?: number } = {}
 ): string {
   if (!url) return '/placeholder.svg';
 
-  const { w = 800, h, crop = 'fill' } = opts;
+  const { w = 800, h, crop = 'fill', q = 75 } = opts;
 
   // Images locales (ex. /uploads/… ajoutées depuis le CMS) : en production,
   // on les fait passer par le Netlify Image CDN, qui les redimensionne et
   // les sert en WebP compressé. En local (astro dev), on garde le fichier brut.
   if (url.startsWith('/') && !url.startsWith('//') && !/\.svg$/i.test(url)) {
     if (!import.meta.env.PROD) return url;
-    const params = new URLSearchParams({ url, w: String(w), fm: 'webp', q: '75' });
+    const params = new URLSearchParams({ url, w: String(w), fm: 'webp', q: String(q) });
     if (h) {
       params.set('h', String(h));
       params.set('fit', crop === 'fit' ? 'contain' : 'cover');

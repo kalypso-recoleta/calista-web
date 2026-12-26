@@ -46,7 +46,10 @@ const unescoUrl = 'https://www.unesco.org/en/creative-cities/aregua';
   {schemas.map((sch) => <script type="application/ld+json" set:html={JSON.stringify(sch)} />)}
   <!-- Hero -->
   <section class="hero">
-    <img class="hero-img" src={img(hero, { w: 1800, h: 900 })} srcset={imgSet(hero, [800, 1200, 1800], 0.5)} sizes="(max-width: 700px) 800px, 100vw" fetchpriority="high" alt={c.ilus} width="1800" height="900" loading="eager" />
+    <picture>
+      <source media="(max-width: 700px)" srcset={img(hero, { w: 640, h: 900, q: 55 })} width="640" height="900" />
+      <img class="hero-img" src={img(hero, { w: 1800, h: 900, q: 65 })} srcset={imgSet(hero, [1200, 1800], 0.5)} sizes="100vw" fetchpriority="high" alt={c.ilus} width="1800" height="900" loading="eager" />
+    </picture>
     <div class="hero-velo"></div>
     <div class="container hero-txt">
       <p class="eyebrow claro">{c.eyebrow}</p>
@@ -84,7 +87,7 @@ const unescoUrl = 'https://www.unesco.org/en/creative-cities/aregua';
       <div class="fotos-reales">
         {['/uploads/aregua-forest-11.jpg', '/uploads/aregua-forest-12.jpg'].map((f) => (
           <figure>
-            <img src={img(f, { w: 600, h: 750 })} srcset={imgSet(f, [220, 400, 600], 1.25)} sizes="(max-width: 900px) 46vw, 280px" alt={c.real} width="600" height="750" loading="lazy" />
+            <img src={img(f, { w: 600, h: 750 })} srcset={imgSet(f, [220, 320, 400, 600], 1.25)} sizes="(max-width: 900px) 46vw, 280px" alt={c.real} width="600" height="750" loading="lazy" />
             <figcaption>{c.real}</figcaption>
           </figure>
         ))}
@@ -118,7 +121,7 @@ const unescoUrl = 'https://www.unesco.org/en/creative-cities/aregua';
       <div class="galeria">
         {c.amen_fotos.map(([f, t]) => (
           <figure>
-            <img src={img(f, { w: 700, h: 500 })} srcset={imgSet(f, [400, 700], 5 / 7)} sizes="(max-width: 600px) 92vw, 380px" alt={t} width="700" height="500" loading="lazy" />
+            <img src={img(f, { w: 700, h: 500 })} srcset={imgSet(f, [400, 560, 700], 5 / 7)} sizes="(max-width: 600px) 92vw, 380px" alt={t} width="700" height="500" loading="lazy" />
             <figcaption><strong>{t}</strong><small>{c.ilus}</small></figcaption>
           </figure>
         ))}
