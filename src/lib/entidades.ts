@@ -4,6 +4,7 @@
  * Validé par Hélène le 26/11/2026 :
  *  - zone desservie : Asunción, Luque, Lambaré, Mariano Roque Alonso ;
  *  - El Solar SRL : société distincte de l'agence (pas une société sœur) ;
+ *    « même groupe familial Metria » (26/12/2026), sans parler de filiale ;
  *  - CALISTA Immobilier (Martinique) : agence sœur.
  * Chiffres El Solar validés le 26/11/2026 : 18 réalisations livrées depuis 2002
  * (11 en Martinique, 7 au Paraguay), 388 logements, 100 % vendus.
@@ -32,7 +33,7 @@ export const elSolarLd = {
   name: 'El Solar SRL',
   url: 'https://elsolar.com.py/',
   description:
-    'Constructora y desarrolladora inmobiliaria, empresa distinta de CALISTA: 18 obras entregadas desde 2002 (11 en Martinica, 7 en Paraguay), 388 viviendas.',
+    'Constructora y desarrolladora inmobiliaria, empresa distinta de CALISTA, del mismo grupo familiar Metria: 18 obras entregadas desde 2002 (11 en Martinica, 7 en Paraguay), 388 viviendas.',
   founder: { '@id': ID.helene },
 };
 
